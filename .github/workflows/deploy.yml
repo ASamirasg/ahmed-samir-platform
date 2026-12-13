@@ -30,10 +30,10 @@ jobs:
       - name: Configure Pages
         id: pages
         uses: actions/configure-pages@v5
-        with:
-          # Turns Pages on for the repository the first time the workflow runs.
-          # It is a no-op once Pages is enabled.
-          enablement: true
+        # Pages must be enabled once in Settings -> Pages -> Source: GitHub Actions.
+        # This step never blocks the build: if Pages is not enabled yet, the build
+        # still runs and reports its own result.
+        continue-on-error: true
 
       - name: Install dependencies
         run: npm ci
@@ -43,8 +43,8 @@ jobs:
         env:
           # configure-pages supplies the correct base path for a project page
           # (username.github.io/repo) or a user site (username.github.io).
-          BASE_PATH: ${{ steps.pages.outputs.base_path }}
-          SITE_URL: ${{ steps.pages.outputs.origin }}${{ steps.pages.outputs.base_path }}
+          BASE_PATH: ${{ steps.pages.outputs.base_path || format('/{0}', github.event.repository.name) }}
+          SITE_URL: ${{ steps.pages.outputs.origin != '' && format('{0}{1}', steps.pages.outputs.origin, steps.pages.outputs.base_path) || format('https://{0}.github.io/{1}', github.repository_owner, github.event.repository.name) }}
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

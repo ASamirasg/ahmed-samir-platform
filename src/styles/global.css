@@ -579,3 +579,12 @@ select:focus { outline: none; border-color: var(--purple-400); box-shadow: 0 0 0
 .timeline__body h4 { font-size: 1rem; margin-bottom: 0.1rem; }
 .timeline__employer { font-size: 0.92rem; font-weight: 600; color: var(--ink); margin-bottom: 0.3rem; }
 @media (max-width: 560px) { .timeline__item { grid-template-columns: 1fr; gap: 0.15rem; } .timeline__years { padding-top: 0; } }
+
+/* ---------- about: selected projects ---------- */
+.proj-list { list-style: none; margin: 1.2rem 0 0; padding: 0; }
+.proj-list__item { padding: 1rem 0; border-bottom: 1px solid var(--line); }
+.proj-list__item:last-child { border-bottom: 0; }
+.proj-list__item h4 { font-size: 1rem; margin-bottom: 0.3rem; }
+.proj-list__scope { font-size: 0.94rem; color: #2a3450; margin-bottom: 0.4rem; }
+.proj-list__result { font-size: 0.9rem; color: var(--muted); margin: 0; }
+.proj-list__result span { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--purple-600); margin-right: 0.5rem; }

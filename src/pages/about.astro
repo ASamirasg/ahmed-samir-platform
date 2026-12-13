@@ -46,21 +46,51 @@ const roles = [
 ];
 
 const projects = [
-  'TE-North cable system, Abu-Talat in Egypt to Marseilles in France: the first network in the Mediterranean to operate at 40 Gbps.',
-  'STC network diversion with the BACS consortium on the Riyadh Metro project.',
-  'Qantara East to Qantara West, a 30 km inter-exchange link.',
-  'Ramses Exchange to Banha Exchange, 60 km.',
-  'Mohandessin Exchange to Smart Village Exchange, 45 km.',
-];
-
-const training = [
-  'WDM / OTN Network Execution course (ZTE)',
-  'OSN9800 Execution training (Huawei)',
-  'HCIA Transmission, training',
-  'BC-101 Optical Networking Basics',
-  'BC-201 XTM Product Overview',
-  'BC-202 XTM Turn up and Test',
-  'Ethernet Access Network Specialist (Calix)',
+  {
+    title: 'Transmission projects: WDM and OTN',
+    scope: 'Deployment and commissioning of WDM and OTN systems on Nokia, Huawei and ZTE platforms, with equipment, manpower and vendors planned against the schedule.',
+    result: 'System tests including BER testing, path configuration and redundancy validation, held to ITU-T for WDM and OTN.',
+  },
+  {
+    title: 'Access projects: MSAN',
+    scope: 'MSAN cabinet installation with fibre, copper and power integration, and initial configuration including IP addressing and VLANs.',
+    result: 'Service acceptance for voice, data and IPTV, with site logs and as-built drawings handed to operations.',
+  },
+  {
+    title: 'Outside plant: FTTx OSP',
+    scope: 'Route surveys, trenching and duct laying, cable pulling and blowing, splicing and closures.',
+    result: 'OTDR and power meter testing, with as-built diagrams and splice records in the handover pack.',
+  },
+  {
+    title: 'Telecom project portfolio',
+    scope: 'OSP, FTTx, Key Account, MSAN, FTTM, and design and implementation.',
+    result: 'The delivery chain from design through implementation to handover.',
+  },
+  {
+    title: 'TE-North cable system',
+    scope: 'Abu-Talat in Egypt to Marseilles in France.',
+    result: 'The first network in the Mediterranean to operate at 40 Gbps.',
+  },
+  {
+    title: 'STC network diversion, Riyadh Metro',
+    scope: 'Network diversion with the BACS consortium on the Riyadh Metro project.',
+    result: '',
+  },
+  {
+    title: 'Qantara East to Qantara West',
+    scope: '30 km inter-exchange link.',
+    result: '',
+  },
+  {
+    title: 'Ramses Exchange to Banha Exchange',
+    scope: '60 km inter-exchange link.',
+    result: '',
+  },
+  {
+    title: 'Mohandessin Exchange to Smart Village Exchange',
+    scope: '45 km inter-exchange link.',
+    result: '',
+  },
 ];
 
 const education = [
@@ -120,8 +150,14 @@ const jsonLd = {
         </ol>
 
         <h3 style="margin-top:2.4rem">Selected projects</h3>
-        <ul class="check-list">
-          {projects.map((p) => <li>{p}</li>)}
+        <ul class="proj-list">
+          {projects.map((p) => (
+            <li class="proj-list__item">
+              <h4>{p.title}</h4>
+              <p class="proj-list__scope">{p.scope}</p>
+              {p.result && <p class="proj-list__result"><span>Outcome</span>{p.result}</p>}
+            </li>
+          ))}
         </ul>
 
         <h3 style="margin-top:2.4rem">What this platform is for</h3>
@@ -159,22 +195,14 @@ const jsonLd = {
   <section class="section section--gray">
     <div class="container">
       <div class="section-head">
-        <p class="eyebrow">Training and education</p>
-        <h2>What I studied and what I trained on</h2>
+        <p class="eyebrow">Education</p>
+        <h2>Where the engineering started</h2>
       </div>
-      <div class="info-grid">
-        <div class="panel">
-          <h3><Icon name="award" size={18} /> Training</h3>
-          <ul class="check-list">
-            {training.map((t) => <li>{t}</li>)}
-          </ul>
-        </div>
-        <div class="panel">
-          <h3><Icon name="book" size={18} /> Education</h3>
-          <ul class="check-list">
-            {education.map((e) => <li>{e}</li>)}
-          </ul>
-        </div>
+      <div class="panel">
+        <h3><Icon name="book" size={18} /> Degrees</h3>
+        <ul class="check-list">
+          {education.map((e) => <li>{e}</li>)}
+        </ul>
       </div>
     </div>
   </section>

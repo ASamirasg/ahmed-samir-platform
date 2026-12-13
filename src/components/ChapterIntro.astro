@@ -39,7 +39,7 @@ const labels = isArabic
 {text && typeof text !== 'string' && hasParts && (
   <div class="chapter-intro" dir={isArabic ? 'rtl' : undefined} lang={isArabic ? 'ar' : undefined}>
     {block.covers && <p class="chapter-intro__lead">{block.covers}</p>}
-    {block.why && <p><span class="chapter-intro__term">{labels.why} </span>{block.why}</p>}
+    {block.why && <p><span class="chapter-intro__term">{labels.why}</span>{' '}{block.why}</p>}
     {can.length > 0 && (
       <>
         <p class="chapter-intro__term">{labels.can}</p>
@@ -50,8 +50,8 @@ const labels = isArabic
     )}
     {(block.buildsOn || block.leadsTo) && (
       <p class="chapter-intro__nav">
-        {block.buildsOn && <span><span class="chapter-intro__term">{labels.buildsOn} </span>{block.buildsOn}</span>}
-        {block.leadsTo && <span><span class="chapter-intro__term">{labels.leadsTo} </span>{block.leadsTo}</span>}
+        {block.buildsOn && <span><span class="chapter-intro__term">{labels.buildsOn}</span>{' '}{block.buildsOn}</span>}
+        {block.leadsTo && <span><span class="chapter-intro__term">{labels.leadsTo}</span>{' '}{block.leadsTo}</span>}
       </p>
     )}
   </div>

@@ -1,0 +1,69 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { ARTICLE_CATEGORIES, publishedArticles } from '../../lib/content';
+import { url } from '../../lib/url';
+const articles = await publishedArticles();
+const counts = Object.fromEntries(
+  ARTICLE_CATEGORIES.map((c) => [c.id, articles.filter((a) => a.data.category === c.id).length])
+);
+---
+<BaseLayout
+  title="Articles — Knowledge Hub"
+  description="Technical articles on access networks, core networks, data analysis, project management and engineering tools. Written in English and Arabic."
+  path="/articles/"
+>
+  <section class="page-head">
+    <div class="container">
+      <Breadcrumbs items={[{ label: 'Articles' }]} />
+      <h1>Knowledge Hub</h1>
+      <p>Articles kept separate from the course curricula: one idea per piece, written from the work. Categories follow the tracks, plus telecommunications and engineering.</p>
+      <div class="page-head__badges">
+        <span class="badge">{articles.length} articles</span>
+        <span class="badge">{ARTICLE_CATEGORIES.length} categories</span>
+        <span class="badge">English &amp; العربية</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="filters" data-filters role="group" aria-label="Filter by category">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">All <span class="chip__count">{articles.length}</span></button>
+        {ARTICLE_CATEGORIES.map((c) => (
+          <button class="chip" type="button" data-filter={c.id} aria-pressed="false">{c.label} <span class="chip__count">{counts[c.id]}</span></button>
+        ))}
+      </div>
+
+      <div class="grid grid--3" data-article-grid>
+        {articles.map((a) => (
+          <div data-category={a.data.category}>
+            <ArticleCard article={a} />
+          </div>
+        ))}
+      </div>
+      {articles.length === 0 && <div class="empty">The first articles are being published.</div>}
+
+      <div class="btn-row" style="margin-top:2rem">
+        <a class="btn btn--ghost" href={url('/search/')}>Search everything →</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<script is:inline>
+  (function () {
+    const chips = document.querySelectorAll('[data-filter]');
+    const items = document.querySelectorAll('[data-article-grid] > [data-category]');
+    chips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        const f = chip.dataset.filter;
+        chips.forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
+        items.forEach((item) => {
+          item.style.display = f === 'all' || item.dataset.category === f ? '' : 'none';
+        });
+      });
+    });
+  })();
+</script>

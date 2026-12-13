@@ -1,0 +1,117 @@
+---
+import { render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import WhatsAppButton from '../../components/WhatsAppButton.astro';
+import { publishedArticles, categoryLabel, formatDate, readingTime, articlePath } from '../../lib/content';
+import { url } from '../../lib/url';
+
+export async function getStaticPaths() {
+  const articles = await publishedArticles();
+  return articles.map((article) => ({
+    params: { slug: article.id },
+    props: { article, all: articles },
+  }));
+}
+
+const { article, all } = Astro.props;
+const { data } = article;
+const { Content } = await render(article);
+const rtl = data.lang === 'ar';
+const related = all
+  .filter((a) => a.id !== article.id && (a.data.category === data.category || a.data.tags.some((t) => data.tags.includes(t))))
+  .slice(0, 3);
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: data.title,
+  description: data.description,
+  datePublished: data.pubDate.toISOString(),
+  dateModified: (data.updatedDate ?? data.pubDate).toISOString(),
+  inLanguage: data.lang,
+  author: { '@type': 'Person', name: 'Ahmed Samir' },
+  keywords: data.tags.join(', '),
+};
+---
+<BaseLayout
+  title={data.title}
+  description={data.description}
+  path={articlePath(article)}
+  type="article"
+  jsonLd={jsonLd}
+>
+  <section class="article-hero">
+    <div class="container">
+      <Breadcrumbs items={[{ label: 'Articles', href: '/articles/' }, { label: categoryLabel(data.category), href: `/articles/category/${data.category}/` }, { label: data.title }]} />
+      <span class="badge badge--purple">{categoryLabel(data.category)}</span>
+      <h1 style="margin-top:1rem" dir={rtl ? 'rtl' : undefined} lang={rtl ? 'ar' : undefined}>{data.title}</h1>
+      <p dir={rtl ? 'rtl' : undefined} lang={rtl ? 'ar' : undefined}>{data.description}</p>
+      <div class="article-meta">
+        <span>Ahmed Samir</span>
+        <span aria-hidden="true">·</span>
+        <time datetime={data.pubDate.toISOString()}>{formatDate(data.pubDate, data.lang)}</time>
+        <span aria-hidden="true">·</span>
+        <span>{readingTime(article.body)} min read</span>
+        {rtl && <span class="badge">العربية · RTL</span>}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container course-layout">
+      <article class={`prose${rtl ? ' prose--rtl' : ''}`} dir={rtl ? 'rtl' : undefined} lang={rtl ? 'ar' : undefined}>
+        <Content />
+
+        {data.tags.length > 0 && (
+          <div class="tag-row" style="margin-top:2.2rem">
+            {data.tags.map((t) => <span class="tag">{t}</span>)}
+          </div>
+        )}
+
+        <hr />
+        <div class="panel panel--gray">
+          <h3>Reading this and want the full track?</h3>
+          <p class="small muted">Access 360° covers this material chapter by chapter, with the configuration and field work that goes with it.</p>
+          <div class="btn-row" style="margin-top:0.8rem">
+            <a class="btn btn--sm btn--primary" href={url('/courses/access-360/')}>See the Access 360° curriculum</a>
+            <WhatsAppButton class="btn btn--sm btn--ghost" label="Ask about the course" message={`Hello Ahmed, I read your article "${data.title}" and would like to know more about the course.`} />
+          </div>
+        </div>
+      </article>
+
+      <aside class="course-aside">
+        <div class="course-aside__card">
+          <h4 style="margin-bottom:0.6rem">In this category</h4>
+          <ul class="toc">
+            <li><a href={url(`/articles/category/${data.category}/`)}>All {categoryLabel(data.category)} articles</a></li>
+            <li><a href={url('/articles/')}>All articles</a></li>
+          </ul>
+        </div>
+        {related.length > 0 && (
+          <div class="course-aside__card" style="margin-top:1rem">
+            <h4 style="margin-bottom:0.6rem">Related</h4>
+            <ul class="toc">
+              {related.map((r) => <li><a href={url(articlePath(r))}>{r.data.title}</a></li>)}
+            </ul>
+          </div>
+        )}
+      </aside>
+    </div>
+  </section>
+
+  {related.length > 0 && (
+    <section class="section section--gray">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Keep reading</p>
+          <h2>Related articles</h2>
+        </div>
+        <div class="grid grid--3">
+          {related.map((r) => <ArticleCard article={r} />)}
+        </div>
+      </div>
+    </section>
+  )}
+</BaseLayout>

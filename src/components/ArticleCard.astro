@@ -1,0 +1,21 @@
+---
+import { categoryLabel, formatDate, readingTime, type Article } from '../lib/content';
+import { url } from '../lib/url';
+interface Props { article: Article }
+const { article } = Astro.props;
+const { data, body } = article;
+const rtl = data.lang === 'ar';
+---
+<a class="card article-card" href={url(`/articles/${article.id}/`)}>
+  <span class="article-card__top">
+    <span class="badge badge--purple">{categoryLabel(data.category)}</span>
+    {rtl && <span class="badge badge--outline">العربية</span>}
+  </span>
+  <h3 dir={rtl ? 'rtl' : undefined} lang={rtl ? 'ar' : undefined}>{data.title}</h3>
+  <p class="article-card__excerpt" dir={rtl ? 'rtl' : undefined} lang={rtl ? 'ar' : undefined}>{data.description}</p>
+  <span class="article-card__foot">
+    <time datetime={data.pubDate.toISOString()}>{formatDate(data.pubDate, data.lang)}</time>
+    <span aria-hidden="true">·</span>
+    <span>{readingTime(body)} min read</span>
+  </span>
+</a>

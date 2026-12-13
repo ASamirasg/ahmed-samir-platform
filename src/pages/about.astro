@@ -1,0 +1,93 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Icon from '../components/Icon.astro';
+import CTABand from '../components/CTABand.astro';
+import MapVisual from '../components/MapVisual.astro';
+import { site, courses } from '../lib/content';
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: 'Ahmed Samir',
+  jobTitle: 'Telecommunications Engineer',
+  description: site.intro,
+  knowsAbout: site.owner.focus,
+  address: { '@type': 'PostalAddress', addressCountry: 'EG' },
+};
+---
+<BaseLayout
+  title="About — Ahmed Samir"
+  description="Telecommunications engineer working in FTTH and access networks, optical transmission, core and IP, project controls and the data tools behind engineering decisions."
+  path="/about/"
+  jsonLd={jsonLd}
+>
+  <section class="hero">
+    <div class="container hero__grid">
+      <div>
+        <Breadcrumbs items={[{ label: 'About' }]} />
+        <p class="hero__kicker">About</p>
+        <h1>Ahmed Samir</h1>
+        <p class="hero__sub">Telecommunications engineer · {site.positioning}</p>
+        <p class="hero__intro">{site.intro}</p>
+      </div>
+      <div class="hero__visual"><MapVisual /></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container course-layout">
+      <div>
+        <p class="eyebrow">Background</p>
+        <h2>What I do</h2>
+        {site.owner.bio.map((p) => <p>{p}</p>)}
+
+        <h3 style="margin-top:2.2rem">What this platform is for</h3>
+        <p>The site holds three kinds of material, and they are deliberately separate:</p>
+        <ul>
+          <li><b>Courses</b> are structured tracks with a curriculum, a learning path and resources. They are not articles, and the two are not mixed.</li>
+          <li><b>Articles</b> are single-idea technical notes, published with tags and a reading time, in English or Arabic.</li>
+          <li><b>Learning resources</b> cover the Islamic sciences and languages, each with its own structure and its own sources.</li>
+        </ul>
+        <p>Everything is written so a new course, chapter or article can be added as content, without rebuilding the site.</p>
+
+        <h3 style="margin-top:2.2rem">How I work with engineers</h3>
+        <p>Most of what I teach comes from work that had a deadline: a rollout, a handover, a client review. The courses keep that shape. Concepts come first because they are what survives when the equipment changes; the configuration and the field work come next because that is what the job asks for on the day.</p>
+      </div>
+      <aside class="course-aside">
+        <div class="course-aside__card">
+          <h4 style="margin-bottom:0.8rem">Focus areas</h4>
+          <ul class="check-list">
+            {site.owner.focus.map((f) => <li>{f}</li>)}
+          </ul>
+        </div>
+        <div class="course-aside__card" style="margin-top:1rem">
+          <h4 style="margin-bottom:0.8rem">At a glance</h4>
+          <ul class="fact-list">
+            <li><span>Based in</span><b>{site.location}</b></li>
+            <li><span>Tracks</span><b>{courses.length}</b></li>
+            <li><span>Languages</span><b>Arabic, English</b></li>
+            <li><span>Availability</span><b>On request</b></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section section--gray">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Expertise</p>
+        <h2>Where the courses come from</h2>
+      </div>
+      <div class="grid grid--3">
+        <div class="card"><span class="card__icon"><Icon name="access" /></span><h3>Access networks</h3><p>FTTH, GPON and XG(S)-PON, xDSL, ODN, OLT and ONU configuration, testing and handover.</p></div>
+        <div class="card"><span class="card__icon"><Icon name="pm" /></span><h3>Project controls</h3><p>Planning, BOQ and quantity calculation, progress measurement and reporting on multi-site rollouts.</p></div>
+        <div class="card"><span class="card__icon"><Icon name="data" /></span><h3>Data and tools</h3><p>Excel, SQL, Power BI and Python applied to engineering reporting, plus QGIS and AutoCAD for design.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <CTABand title="Working on something related?" text="If you are planning a rollout, building a design team or looking for training for a group of engineers, tell me what you need and I will say honestly whether I can help." primaryLabel="Get in touch" primaryHref="/contact/" secondaryLabel="See the tracks" secondaryHref="/courses/" />
+  </section>
+</BaseLayout>

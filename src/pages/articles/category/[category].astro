@@ -1,0 +1,46 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ArticleCard from '../../../components/ArticleCard.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import { ARTICLE_CATEGORIES, publishedArticles } from '../../../lib/content';
+import { url } from '../../../lib/url';
+
+export async function getStaticPaths() {
+  const articles = await publishedArticles();
+  return ARTICLE_CATEGORIES.map((c) => ({
+    params: { category: c.id },
+    props: { id: c.id, label: c.label, articles: articles.filter((a) => a.data.category === c.id) },
+  }));
+}
+
+const { id, label, articles } = Astro.props;
+---
+<BaseLayout
+  title={`${label} articles`}
+  description={`Articles in the ${label} category: technical notes and explainers written by Ahmed Samir.`}
+  path={`/articles/category/${id}/`}
+>
+  <section class="page-head">
+    <div class="container">
+      <Breadcrumbs items={[{ label: 'Articles', href: '/articles/' }, { label }]} />
+      <p class="eyebrow">Category</p>
+      <h1>{label}</h1>
+      <p>{articles.length} {articles.length === 1 ? 'article' : 'articles'} in this category.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      {articles.length > 0 ? (
+        <div class="grid grid--3">
+          {articles.map((a) => <ArticleCard article={a} />)}
+        </div>
+      ) : (
+        <div class="empty">No articles published in this category yet. The first ones are being written.</div>
+      )}
+      <div class="btn-row" style="margin-top:2rem">
+        <a class="btn btn--ghost" href={url('/articles/')}>← All articles</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

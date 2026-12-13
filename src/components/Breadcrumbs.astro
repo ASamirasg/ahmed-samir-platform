@@ -1,0 +1,17 @@
+---
+import { url } from '../lib/url';
+interface Item { label: string; href?: string }
+interface Props { items: Item[] }
+const { items } = Astro.props;
+---
+<nav class="breadcrumb" aria-label="Breadcrumb">
+  <a href={url('/')}>Home</a>
+  {items.map((item, i) => (
+    <>
+      <span aria-hidden="true">/</span>
+      {item.href && i < items.length - 1
+        ? <a href={url(item.href)}>{item.label}</a>
+        : <span aria-current="page">{item.label}</span>}
+    </>
+  ))}
+</nav>

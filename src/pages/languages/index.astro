@@ -1,0 +1,61 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Icon from '../../components/Icon.astro';
+import { languages } from '../../lib/content';
+import { url } from '../../lib/url';
+---
+<BaseLayout
+  title="Languages — اللغات"
+  description="Language learning hub: English, Spanish and German, each with a roadmap from A1 to C2 and resources organised by grammar, vocabulary, listening, speaking, reading and writing."
+  path="/languages/"
+>
+  <section class="page-head">
+    <div class="container">
+      <Breadcrumbs items={[{ label: 'Languages' }]} />
+      <p class="eyebrow">اللغات</p>
+      <h1>Languages</h1>
+      <p>{languages.intro}</p>
+      <div class="page-head__badges">
+        <span class="badge">{languages.languages.length} languages</span>
+        <span class="badge">{languages.levels.length} levels</span>
+        <span class="badge">{languages.skills.length} skills</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid grid--3">
+        {languages.languages.map((l) => (
+          <a class="card" href={url(`/languages/${l.id}/`)}>
+            <span class="card__icon"><Icon name="globe" /></span>
+            <span class="card__meta">{l.native}</span>
+            <h3>{l.title}</h3>
+            <p>{l.summary}</p>
+            <span class="card__foot">{l.roadmap.length} levels · open roadmap <span class="card__arrow" aria-hidden="true">→</span></span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--gray">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Levels</p>
+        <h2>The same scale for every language</h2>
+        <p>Resources are tagged by level, so the roadmap and the material always line up.</p>
+      </div>
+      <div class="grid grid--3">
+        {languages.levels.map((lv) => (
+          <div class="panel">
+            <p class="card__meta">{lv.label}</p>
+            <h3>{lv.name}</h3>
+            <p class="small muted">{lv.note}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,2019 @@
+{
+ "id": "access-360",
+ "title": "Access 360°",
+ "tagline": "Professional Learning Track",
+ "subtitle": "From Fundamentals to Professional Practice",
+ "summary": "A complete learning pathway through access network engineering: access technologies, PON principles, OLT and ONU configuration, service flows, FTTH design, quantity calculation and practical outside plant work.",
+ "status": "published",
+ "order": 1,
+ "icon": "access",
+ "curriculumStatus": "published",
+ "curriculumNote": "The chapter structure below is Ahmed's own outline, published without additions or rewording.",
+ "overview": [
+  "Access 360° is the track that takes an engineer from the edge of the network to the equipment room. It starts with why access networks exist and how they evolved, moves through the principles of xDSL, GPON and XG(S)-PON, and then goes into the work itself: VLANs and service flows on Huawei access equipment, OLT and ONU operations, data service configuration, ODN engineering, FTTH design, quantity calculation and the practical outside plant steps that end in a handover.",
+  "The track is built chapter by chapter the way the material is actually taught: concepts first, then the architecture, then the service flows, then the configuration on the equipment, then the field work that proves the design holds. Chapter 00 sets the professional requirements and the HCIA-Access certification context before the technical chapters begin.",
+  "Every chapter is structured the same way, so the material can be studied in order, or used as a reference when a specific technology or configuration comes up in the field."
+ ],
+ "audience": [
+  "Engineers starting in access networks who need the full picture, not isolated vendor commands",
+  "FTTH and outside plant engineers who design or build access networks",
+  "Field and commissioning engineers working on GPON and xDSL equipment",
+  "Engineers preparing for Huawei HCIA-Access certification",
+  "Technical staff moving from transmission or core work into access"
+ ],
+ "outcomes": [
+  "Explain access network development, principles, configurations and basic concepts (Chapter 00 objectives)",
+  "Describe the technical principles behind xDSL, GPON and XG(S)-PON and the differences between access technologies",
+  "Place access network equipment in an architecture and read a network diagram",
+  "Configure VLANs and service flows on Huawei access equipment, and perform basic OLT and ONU operations",
+  "Establish and forward a service flow end to end, from PPPoE or DHCP to the ONU service interface",
+  "Maintain the ODN and use the NMS at a basic level",
+  "Design an FTTH network, calculate quantities and build the BOQ behind the design",
+  "Carry out practical outside plant work: route survey, ducts, manholes, cable pulling and blowing, splicing, OTDR testing and handover"
+ ],
+ "prerequisites": [
+  "Basic network concepts: Ethernet, IP addressing, VLANs (Chapter 02 revises these)",
+  "Comfort reading technical English, since the course material and the certification are in English",
+  "No prior access network experience required for Chapter 00"
+ ],
+ "careers": [
+  "Access network engineer",
+  "FTTH design engineer",
+  "Field engineer (GPON / xDSL)",
+  "Commissioning and handover engineer",
+  "Operation and maintenance engineer",
+  "Network planning engineer"
+ ],
+ "certifications": [
+  {
+   "name": "Huawei HCIA-Access",
+   "note": "Chapter 00.3 covers the certification and the knowledge system it tests."
+  }
+ ],
+ "modules": [],
+ "curriculum": {
+  "code": "",
+  "title": "Access 360",
+  "children": [
+   {
+    "title": "Course Guide",
+    "code": "00",
+    "children": [
+     {
+      "title": "Course Introduction",
+      "code": "00.1",
+      "children": [
+       {
+        "title": "Rapid Development of Access Networks",
+        "code": "00.1.1"
+       },
+       {
+        "title": "Increasing Market Demand",
+        "code": "00.1.2"
+       },
+       {
+        "title": "Growing Need for Access Network Professionals",
+        "code": "00.1.3"
+       }
+      ]
+     },
+     {
+      "title": "Engineer Requirements",
+      "code": "00.2",
+      "children": [
+       {
+        "title": "Professional Access Knowledge",
+        "code": "00.2.1"
+       },
+       {
+        "title": "Practical Technical Skills",
+        "code": "00.2.2"
+       },
+       {
+        "title": "Understanding Access Network Architecture",
+        "code": "00.2.3"
+       },
+       {
+        "title": "Planning Access Networks",
+        "code": "00.2.4"
+       },
+       {
+        "title": "Deploying Access Networks",
+        "code": "00.2.5"
+       },
+       {
+        "title": "Maintaining Access Networks",
+        "code": "00.2.6"
+       }
+      ]
+     },
+     {
+      "title": "HCIA-Access Certification",
+      "code": "00.3",
+      "children": [
+       {
+        "title": "Basic Access Network Knowledge System",
+        "code": "00.3.1"
+       },
+       {
+        "title": "Understanding Access Network Products",
+        "code": "00.3.2"
+       },
+       {
+        "title": "Understanding Deployment Solutions",
+        "code": "00.3.3"
+       },
+       {
+        "title": "Building a Professional Career",
+        "code": "00.3.4"
+       }
+      ]
+     },
+     {
+      "title": "Course Objectives",
+      "code": "00.4",
+      "children": [
+       {
+        "title": "Access Network Development",
+        "code": "00.4.1"
+       },
+       {
+        "title": "Access Network Principles",
+        "code": "00.4.2"
+       },
+       {
+        "title": "Access Network Configurations",
+        "code": "00.4.3"
+       },
+       {
+        "title": "Basic Access Network Concepts",
+        "code": "00.4.4"
+       },
+       {
+        "title": "Practical Service Configuration",
+        "code": "00.4.5"
+       }
+      ]
+     },
+     {
+      "title": "What You Will Learn",
+      "code": "00.5",
+      "children": [
+       {
+        "title": "Technical Principles",
+        "code": "00.5.1"
+       },
+       {
+        "title": "Application Scenarios",
+        "code": "00.5.2"
+       },
+       {
+        "title": "Differences Between Access Technologies",
+        "code": "00.5.3"
+       },
+       {
+        "title": "Service Flow Establishment",
+        "code": "00.5.4"
+       },
+       {
+        "title": "Service Flow Forwarding",
+        "code": "00.5.5"
+       }
+      ]
+     },
+     {
+      "title": "Course Logical Structure",
+      "code": "00.6",
+      "children": [
+       {
+        "title": "Access Network System Overview",
+        "code": "00.6.1",
+        "children": [
+         {
+          "title": "Access Network Evolution and Application",
+          "code": "00.6.1.1"
+         }
+        ]
+       },
+       {
+        "title": "Basic Network Knowledge",
+        "code": "00.6.2",
+        "children": [
+         {
+          "title": "Network Communication Basics",
+          "code": "00.6.2.1"
+         },
+         {
+          "title": "VLAN Technology Principle",
+          "code": "00.6.2.2"
+         },
+         {
+          "title": "Routing Basics",
+          "code": "00.6.2.3"
+         }
+        ]
+       },
+       {
+        "title": "xPON Principles and Applications",
+        "code": "00.6.3",
+        "children": [
+         {
+          "title": "PON System Overview",
+          "code": "00.6.3.1"
+         },
+         {
+          "title": "GPON Principles",
+          "code": "00.6.3.2"
+         },
+         {
+          "title": "XG(S)-PON Principles",
+          "code": "00.6.3.3"
+         },
+         {
+          "title": "xDSL Principles and Applications",
+          "code": "00.6.3.4"
+         },
+         {
+          "title": "Vectoring and G.fast Principles",
+          "code": "00.6.3.5"
+         }
+        ]
+       },
+       {
+        "title": "Data Service Configuration and Implementation",
+        "code": "00.6.4",
+        "children": [
+         {
+          "title": "PPP and PPPoE Protocols",
+          "code": "00.6.4.1"
+         },
+         {
+          "title": "DHCP Principles",
+          "code": "00.6.4.2"
+         },
+         {
+          "title": "ONU Service Interfaces",
+          "code": "00.6.4.3"
+         },
+         {
+          "title": "VLANs and Service Flows of Huawei Access Network",
+          "code": "00.6.4.4"
+         },
+         {
+          "title": "GPON OLT Basic Operations",
+          "code": "00.6.4.5"
+         },
+         {
+          "title": "GPON ONU Basic Operations",
+          "code": "00.6.4.6"
+         },
+         {
+          "title": "GPON Data Service Configuration",
+          "code": "00.6.4.7"
+         }
+        ]
+       },
+       {
+        "title": "ODN Maintenance and NMS Overview",
+        "code": "00.6.5",
+        "children": [
+         {
+          "title": "ODN Engineering and Maintenance",
+          "code": "00.6.5.1"
+         },
+         {
+          "title": "NMS Basics",
+          "code": "00.6.5.2"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "Learning Approaches",
+      "code": "00.7",
+      "children": [
+       {
+        "title": "Understand the Technical Principles",
+        "code": "00.7.1"
+       },
+       {
+        "title": "Study the Network Architecture",
+        "code": "00.7.2"
+       },
+       {
+        "title": "Understand Service Flows",
+        "code": "00.7.3"
+       },
+       {
+        "title": "Practice Configuration Operations",
+        "code": "00.7.4"
+       },
+       {
+        "title": "Consolidate Knowledge Through Practice",
+        "code": "00.7.5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Access Network Evolution and Application",
+    "code": "01",
+    "children": [
+     {
+      "title": "Introduction to this Chapter",
+      "code": "01.0",
+      "children": [
+       {
+        "title": "Wired Communication Access:",
+        "code": "01.0.1",
+        "description": "One of the oldest access technologies, playing an important role in telecommunications networks."
+       },
+       {
+        "title": "Physical Transmission Media:",
+        "code": "01.0.2",
+        "description": "Wired access uses three main transmission media: Copper Cable, Coaxial Cable, and Optical Fiber."
+       },
+       {
+        "title": "Access Network Evolution:",
+        "code": "01.0.3",
+        "description": "Access technologies have evolved to meet increasing demands for higher bandwidth, faster Internet, and better service quality."
+       },
+       {
+        "title": "Common Wired Access Technologies:",
+        "code": "01.0.4",
+        "children": [
+         {
+          "title": "xDSL (ADSL, ADSL2+, VDSL2)",
+          "code": "01.0.4.1",
+          "description": "xDSL Technology: Uses existing copper telephone lines to provide broadband services. Its performance is affected by transmission distance and copper quality.",
+          "children": [
+           {
+            "title": "Copper",
+            "description": "DSL Technologies Distance Sensitivity"
+           }
+          ]
+         },
+         {
+          "title": "HFC (Hybrid Fiber-Coaxial)",
+          "code": "01.0.4.2",
+          "description": "HFC Technology: Combines Fiber Optics and Coaxial Cables to deliver broadband services, commonly used in cable networks.",
+          "children": [
+           {
+            "title": "Optical Fiber",
+            "description": "Coaxial Cable Broadband"
+           }
+          ]
+         },
+         {
+          "title": "PON (Passive Optical Network)",
+          "code": "01.0.4.3",
+          "description": "PON Technology: Uses optical fibers and passive optical splitters to connect multiple subscribers through a shared optical distribution network. PON Architecture: The main components include OLT, ODN, Optical Splitter, and ONT.",
+          "children": [
+           {
+            "title": "Optical Fiber",
+            "description": "Passive Splitter OLT ONU/ONT"
+           }
+          ]
+         },
+         {
+          "title": "Active Ethernet",
+          "code": "01.0.4.4",
+          "description": "Active Ethernet: Uses fiber connections and active switching equipment to provide flexible network connectivity.",
+          "children": [
+           {
+            "title": "Optical Fiber",
+            "description": "Active Switches"
+           }
+          ]
+         },
+         {
+          "title": "Comparison Criteria",
+          "code": "01.0.4.5",
+          "description": "Technology Comparison: Access technologies are evaluated based on Bandwidth, Transmission Distance, Cost, Reliability, Scalability, and Maintenance.",
+          "children": [
+           {
+            "title": "BW",
+            "description": "Distance Cost Reliability Scalability Maintenance"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "title": "Ethernet Encapsulation:",
+        "code": "01.0.5",
+        "description": "Ethernet frames are encapsulated using GEM (GPON Encapsulation Method) for transmission over GPON networks."
+       },
+       {
+        "title": "Ethernet Decapsulation:",
+        "code": "01.0.6",
+        "description": "The receiving GPON equipment extracts the original Ethernet traffic from the GEM transmission format."
+       },
+       {
+        "title": "Main Learning Objective: Understand wired access technologies, compare their advantages and disadvantages, and understand Ethernet data encapsulation and decapsulation in PON networks.",
+        "code": "01.0.7"
+       }
+      ]
+     },
+     {
+      "title": "Overview and Evolution of Access Network",
+      "code": "01.1",
+      "children": [
+       {
+        "title": "Foreward",
+        "code": "01.1.1",
+        "children": [
+         {
+          "title": "Access Network Position and Role",
+          "code": "1",
+          "children": [
+           {
+            "title": "Located at the Edge of Telecommunication Network",
+            "description": "Accessing End-User Services Converging Various End-User Services"
+           }
+          ]
+         },
+         {
+          "title": "Wired Communication Access",
+          "code": "2",
+          "children": [
+           {
+            "title": "Long History in Telecommunications",
+            "description": "Important Role in Network Development"
+           }
+          ]
+         },
+         {
+          "title": "Access Network Technology Evolution",
+          "code": "3",
+          "children": [
+           {
+            "title": "Narrowband Voice Access",
+            "description": "xDSL Broadband Access Coaxial Cable Broadband Access Optical Access Increasing Access Bandwidth Driven by Service Requirements"
+           }
+          ]
+         },
+         {
+          "title": "PON-Based Optical Access",
+          "code": "4",
+          "children": [
+           {
+            "title": "P2MP Architecture",
+            "children": [
+             {
+              "title": "Point-to-Multipoint"
+             }
+            ]
+           },
+           {
+            "title": "Passive Optical Network",
+            "description": "Applications",
+            "children": [
+             {
+              "title": "Telecommunications Access Layer",
+              "description": "Campus Network LAN"
+             },
+             {
+              "title": "Mainstream Optical LAN Technology",
+              "description": "Powerful Service-Carrying Capability"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "title": "Objectives",
+        "code": "01.1.2",
+        "children": [
+         {
+          "title": "Access Network Position",
+          "code": "1",
+          "children": [
+           {
+            "title": "Position of Wired Access Network",
+            "description": "Role in Telecommunication Networks"
+           }
+          ]
+         },
+         {
+          "title": "Wired Access Evolution",
+          "code": "2",
+          "children": [
+           {
+            "title": "Evolution Background",
+            "description": "Technical Features Different Wired Access Technologies"
+           }
+          ]
+         },
+         {
+          "title": "PON Technology",
+          "code": "3",
+          "children": [
+           {
+            "title": "PON Characteristics",
+            "description": "PON Advantages"
+           },
+           {
+            "title": "PON Campus Applications",
+            "code": "4",
+            "children": [
+             {
+              "title": "PON-Based Wired Access",
+              "description": "Campus Network Applications Typical Application Scenarios"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "title": "Ethernet Data Transmission",
+          "code": "5",
+          "children": [
+           {
+            "title": "Ethernet Encapsulation",
+            "description": "Ethernet Decapsulation Data Transmission in PON Network"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "title": "Contents",
+        "code": "01.1.3",
+        "children": [
+         {
+          "title": "Overview and Evolution of Access Network",
+          "code": "01",
+          "children": [
+           {
+            "title": "Access Network Overview",
+            "code": "01.1",
+            "children": [
+             {
+              "title": "Basic Concepts of Access Network in Telecommunication Network",
+              "code": "01.1.1"
+             },
+             {
+              "title": "Position of the Access Network in the Telecom Network",
+              "code": "01.1.2",
+              "children": [
+               {
+                "title": "Wireless",
+                "description": "Wired",
+                "children": [
+                 {
+                  "title": "PON",
+                  "children": [
+                   {
+                    "title": "Fiber Based Network"
+                   }
+                  ]
+                 },
+                 {
+                  "title": "PSTN",
+                  "children": [
+                   {
+                    "title": "Copper Based Network"
+                   }
+                  ]
+                 }
+                ]
+               }
+              ]
+             },
+             {
+              "title": "Background: User Service Development Promotes Access Technology Development",
+              "code": "01.1.3",
+              "children": [
+               {
+                "title": "Voice Services",
+                "code": "1",
+                "children": [
+                 {
+                  "title": "Voice communication only",
+                  "description": "Narrowband services Fixed network bandwidth requirement"
+                 }
+                ]
+               },
+               {
+                "title": "Basic Internet Services",
+                "code": "2",
+                "children": [
+                 {
+                  "title": "Simple web browsing",
+                  "children": [
+                   {
+                    "title": "Text",
+                    "description": "Pictures"
+                   }
+                  ]
+                 },
+                 {
+                  "title": "Simple instant messaging",
+                  "children": [
+                   {
+                    "title": "Text transmission",
+                    "description": "Picture transmission"
+                   }
+                  ]
+                 }
+                ]
+               },
+               {
+                "title": "Broadband Services",
+                "code": "3",
+                "children": [
+                 {
+                  "title": "Online Games",
+                  "description": "Online Videos Online Music Video Instant Messaging (Video IM)"
+                 },
+                 {
+                  "title": "High-Definition Services",
+                  "code": "4",
+                  "children": [
+                   {
+                    "title": "HD online games",
+                    "description": "HD online video IPTV High-quality music HD instant messaging"
+                   }
+                  ]
+                 }
+                ]
+               },
+               {
+                "title": "Ultra-High-Definition and Multi-Service",
+                "code": "5",
+                "children": [
+                 {
+                  "title": "4K video / IPTV",
+                  "description": "Multi-service access",
+                  "children": [
+                   {
+                    "title": "Video surveillance"
+                   }
+                  ]
+                 },
+                 {
+                  "title": "Increasing Bandwidth Requirement",
+                  "code": "6",
+                  "children": [
+                   {
+                    "title": "More advanced services",
+                    "description": "Higher bandwidth demand Need for new access technologies"
+                   }
+                  ]
+                 }
+                ]
+               }
+              ]
+             },
+             {
+              "title": "Major Broadband Access Technologies",
+              "code": "01.1.4",
+              "children": [
+               {
+                "title": "EDGE",
+                "children": [
+                 {
+                  "title": "Digital Subscriber Line (xDSL)",
+                  "description": "Hybrid Fiber Coaxial (HFC) Power Line Communication (PLC) Ethernet LAN",
+                  "children": [
+                   {
+                    "title": "Twisted Pair Media"
+                   }
+                  ]
+                 },
+                 {
+                  "title": "Optical Access",
+                  "children": [
+                   {
+                    "title": "Passive Optical Network (PON)"
+                   },
+                   {
+                    "title": "Ethernet Optical Access"
+                   }
+                  ]
+                 }
+                ]
+               },
+               {
+                "title": "Wireless Access Technology",
+                "children": [
+                 {
+                  "title": "Wireless Mobile Access",
+                  "children": [
+                   {
+                    "title": "GPRS",
+                    "description": "EDGE 3G 4G / LTE 5G"
+                   }
+                  ]
+                 },
+                 {
+                  "title": "WIFI",
+                  "children": [
+                   {
+                    "title": "Wi-Fi 6",
+                    "description": "Satellite Data Transmission"
+                   }
+                  ]
+                 }
+                ]
+               }
+              ]
+             },
+             {
+              "title": "Development of xDSL Technology",
+              "code": "01.1.5",
+              "children": [
+               {
+                "title": "ISDN",
+                "description": "HDSL ADSL VDSL ADSL2+ VDSL2"
+               }
+              ]
+             },
+             {
+              "title": "xDSL Performance Summary",
+              "code": "01.1.6",
+              "children": [
+               {
+                "title": "xDSL Technologies",
+                "code": "1",
+                "children": [
+                 {
+                  "title": "ADSL",
+                  "children": [
+                   {
+                    "title": "Asymmetric",
+                    "description": "Downstream: 8 Mbit/s Upstream: 640 kbit/s Maximum Distance: 6 km Wire Pair: 1",
+                    "children": [
+                     {
+                      "title": "POTS: Supported"
+                     }
+                    ]
+                   }
+                  ]
+                 },
+                 {
+                  "title": "ADSL2+",
+                  "children": [
+                   {
+                    "title": "Asymmetric",
+                    "description": "Downstream: 24 Mbit/s Upstream: 1.5 Mbit/s Maximum Distance: 6 km Wire Pair: 1 POTS: Supported"
+                   }
+                  ]
+                 },
+                 {
+                  "title": "VDSL",
+                  "children": [
+                   {
+                    "title": "Symmetric / Asymmetric",
+                    "description": "Downstream: 52 Mbit/s Upstream: 26 Mbit/s Maximum Distance: 1.5 km Wire Pair: 1 POTS: Supported"
+                   }
+                  ]
+                 },
+                 {
+                  "title": "VDSL2",
+                  "children": [
+                   {
+                    "title": "Symmetric / Asymmetric",
+                    "description": "Downstream: 100 Mbit/s Upstream: 100 Mbit/s Maximum Distance: 1 km Wire Pair: 1 POTS: Supported"
+                   }
+                  ]
+                 },
+                 {
+                  "title": "G.fast",
+                  "children": [
+                   {
+                    "title": "Symmetric / Asymmetric",
+                    "description": "Maximum Speed: 1 Gbit/s Maximum Distance: 0.25 km Wire Pair: 1 POTS: Supported"
+                   }
+                  ]
+                 }
+                ]
+               },
+               {
+                "title": "Performance Factors",
+                "code": "2",
+                "children": [
+                 {
+                  "title": "Symmetry",
+                  "children": [
+                   {
+                    "title": "Downstream",
+                    "description": "Upstream"
+                   }
+                  ]
+                 },
+                 {
+                  "title": "Transmission Rate",
+                  "description": "Maximum Transmission Distance Number of Wire Pairs POTS Support"
+                 }
+                ]
+               },
+               {
+                "title": "Key Observation",
+                "code": "3",
+                "children": [
+                 {
+                  "title": "Higher speed generally requires shorter copper loops",
+                  "description": "Different technologies support different transmission modes"
+                 }
+                ]
+               }
+              ]
+             },
+             {
+              "title": "Data and Voice Services Carried by xDSL",
+              "code": "01.1.7",
+              "children": [
+               {
+                "title": "xDSL Performance Summary",
+                "code": "1",
+                "children": [
+                 {
+                  "title": "ADSL",
+                  "children": [
+                   {
+                    "title": "Asymmetric",
+                    "description": "Downstream: Up to 8 Mbit/s Upstream: Up to 640 kbit/s"
+                   }
+                  ]
+                 },
+                 {
+                  "title": "ADSL2+",
+                  "children": [
+                   {
+                    "title": "Asymmetric"
+                   },
+                   {
+                    "title": "Downstream: Up to 24 Mbit/s",
+                    "description": "Upstream: Up to 1.5 Mbit/s"
+                   }
+                  ]
+                 },
+                 {
+                  "title": "VDSL",
+                  "children": [
+                   {
+                    "title": "Symmetric / Asymmetric"
+                   },
+                   {
+                    "title": "Downstream: Up to 52 Mbit/s",
+                    "description": "Upstream: Up to 26 Mbit/s"
+                   }
+                  ]
+                 },
+                 {
+                  "title": "VDSL2",
+                  "children": [
+                   {
+                    "title": "Symmetric / Asymmetric",
+                    "description": "Upstream: Up to 100 Mbit/s Downstream: Up to 100 Mbit/s"
+                   }
+                  ]
+                 },
+                 {
+                  "title": "G.fast",
+                  "children": [
+                   {
+                    "title": "Symmetric / Asymmetric",
+                    "description": "Maximum speed: Up to 1 Gbit/s"
+                   }
+                  ]
+                 },
+                 {
+                  "title": "Performance Factors",
+                  "children": [
+                   {
+                    "title": "Transmission Rate",
+                    "description": "Maximum Transmission Distance Copper Wire Pair POTS Support"
+                   }
+                  ]
+                 }
+                ]
+               },
+               {
+                "title": "Data and Voice Services Carried by xDSL",
+                "code": "2",
+                "children": [
+                 {
+                  "title": "Basic Concept",
+                  "children": [
+                   {
+                    "title": "Voice and Data transmitted simultaneously",
+                    "description": "Shared copper telephone line"
+                   },
+                   {
+                    "title": "Frequency Separation",
+                    "children": [
+                     {
+                      "title": "Low-pass Filter",
+                      "children": [
+                       {
+                        "title": "Passes Voice frequencies",
+                        "description": "Blocks higher-frequency Data signals"
+                       },
+                       {
+                        "title": "High-pass Filter",
+                        "children": [
+                         {
+                          "title": "Passes Data frequencies",
+                          "description": "Blocks lower-frequency Voice signals"
+                         }
+                        ]
+                       }
+                      ]
+                     }
+                    ]
+                   }
+                  ]
+                 },
+                 {
+                  "title": "Customer Side",
+                  "children": [
+                   {
+                    "title": "Telephone",
+                    "description": "Modem Splitter / Filters"
+                   }
+                  ]
+                 },
+                 {
+                  "title": "Network Side",
+                  "children": [
+                   {
+                    "title": "Splitter",
+                    "description": "DSLAM Internet"
+                   }
+                  ]
+                 },
+                 {
+                  "title": "Service Paths",
+                  "children": [
+                   {
+                    "title": "Voice",
+                    "children": [
+                     {
+                      "title": "Telephone",
+                      "description": "Low-Pass Filter Copper Pair PSTN"
+                     }
+                    ]
+                   },
+                   {
+                    "title": "Data",
+                    "children": [
+                     {
+                      "title": "Computer",
+                      "description": "Modem High-Pass Filter Copper Pair DSLAM Internet"
+                     }
+                    ]
+                   }
+                  ]
+                 }
+                ]
+               }
+              ]
+             },
+             {
+              "title": "xDSL: Contradiction between Bandwidth and Effective Transmission Distance",
+              "code": "01.1.8"
+             },
+             {
+              "title": "Optical Access Resolves the Conflict between Distance and Bandwidth",
+              "code": "01.1.9",
+              "children": [
+               {
+                "title": "Basic Concept",
+                "code": "1",
+                "children": [
+                 {
+                  "title": "Copper Line Attenuation",
+                  "description": "Signal Weakening Higher Frequency",
+                  "children": [
+                   {
+                    "title": "Higher Attenuation"
+                   }
+                  ]
+                 },
+                 {
+                  "title": "Longer Distance",
+                  "children": [
+                   {
+                    "title": "More Signal Attenuation"
+                   }
+                  ]
+                 }
+                ]
+               },
+               {
+                "title": "Relationship Between Bandwidth and Distance",
+                "code": "2",
+                "children": [
+                 {
+                  "title": "Higher Frequency Band",
+                  "children": [
+                   {
+                    "title": "Higher Potential Data Rate",
+                    "description": "Shorter Effective Transmission Distance"
+                   },
+                   {
+                    "title": "Lower Frequency Band",
+                    "children": [
+                     {
+                      "title": "Lower Potential Data Rate",
+                      "description": "Longer Transmission Distance"
+                     }
+                    ]
+                   }
+                  ]
+                 }
+                ]
+               },
+               {
+                "title": "Technology Evolution",
+                "code": "3",
+                "children": [
+                 {
+                  "title": "Telephone",
+                  "children": [
+                   {
+                    "title": "1876",
+                    "description": "Voice Around 4 kHz"
+                   }
+                  ]
+                 },
+                 {
+                  "title": "ADSL / ADSL2+",
+                  "children": [
+                   {
+                    "title": "(as shown in chart)",
+                    "code": "2002",
+                    "description": "Frequency Band: Around 2.2 MHz Longer Copper Loop"
+                   }
+                  ]
+                 },
+                 {
+                  "title": "VDSL2",
+                  "children": [
+                   {
+                    "title": "2004",
+                    "description": "Frequency Band: Around 17 MHz Higher Data Rate Shorter Distance"
+                   }
+                  ]
+                 },
+                 {
+                  "title": "Vectoring",
+                  "children": [
+                   {
+                    "title": "2012",
+                    "description": "Crosstalk Cancellation Improves DSL Performance"
+                   }
+                  ]
+                 },
+                 {
+                  "title": "SuperVector",
+                  "children": [
+                   {
+                    "title": "2015",
+                    "description": "Frequency Band: Around 35 MHz Higher Data Rate Shorter Distance"
+                   }
+                  ]
+                 },
+                 {
+                  "title": "G.fast / NG.fast",
+                  "children": [
+                   {
+                    "title": "G.fast",
+                    "children": [
+                     {
+                      "title": "Frequency Band:",
+                      "description": "Up to 106 MHz Very High Data Rate Very Short Copper Loop"
+                     }
+                    ]
+                   },
+                   {
+                    "title": "NG.fast",
+                    "children": [
+                     {
+                      "title": "Further Bandwidth and Speed Evolution"
+                     }
+                    ]
+                   }
+                  ]
+                 }
+                ]
+               },
+               {
+                "title": "Key Factors",
+                "code": "4",
+                "children": [
+                 {
+                  "title": "Frequency Band",
+                  "description": "Copper Cable Length Attenuation Crosstalk Signal Quality"
+                 }
+                ]
+               },
+               {
+                "title": "Main Conclusion",
+                "code": "5",
+                "children": [
+                 {
+                  "title": "Higher Bandwidth",
+                  "description": "Higher Potential Data Rate Shorter Effective Copper Distance"
+                 }
+                ]
+               }
+              ]
+             },
+             {
+              "title": "Typical PON Devices",
+              "code": "01.1.10",
+              "children": [
+               {
+                "title": "OLT",
+                "description": "ONU / MXU ONT"
+               }
+              ]
+             },
+             {
+              "title": "PON Technical Standard",
+              "code": "01.1.11"
+             },
+             {
+              "title": "Evolution Direction of PON Technology Standards",
+              "code": "01.1.12"
+             }
+            ]
+           },
+           {
+            "title": "Access Network Evolution",
+            "code": "01.2"
+           }
+          ]
+         },
+         {
+          "title": "PON Technology Features and Typical Applications",
+          "code": "02",
+          "children": [
+           {
+            "title": "PON Technology",
+            "description": "PON Features Typical Applications GPON"
+           }
+          ]
+         },
+         {
+          "title": "Data Encapsulation Process for PON Network",
+          "code": "03",
+          "children": [
+           {
+            "title": "Ethernet Data Encapsulation",
+            "description": "Ethernet Data Decapsulation"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "title": "PON Technology Features and Typical Application",
+      "code": "01.2"
+     },
+     {
+      "title": "Data Encapsulation Process for PON Network",
+      "code": "01.3"
+     },
+     {
+      "title": "Quiz",
+      "code": "01.4"
+     }
+    ]
+   },
+   {
+    "title": "Network Communication Basics",
+    "code": "02",
+    "children": [
+     {
+      "title": "Introduction to this Chapter",
+      "code": "02.0"
+     },
+     {
+      "title": "Overview of Data Communication",
+      "code": "02.1"
+     },
+     {
+      "title": "TCP/IP Protocol Stack",
+      "code": "02.3",
+      "children": [
+       {
+        "title": "TCP/IP Model Structure",
+        "code": "02.3.1"
+       },
+       {
+        "title": "Packet Encapsulation of TCP/IP Protocol Stack",
+        "code": "02.3.2"
+       },
+       {
+        "title": "IP Addressing and Routing",
+        "code": "02.3.3"
+       }
+      ]
+     },
+     {
+      "title": "Quiz",
+      "code": "02.4"
+     }
+    ]
+   },
+   {
+    "title": "VLAN Technology Principles",
+    "code": "03",
+    "children": [
+     {
+      "title": "Introduction to this Chapter",
+      "code": "03.0"
+     },
+     {
+      "title": "VLAN Overview",
+      "code": "03.1",
+      "children": [
+       {
+        "title": "The Cause of VLAN",
+        "code": "03.1.1"
+       },
+       {
+        "title": "The Division Method of VLAN",
+        "code": "03.1.2"
+       }
+      ]
+     },
+     {
+      "title": "VLAN Configuration and Implementation",
+      "code": "03.2",
+      "children": [
+       {
+        "title": "VLAN Link Type",
+        "code": "03.2.1"
+       },
+       {
+        "title": "VLAN Data Forwarding",
+        "code": "03.2.2"
+       }
+      ]
+     },
+     {
+      "title": "VLAN Routing",
+      "code": "03.3",
+      "children": [
+       {
+        "title": "Principle of VLAN Routing",
+        "code": "03.3.1"
+       },
+       {
+        "title": "VLAN Routing Configuration and Implementation",
+        "code": "03.3.2"
+       }
+      ]
+     },
+     {
+      "title": "Features of VLAN in the Access Network",
+      "code": "03.4"
+     },
+     {
+      "title": "Quiz",
+      "code": "03.5"
+     }
+    ]
+   },
+   {
+    "title": "Routing Basics",
+    "code": "04",
+    "children": [
+     {
+      "title": "Introduction to this Chapter",
+      "code": "04.0"
+     },
+     {
+      "title": "Routing Protocols Basics",
+      "code": "04.1",
+      "children": [
+       {
+        "title": "IP Routing Table",
+        "code": "04.1.1"
+       },
+       {
+        "title": "Classification of Routes",
+        "code": "04.1.2"
+       }
+      ]
+     },
+     {
+      "title": "Static Route Introduction",
+      "code": "04.2"
+     },
+     {
+      "title": "VLAN Routing",
+      "code": "04.3"
+     },
+     {
+      "title": "Quiz",
+      "code": "04.4"
+     }
+    ]
+   },
+   {
+    "title": "PON Network Overview",
+    "code": "05",
+    "children": [
+     {
+      "title": "Introduction to this Chapter",
+      "code": "05.0"
+     },
+     {
+      "title": "PON Network Overview",
+      "code": "05.1"
+     },
+     {
+      "title": "Introduction to PON Devices",
+      "code": "05.2",
+      "children": [
+       {
+        "title": "OLT",
+        "code": "05.2.1"
+       },
+       {
+        "title": "ONU",
+        "code": "05.2.2"
+       }
+      ]
+     },
+     {
+      "title": "QUIZ",
+      "code": "05.3"
+     }
+    ]
+   },
+   {
+    "title": "GPON Principles",
+    "code": "06",
+    "children": [
+     {
+      "title": "Introduction to this Chapter",
+      "code": "06.0"
+     },
+     {
+      "title": "GPON Network Architecture",
+      "code": "06.1"
+     },
+     {
+      "title": "GPON Protocol Analysis",
+      "code": "06.2"
+     },
+     {
+      "title": "Key GPON Technologies",
+      "code": "06.3"
+     },
+     {
+      "title": "Management and Service Provisioning Modes of the GPON System",
+      "code": "06.4"
+     },
+     {
+      "title": "GPON Networking Protection",
+      "code": "06.5"
+     },
+     {
+      "title": "Quiz",
+      "code": "06.6"
+     }
+    ]
+   },
+   {
+    "title": "XG(S)-PON Principles",
+    "code": "07",
+    "children": [
+     {
+      "title": "Introduction to this Chapter",
+      "code": "07.0"
+     },
+     {
+      "title": "System Overview",
+      "code": "07.1"
+     },
+     {
+      "title": "XG(S)-PON Technical Principles",
+      "code": "07.2",
+      "children": [
+       {
+        "title": "Basic Concepts",
+        "code": "07.2.1"
+       },
+       {
+        "title": "Key Technologies",
+        "code": "07.2.2"
+       }
+      ]
+     },
+     {
+      "title": "XG(S)-PON Typical Networking",
+      "code": "07.3"
+     },
+     {
+      "title": "Evolution from GPON to XG(S)-PON",
+      "code": "07.4"
+     },
+     {
+      "title": "Quiz",
+      "code": "07.5"
+     }
+    ]
+   },
+   {
+    "title": "xDSL Principles and Applications",
+    "code": "08",
+    "children": [
+     {
+      "title": "Introduction to this Chapter",
+      "code": "08.0"
+     },
+     {
+      "title": "xDSL Technology Overview",
+      "code": "08.1"
+     },
+     {
+      "title": "ADSL/ADSL2+ Technical Principles",
+      "code": "08.2"
+     },
+     {
+      "title": "Introduction to the VDSL/VDSL2 Technology",
+      "code": "08.3"
+     },
+     {
+      "title": "GPON MxU HSI Service Configuration",
+      "code": "08.4",
+      "children": [
+       {
+        "title": "ADSL2+ Port",
+        "code": "08.4.1"
+       },
+       {
+        "title": "VDSL2 Port",
+        "code": "08.4.2"
+       }
+      ]
+     },
+     {
+      "title": "Quiz",
+      "code": "08.5"
+     }
+    ]
+   },
+   {
+    "title": "Vectoring and G.fast Principles",
+    "code": "09",
+    "children": [
+     {
+      "title": "Introduction to This Chapter",
+      "code": "09.0"
+     },
+     {
+      "title": "xDSL Development",
+      "code": "09.1"
+     },
+     {
+      "title": "Vectoring Principle and Application",
+      "code": "09.2",
+      "children": [
+       {
+        "title": "Why Vectoring?",
+        "code": "09.2.1"
+       },
+       {
+        "title": "Vectoring Principles",
+        "code": "09.2.2"
+       },
+       {
+        "title": "Vectoring System Architecture",
+        "code": "09.2.3"
+       },
+       {
+        "title": "Vectoring Application Deployment",
+        "code": "09.2.4"
+       }
+      ]
+     },
+     {
+      "title": "G.fast Principle and Application",
+      "code": "09.3",
+      "children": [
+       {
+        "title": "Why G.fast?",
+        "code": "09.3.1"
+       },
+       {
+        "title": "G.fast Key Technology",
+        "code": "09.3.2"
+       },
+       {
+        "title": "G.fast Network Solution",
+        "code": "09.3.3"
+       }
+      ]
+     },
+     {
+      "title": "Vectoring and G.fast Service Configuration",
+      "code": "09.4",
+      "children": [
+       {
+        "title": "Vectoring Service Configuration",
+        "code": "09.4.1"
+       },
+       {
+        "title": "G.fast Service Configuration",
+        "code": "09.4.2"
+       }
+      ]
+     },
+     {
+      "title": "Quiz",
+      "code": "09.5"
+     }
+    ]
+   },
+   {
+    "title": "PPP and PPPoE",
+    "code": "10",
+    "children": [
+     {
+      "title": "Introduction to this Chapter",
+      "code": "10.0"
+     },
+     {
+      "title": "PPP Protocol",
+      "code": "10.1"
+     },
+     {
+      "title": "PPPoE Protocol",
+      "code": "10.2"
+     },
+     {
+      "title": "Quiz",
+      "code": "10.3"
+     }
+    ]
+   },
+   {
+    "title": "DHCP Principles",
+    "code": "11",
+    "children": [
+     {
+      "title": "Introduction to this Chapter",
+      "code": "11.0"
+     },
+     {
+      "title": "Basic DHCP Principles",
+      "code": "11.1"
+     },
+     {
+      "title": "DHCP Relay Principles",
+      "code": "11.2"
+     },
+     {
+      "title": "DHCP Networking Application",
+      "code": "11.3"
+     },
+     {
+      "title": "Quiz",
+      "code": "11.4"
+     }
+    ]
+   },
+   {
+    "title": "ONU Service Interface",
+    "code": "12",
+    "children": [
+     {
+      "title": "Introduction to this Chapter",
+      "code": "12.0"
+     },
+     {
+      "title": "Overview of ONU Deployment Scenarios and Interface Types",
+      "code": "12.1"
+     },
+     {
+      "title": "ONU Interface Description",
+      "code": "12.2"
+     },
+     {
+      "title": "Quiz",
+      "code": "12.3"
+     }
+    ]
+   },
+   {
+    "title": "VLAN and Service Flow of Huawei Access Network",
+    "code": "13",
+    "children": [
+     {
+      "title": "Introduction to this Chapter",
+      "code": "13.0"
+     },
+     {
+      "title": "Access Network VLAN",
+      "code": "13.1",
+      "children": [
+       {
+        "title": "VLAN Overview",
+        "code": "13.1.1"
+       },
+       {
+        "title": "VLAN Types (Standard VLAN, Amart VLAN, MUX VLAN, and Super VLAN)",
+        "code": "13.1.2"
+       },
+       {
+        "title": "VLAN Attributes (Common, Stacking, and QinQ)",
+        "code": "13.1.3"
+       },
+       {
+        "title": "VLAN Translation",
+        "code": "13.1.4"
+       },
+       {
+        "title": "VLAN Planning",
+        "code": "13.1.5"
+       },
+       {
+        "title": "VLAN Configuration",
+        "code": "13.1.6"
+       }
+      ]
+     },
+     {
+      "title": "Service Flow",
+      "code": "13.2"
+     },
+     {
+      "title": "Layer 2 Interoperation",
+      "code": "13.3"
+     },
+     {
+      "title": "Quiz",
+      "code": "13.4"
+     }
+    ]
+   },
+   {
+    "title": "GPON OLT Basic Operation",
+    "code": "14",
+    "children": [
+     {
+      "title": "Introduction to this Chapter",
+      "code": "14.0"
+     },
+     {
+      "title": "Device Connection",
+      "code": "14.1"
+     },
+     {
+      "title": "Introduction to Command Line Features",
+      "code": "14.2"
+     },
+     {
+      "title": "Basic System Operation",
+      "code": "14.3",
+      "children": [
+       {
+        "title": "Managing Operation Users",
+        "code": "14.3.1"
+       },
+       {
+        "title": "Basic System Configuration",
+        "code": "14.3.2"
+       },
+       {
+        "title": "Basic Hardware Operations",
+        "code": "14.3.3"
+       },
+       {
+        "title": "Basic System Operation-Lab",
+        "code": "14.3.4"
+       }
+      ]
+     },
+     {
+      "title": "Management Environment Configuration",
+      "code": "14.4"
+     },
+     {
+      "title": "Quiz",
+      "code": "14.5"
+     }
+    ]
+   },
+   {
+    "title": "GPON ONU Basic Operations",
+    "code": "15",
+    "children": [
+     {
+      "title": "Introduction to this Chapter",
+      "code": "15.0"
+     },
+     {
+      "title": "ONU Profile Types",
+      "code": "15.1"
+     },
+     {
+      "title": "Process of adding an ONU",
+      "code": "15.2"
+     },
+     {
+      "title": "ONU Service Deployment Example",
+      "code": "15.3",
+      "children": [
+       {
+        "title": "ONU Service Deployment Example-Example for Configuring Services on an ONU in OMCI Management Mode",
+        "code": "15.3.1"
+       },
+       {
+        "title": "Configuring an ONT in OMCI Managment Mode-Lab",
+        "code": "15.3.2"
+       },
+       {
+        "title": "ONU Service Deployment Example-Example for Configuring Services on an ONU in SNMP Management Mode",
+        "code": "15.3.3"
+       },
+       {
+        "title": "Configuring an ONU in SNMP Management Mode-Lab",
+        "code": "15.3.4"
+       }
+      ]
+     },
+     {
+      "title": "ONU Maintenance  and Query",
+      "code": "15.4"
+     },
+     {
+      "title": "Quiz",
+      "code": "15.5"
+     }
+    ]
+   },
+   {
+    "title": "GPON Data Service Configuration",
+    "code": "16",
+    "children": [
+     {
+      "title": "Introduction to this Chapter",
+      "code": "16.0"
+     },
+     {
+      "title": "Introduction to Data Services",
+      "code": "16.1",
+      "children": [
+       {
+        "title": "Introduction to Data Services-Basic Concepts",
+        "code": "16.1.1"
+       },
+       {
+        "title": "Service Forwarding Principles",
+        "code": "16.1.2"
+       },
+       {
+        "title": "Introduction to Data Planning",
+        "code": "16.1.3"
+       }
+      ]
+     },
+     {
+      "title": "Typical Scenarios and Configurations of Data Services",
+      "code": "16.2",
+      "children": [
+       {
+        "title": "ONT Configuration in OMCI Management Mode",
+        "code": "16.2.1"
+       },
+       {
+        "title": "ONU Configuration in SNMP Management Mode",
+        "code": "16.2.2"
+       }
+      ]
+     },
+     {
+      "title": "Data Service Maintenance",
+      "code": "16.3"
+     },
+     {
+      "title": "Quiz",
+      "code": "16.4"
+     }
+    ]
+   },
+   {
+    "title": "ODN Engineering and Maintenance",
+    "code": "17",
+    "children": [
+     {
+      "title": "Introduction to this Chapter",
+      "code": "17.0"
+     },
+     {
+      "title": "ODN Components",
+      "code": "17.1"
+     },
+     {
+      "title": "ODN Engineering Implementation",
+      "code": "17.2"
+     },
+     {
+      "title": "ODN Test and Acceptance",
+      "code": "17.3"
+     },
+     {
+      "title": "ODN Operation and Maintenance",
+      "code": "17.4"
+     },
+     {
+      "title": "Quiz",
+      "code": "17.5"
+     }
+    ]
+   },
+   {
+    "title": "NMS Basics",
+    "code": "18",
+    "children": [
+     {
+      "title": "Introduction to this Chapter",
+      "code": "18.0"
+     },
+     {
+      "title": "NMS Architecture",
+      "code": "18.1"
+     },
+     {
+      "title": "SNMP",
+      "code": "18.2"
+     },
+     {
+      "title": "Overview of Huawei Access Network Management System",
+      "code": "18.3"
+     },
+     {
+      "title": "eSight",
+      "code": "18.4"
+     },
+     {
+      "title": "iManager U2000",
+      "code": "18.5"
+     },
+     {
+      "title": "iMaster NCE-FAN",
+      "code": "18.6"
+     },
+     {
+      "title": "Quiz",
+      "code": "18.7"
+     }
+    ]
+   },
+   {
+    "title": "FTTH Network Design",
+    "code": "19",
+    "children": [
+     {
+      "title": "Introduction to this Chapter",
+      "code": "19.0"
+     },
+     {
+      "title": "What a Design Must Deliver",
+      "code": "19.1"
+     },
+     {
+      "title": "Design Inputs and Rules",
+      "code": "19.2"
+     },
+     {
+      "title": "The Toolset as One Chain",
+      "code": "19.3"
+     },
+     {
+      "title": "QGIS: Spatial Design",
+      "code": "19.4"
+     },
+     {
+      "title": "Google Earth: Checking the Route",
+      "code": "19.5"
+     },
+     {
+      "title": "AutoCAD: The Design Sheet",
+      "code": "19.6"
+     },
+     {
+      "title": "Design Review and Release to Build",
+      "code": "19.7"
+     },
+     {
+      "title": "Quiz",
+      "code": "19.8"
+     }
+    ]
+   },
+   {
+    "title": "Quantity Calculation and BOQ",
+    "code": "20",
+    "children": [
+     {
+      "title": "Introduction to this Chapter",
+      "code": "20.0"
+     },
+     {
+      "title": "From Drawing to Quantities",
+      "code": "20.1"
+     },
+     {
+      "title": "The BOQ Sheet",
+      "code": "20.2"
+     },
+     {
+      "title": "Excel for the BOQ",
+      "code": "20.3"
+     },
+     {
+      "title": "Pricing the BOQ",
+      "code": "20.4"
+     },
+     {
+      "title": "Checking the Numbers",
+      "code": "20.5"
+     },
+     {
+      "title": "The BOQ in the Project",
+      "code": "20.6"
+     },
+     {
+      "title": "Quiz",
+      "code": "20.7"
+     }
+    ]
+   },
+   {
+    "title": "Practical OSP Work",
+    "code": "21",
+    "children": [
+     {
+      "title": "Introduction to this Chapter",
+      "code": "21.0",
+      "children": []
+     },
+     {
+      "title": "Route Survey",
+      "code": "21.1"
+     },
+     {
+      "title": "Duct and Microduct",
+      "code": "21.2"
+     },
+     {
+      "title": "Manholes and Handholes",
+      "code": "21.3"
+     },
+     {
+      "title": "Pulling and Blowing Cable",
+      "code": "21.4"
+     },
+     {
+      "title": "Splicing and Closures",
+      "code": "21.5"
+     },
+     {
+      "title": "OTDR Testing and Handover",
+      "code": "21.6"
+     },
+     {
+      "title": "As-built and Handover",
+      "code": "21.7"
+     },
+     {
+      "title": "Quiz",
+      "code": "21.8"
+     }
+    ]
+   }
+  ]
+ },
+ "resources": [
+  {
+   "label": "Access 360 chapter folders (Drive)",
+   "type": "drive-folder",
+   "url": "",
+   "public": false,
+   "note": "Per-cohort. Not published on the site."
+  }
+ ],
+ "relatedArticles": [
+  "gpon-vs-xgs-pon",
+  "ftth-design-checklist",
+  "reading-an-otdr-trace"
+ ]
+}

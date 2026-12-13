@@ -1,0 +1,15 @@
+---
+import { site } from '../lib/content';
+interface Props { label?: string; message: string; class?: string }
+const { label = 'Enquire on WhatsApp', message, class: cls = 'btn btn--primary' } = Astro.props;
+const base = `https://wa.me/${site.whatsapp}`;
+---
+<a class={cls} href={base} data-wa-text={message} rel="noopener" target="_blank">{label}</a>
+<script is:inline>
+  document.querySelectorAll('a[data-wa-text]').forEach((a) => {
+    if (!a.dataset.ready) {
+      a.href = a.href.split('?')[0] + '?text=' + encodeURIComponent(a.dataset.waText);
+      a.dataset.ready = '1';
+    }
+  });
+</script>

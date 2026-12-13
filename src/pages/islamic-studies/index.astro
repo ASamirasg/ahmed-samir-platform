@@ -1,0 +1,57 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Icon from '../../components/Icon.astro';
+import { islamic } from '../../lib/content';
+import { url } from '../../lib/url';
+---
+<BaseLayout
+  title="Islamic Studies — العلوم الشرعية"
+  description="A separate section for the religious sciences: Quran and Tajweed, Aqeedah, Fiqh, Hadith, Seerah, Tafsir and broader Islamic studies, with references and resources."
+  path="/islamic-studies/"
+>
+  <section class="page-head">
+    <div class="container">
+      <Breadcrumbs items={[{ label: 'Islamic Studies' }]} />
+      <p class="eyebrow">العلوم الشرعية</p>
+      <h1>Islamic Studies</h1>
+      <p>{islamic.intro}</p>
+      <div class="page-head__badges">
+        <span class="badge">{islamic.categories.length} sections</span>
+        <span class="badge">العربية · English</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid grid--3">
+        {islamic.categories.map((c) => (
+          <a class="card" href={url(`/islamic-studies/${c.id}/`)}>
+            <span class="card__icon"><Icon name="book" /></span>
+            <span class="card__meta" dir="rtl" lang="ar">{c.titleAr}</span>
+            <h3>{c.title}</h3>
+            <p>{c.summary}</p>
+            <span class="card__foot">Open section <span class="card__arrow" aria-hidden="true">→</span></span>
+          </a>
+        ))}
+      </div>
+      <div class="notice" style="margin-top:2rem">{islamic.note}</div>
+    </div>
+  </section>
+
+  <section class="section section--gray">
+    <div class="container container-narrow">
+      <div class="section-head">
+        <p class="eyebrow">How this section works</p>
+        <h2>Each section holds the same four things</h2>
+      </div>
+      <div class="info-grid">
+        <div class="panel"><h3>Learning resources</h3><p class="small muted">Structured material: lessons, series and study notes.</p></div>
+        <div class="panel"><h3>Books &amp; references</h3><p class="small muted">Primary texts and established explanations.</p></div>
+        <div class="panel"><h3>External links</h3><p class="small muted">Checked sources outside this site.</p></div>
+        <div class="panel"><h3>Notes</h3><p class="small muted">Short notes written here, in Arabic or English.</p></div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

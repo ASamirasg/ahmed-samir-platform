@@ -1,0 +1,102 @@
+---
+import { courses, ARTICLE_CATEGORIES } from '../lib/content';
+import { url } from '../lib/url';
+const path = Astro.url.pathname.replace(import.meta.env.BASE_URL.replace(/\/$/, ''), '') || '/';
+const isActive = (href: string) => href === '/' ? path === '/' : path.startsWith(href.replace(/\/$/, ''));
+---
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="brand" href={url('/')} aria-label="AHMED SAMIR — home">
+      <span class="brand__mark" aria-hidden="true">AS</span>
+      <span class="brand__text">
+        <span class="brand__name">AHMED SAMIR</span>
+        <span class="brand__sub">Engineering &amp; Development</span>
+      </span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav" id="primary-nav" aria-label="Main">
+      <div class="nav__item"><a class="nav__link" href={url('/')} aria-current={isActive('/') ? 'page' : undefined}>Home</a></div>
+
+      <div class="nav__item" data-dropdown>
+        <button class="nav__link" type="button" aria-expanded="false" aria-controls="menu-courses">
+          Courses <span class="nav__caret" aria-hidden="true"></span>
+        </button>
+        <div class="nav__menu" id="menu-courses">
+          <a href={url('/courses/')}>All learning tracks <span class="nav__menu-sub">Five tracks, one architecture</span></a>
+          {courses.map((c) => (
+            <a href={url(`/courses/${c.id}/`)}>{c.title}<span class="nav__menu-sub">{c.subtitle}</span></a>
+          ))}
+        </div>
+      </div>
+
+      <div class="nav__item" data-dropdown>
+        <button class="nav__link" type="button" aria-expanded="false" aria-controls="menu-articles">
+          Articles <span class="nav__caret" aria-hidden="true"></span>
+        </button>
+        <div class="nav__menu" id="menu-articles">
+          <a href={url('/articles/')}>All articles <span class="nav__menu-sub">Knowledge Hub</span></a>
+          {ARTICLE_CATEGORIES.map((c) => (
+            <a href={url(`/articles/category/${c.id}/`)}>{c.label}</a>
+          ))}
+        </div>
+      </div>
+
+      <div class="nav__item"><a class="nav__link" href={url('/islamic-studies/')} aria-current={isActive('/islamic-studies') ? 'page' : undefined}>Islamic Studies</a></div>
+      <div class="nav__item"><a class="nav__link" href={url('/languages/')} aria-current={isActive('/languages') ? 'page' : undefined}>Languages</a></div>
+      <div class="nav__item"><a class="nav__link" href={url('/about/')} aria-current={isActive('/about') ? 'page' : undefined}>About</a></div>
+      <div class="nav__item"><a class="nav__link" href={url('/contact/')} aria-current={isActive('/contact') ? 'page' : undefined}>Contact</a></div>
+      <div class="nav__item"><a class="nav__link" href={url('/search/')} aria-current={isActive('/search') ? 'page' : undefined}>Search</a></div>
+    </nav>
+
+    <div class="header-actions">
+      <a class="btn btn--sm btn--primary" href={url('/contact/')}>Get in touch</a>
+    </div>
+  </div>
+</header>
+
+<script is:inline>
+  (function () {
+    const toggle = document.querySelector('.nav-toggle');
+    const nav = document.getElementById('primary-nav');
+    if (toggle && nav) {
+      toggle.addEventListener('click', () => {
+        const open = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', String(!open));
+        nav.dataset.open = String(!open);
+      });
+    }
+    document.querySelectorAll('[data-dropdown]').forEach((item) => {
+      const btn = item.querySelector('button.nav__link');
+      if (!btn) return;
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const open = item.dataset.open === 'true';
+        document.querySelectorAll('[data-dropdown]').forEach((other) => {
+          other.dataset.open = 'false';
+          const b = other.querySelector('button.nav__link');
+          if (b) b.setAttribute('aria-expanded', 'false');
+        });
+        item.dataset.open = String(!open);
+        btn.setAttribute('aria-expanded', String(!open));
+      });
+    });
+    document.addEventListener('click', () => {
+      document.querySelectorAll('[data-dropdown]').forEach((item) => {
+        item.dataset.open = 'false';
+        const b = item.querySelector('button.nav__link');
+        if (b) b.setAttribute('aria-expanded', 'false');
+      });
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        document.querySelectorAll('[data-dropdown]').forEach((item) => (item.dataset.open = 'false'));
+        if (nav) nav.dataset.open = 'false';
+        if (toggle) toggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+  })();
+</script>

@@ -1,0 +1,172 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Icon from '../components/Icon.astro';
+import MapVisual from '../components/MapVisual.astro';
+import CourseCard from '../components/CourseCard.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import CTABand from '../components/CTABand.astro';
+import { courses, site, resources, publishedArticles, curriculumStats, getCourse } from '../lib/content';
+import { url } from '../lib/url';
+
+const articles = (await publishedArticles()).slice(0, 3);
+const access = getCourse('access-360');
+const stats = access ? curriculumStats(access) : { chapters: 0, nodes: 0, topics: 0 };
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Person',
+      name: 'Ahmed Samir',
+      jobTitle: 'Telecommunications Engineer',
+      description: site.intro,
+      knowsAbout: site.owner.focus,
+      url: Astro.site?.toString(),
+    },
+    {
+      '@type': 'WebSite',
+      name: 'AHMED SAMIR',
+      alternateName: 'Ahmed Samir — Engineering & Professional Development',
+      url: Astro.site?.toString(),
+    },
+  ],
+};
+---
+<BaseLayout
+  title="AHMED SAMIR — Engineering & Professional Development"
+  description="A learning platform for telecommunications engineering: access and core networks, data analysis, project management and engineering design tools. Courses, articles and learning resources by Ahmed Samir."
+  path="/"
+  jsonLd={jsonLd}
+>
+  <section class="hero">
+    <div class="container hero__grid">
+      <div>
+        <p class="hero__kicker">Ahmed Samir</p>
+        <h1>Engineering &amp; Professional Development</h1>
+        <p class="hero__sub">Access networks, core networks, data and the controls that hold a project together.</p>
+        <p class="hero__intro">{site.intro}</p>
+        <div class="btn-row hero__cta">
+          <a class="btn btn--primary" href={url('/courses/')}>Explore courses</a>
+          <a class="btn btn--outline-light" href={url('/contact/')}>Contact me</a>
+        </div>
+        <div class="hero__stats">
+          <div class="hero__stat"><b>{courses.length}</b><span>Learning tracks</span></div>
+          <div class="hero__stat"><b>{stats.chapters}</b><span>Access 360 chapters</span></div>
+          <div class="hero__stat"><b>{stats.nodes}</b><span>Topics mapped</span></div>
+        </div>
+      </div>
+      <div class="hero__visual"><MapVisual /></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Learning tracks</p>
+        <h2>Five tracks, one architecture</h2>
+        <p>Each track is a full learning pathway with its own curriculum, learning resources and enquiry route. Access 360° is the deepest of the five: 22 chapters, every topic and sub-topic published.</p>
+      </div>
+      <div class="grid grid--3">
+        {courses.map((course) => <CourseCard course={course} />)}
+      </div>
+      <div class="btn-row" style="margin-top:1.8rem">
+        <a class="btn btn--ghost" href={url('/courses/')}>Compare all tracks →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--gray">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Knowledge hub</p>
+        <h2>Latest articles</h2>
+        <p>Technical notes written from the work: what a design has to deliver, how a trace reads, where two technologies actually differ.</p>
+      </div>
+      {articles.length > 0 ? (
+        <div class="grid grid--3">
+          {articles.map((article) => <ArticleCard article={article} />)}
+        </div>
+      ) : (
+        <div class="empty">The first articles are being published. The library opens with the Access 360° material.</div>
+      )}
+      <div class="btn-row" style="margin-top:1.8rem">
+        <a class="btn btn--ghost" href={url('/articles/')}>All articles →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Beyond engineering</p>
+        <h2>Other learning areas</h2>
+        <p>Kept separate from the engineering tracks, with their own structure and their own sources.</p>
+      </div>
+      <div class="grid grid--2">
+        <a class="card" href={url('/islamic-studies/')}>
+          <span class="card__icon"><Icon name="book" /></span>
+          <span class="card__meta">Islamic Studies · العلوم الشرعية</span>
+          <h3>Quran, Fiqh, Hadith, Seerah, Aqeedah, Tafsir</h3>
+          <p>Seven sections holding references, books, external lessons and notes, added only after review.</p>
+          <span class="card__foot">Open the section <span class="card__arrow" aria-hidden="true">→</span></span>
+        </a>
+        <a class="card" href={url('/languages/')}>
+          <span class="card__icon"><Icon name="globe" /></span>
+          <span class="card__meta">Languages · اللغات</span>
+          <h3>English, Spanish, German</h3>
+          <p>A roadmap per language from A1 to C2, with resources organised by skill: grammar, vocabulary, listening, speaking, reading, writing.</p>
+          <span class="card__foot">Open the hub <span class="card__arrow" aria-hidden="true">→</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--gray">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Resources</p>
+        <h2>Start here</h2>
+        <p>{resources.intro}</p>
+      </div>
+      <div class="grid grid--3">
+        {resources.items.map((item) => (
+          <a class="card" href={item.external ? item.href : url(item.href)}>
+            <span class="card__meta">{item.kind}</span>
+            <h3>{item.title}</h3>
+            <p>{item.description}</p>
+            <span class="card__foot">Open <span class="card__arrow" aria-hidden="true">→</span></span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="course-layout">
+        <div class="reveal">
+          <p class="eyebrow">About the creator</p>
+          <h2>{site.owner.name}</h2>
+          {site.owner.bio.map((p) => <p>{p}</p>)}
+          <div class="btn-row" style="margin-top:1.4rem">
+            <a class="btn btn--ghost" href={url('/about/')}>More about me →</a>
+          </div>
+        </div>
+        <aside class="course-aside">
+          <div class="course-aside__card">
+            <h4 style="margin-bottom:0.8rem">Focus</h4>
+            <ul class="check-list">
+              {site.owner.focus.map((f) => <li>{f}</li>)}
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <CTABand
+      title="Tell me which track you are looking at"
+      text={site.availability + ' Send the track name and I will reply with the current outline, prerequisites and what the course covers.'}
+    />
+  </section>
+</BaseLayout>

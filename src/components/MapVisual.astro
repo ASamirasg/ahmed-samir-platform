@@ -1,0 +1,48 @@
+---
+// Abstract global network: globe graticule, nodes and animated arcs.
+const nodes = [
+  { x: 78, y: 74 }, { x: 128, y: 52 }, { x: 172, y: 96 }, { x: 214, y: 60 },
+  { x: 258, y: 104 }, { x: 300, y: 70 }, { x: 340, y: 118 }, { x: 120, y: 132 },
+  { x: 196, y: 150 }, { x: 276, y: 152 }, { x: 330, y: 44 }, { x: 52, y: 122 },
+];
+const arcs = [
+  'M78 74 Q140 24 214 60', 'M214 60 Q268 34 330 44', 'M128 52 Q170 110 258 104',
+  'M52 122 Q120 96 172 96', 'M172 96 Q240 130 300 70', 'M120 132 Q160 168 196 150',
+  'M196 150 Q250 178 276 152', 'M276 152 Q316 138 340 118', 'M78 74 Q60 104 52 122',
+];
+---
+<div class="map-visual" aria-hidden="true">
+  <svg viewBox="0 0 400 210" role="presentation">
+    <defs>
+      <linearGradient id="arcGrad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#9b6bff" stop-opacity="0.15" />
+        <stop offset="50%" stop-color="#9b6bff" stop-opacity="0.85" />
+        <stop offset="100%" stop-color="#5eead4" stop-opacity="0.35" />
+      </linearGradient>
+      <radialGradient id="glowGrad" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.35" />
+        <stop offset="100%" stop-color="#7c3aed" stop-opacity="0" />
+      </radialGradient>
+    </defs>
+    <circle cx="200" cy="105" r="120" fill="url(#glowGrad)" />
+    <g stroke="#ffffff" stroke-opacity="0.10" fill="none">
+      <ellipse cx="200" cy="105" rx="168" ry="86" />
+      <ellipse cx="200" cy="105" rx="120" ry="86" />
+      <ellipse cx="200" cy="105" rx="62" ry="86" />
+      <ellipse cx="200" cy="105" rx="168" ry="52" />
+      <ellipse cx="200" cy="105" rx="168" ry="20" />
+      <line x1="32" y1="105" x2="368" y2="105" />
+    </g>
+    <g fill="none" stroke="url(#arcGrad)" stroke-width="1.1">
+      {arcs.map((d) => <path d={d} class="map-arc" />)}
+    </g>
+    <g>
+      {nodes.map((n, i) => (
+        <g>
+          <circle cx={n.x} cy={n.y} r="2" class="map-node" fill="#ffffff" fill-opacity={i % 3 === 0 ? 0.95 : 0.55} />
+          {i % 3 === 0 && <circle cx={n.x} cy={n.y} r="2.6" fill="#9b6bff" class="map-pulse" />}
+        </g>
+      ))}
+    </g>
+  </svg>
+</div>

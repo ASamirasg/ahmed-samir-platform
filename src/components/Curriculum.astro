@@ -1,0 +1,55 @@
+---
+import CurriculumNode from './CurriculumNode.astro';
+import { countNodes, curriculumStats, type Course } from '../lib/content';
+interface Props { course: Course }
+const { course } = Astro.props;
+const chapters = course.curriculum?.children ?? [];
+const stats = curriculumStats(course);
+---
+<div class="curriculum" id="curriculum">
+  <div class="curriculum__toolbar">
+    <p class="small muted" style="margin:0">
+      {stats.chapters} chapters · {stats.nodes} topics and sub-topics · kept exactly as written in the course outline.
+    </p>
+    <div class="btn-row">
+      <button class="btn btn--sm btn--ghost" type="button" data-curriculum="expand">Expand all</button>
+      <button class="btn btn--sm btn--ghost" type="button" data-curriculum="collapse">Collapse all</button>
+    </div>
+  </div>
+
+  {chapters.length === 0 && (
+    <div class="empty">
+      The chapter structure for this track is being written from Ahmed's own outline.
+      Until it is published here, the current outline is sent on request.
+    </div>
+  )}
+
+  {chapters.map((chapter, i) => {
+    const n = countNodes(chapter) - 1;
+    return (
+      <details class="chapter" open={i === 0} id={`chapter-${(chapter.code ?? String(i)).replace(/\./g, '-')}`}>
+        <summary>
+          {chapter.code && <span class="chapter__code">{chapter.code}</span>}
+          <span class="chapter__title">{chapter.title}</span>
+          <span class="chapter__count">{n === 0 ? '' : `${n} items`}</span>
+          <span class="chapter__chev" aria-hidden="true"></span>
+        </summary>
+        <div class="chapter__body">
+          {chapter.description && <p class="muted small">{chapter.description}</p>}
+          <ul class="tree">
+            {(chapter.children ?? []).map((child) => <CurriculumNode node={child} depth={0} />)}
+          </ul>
+        </div>
+      </details>
+    );
+  })}
+</div>
+
+<script is:inline>
+  document.querySelectorAll('[data-curriculum]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const open = btn.dataset.curriculum === 'expand';
+      document.querySelectorAll('#curriculum details').forEach((d) => (d.open = open));
+    });
+  });
+</script>

@@ -1,0 +1,67 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { islamic } from '../../lib/content';
+import { url } from '../../lib/url';
+
+export async function getStaticPaths() {
+  return islamic.categories.map((c) => ({ params: { category: c.id }, props: { category: c } }));
+}
+
+type Item = { title: string; url?: string; note?: string };
+
+const { category } = Astro.props;
+const raw = category as unknown as Record<string, Item[]>;
+const blocks = [
+  { key: 'resources', label: 'Learning resources', empty: 'No resources added yet.' },
+  { key: 'books', label: 'Books & references', empty: 'No books listed yet.' },
+  { key: 'links', label: 'External links', empty: 'No external links yet.' },
+  { key: 'notes', label: 'Notes', empty: 'No notes yet.' },
+].map((b) => ({ label: b.label, empty: b.empty, items: raw[b.key] ?? [] }));
+const total = blocks.reduce((s, b) => s + b.items.length, 0);
+---
+<BaseLayout
+  title={`${category.title} — Islamic Studies`}
+  description={`${category.title} (${category.titleAr}): ${category.summary}`}
+  path={`/islamic-studies/${category.id}/`}
+>
+  <section class="page-head">
+    <div class="container">
+      <Breadcrumbs items={[{ label: 'Islamic Studies', href: '/islamic-studies/' }, { label: category.title }]} />
+      <p class="eyebrow" dir="rtl" lang="ar">{category.titleAr}</p>
+      <h1>{category.title}</h1>
+      <p>{category.summary}</p>
+      <div class="page-head__badges">
+        <span class="badge">{total} items</span>
+        <span class="badge">العربية · English</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid grid--2">
+        {blocks.map((b) => (
+          <div class="panel">
+            <h3>{b.label}</h3>
+            {b.items.length > 0 ? (
+              <ul class="check-list">
+                {b.items.map((item) => (
+                  <li>
+                    {item.url ? <a href={item.url} rel="noopener">{item.title}</a> : item.title}
+                    {item.note && <span class="small muted"> — {item.note}</span>}
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <div class="empty">{b.empty} This section is filled as material is reviewed.</div>
+            )}
+          </div>
+        ))}
+      </div>
+      <div class="btn-row" style="margin-top:2rem">
+        <a class="btn btn--ghost" href={url('/islamic-studies/')}>← All sections</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

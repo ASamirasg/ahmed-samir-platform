@@ -1,0 +1,22 @@
+---
+import { url } from '../lib/url';
+interface Props { title?: string; text?: string; primaryLabel?: string; primaryHref?: string; secondaryLabel?: string; secondaryHref?: string }
+const {
+  title = 'Want the full outline for a track?',
+  text = 'Courses and materials are available on request. Tell me which track you are interested in and I will send the current outline, the prerequisites and what the course covers.',
+  primaryLabel = 'Request course information',
+  primaryHref = '/contact/',
+  secondaryLabel = 'See all tracks',
+  secondaryHref = '/courses/',
+} = Astro.props;
+---
+<div class="container">
+  <div class="cta-band reveal">
+    <h2>{title}</h2>
+    <p>{text}</p>
+    <div class="btn-row" style="margin-top:1.4rem">
+      <a class="btn btn--light" href={url(primaryHref)}>{primaryLabel}</a>
+      <a class="btn btn--outline-light" href={url(secondaryHref)}>{secondaryLabel}</a>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,57 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CourseCard from '../../components/CourseCard.astro';
+import CTABand from '../../components/CTABand.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { courses, site, curriculumStats } from '../../lib/content';
+const totalChapters = courses.reduce((s, c) => s + curriculumStats(c).chapters, 0);
+const totalTopics = courses.reduce((s, c) => s + curriculumStats(c).nodes, 0);
+---
+<BaseLayout
+  title="Courses — learning tracks"
+  description="Five professional learning tracks: Access 360°, Core 360°, Data Analysis, Project Management, and Design & Engineering Tools. Full curricula, learning resources and enquiry."
+  path="/courses/"
+>
+  <section class="page-head">
+    <div class="container">
+      <Breadcrumbs items={[{ label: 'Courses' }]} />
+      <h1>Learning tracks</h1>
+      <p>Five tracks under one architecture. Each has a full course page: overview, audience, outcomes, prerequisites, curriculum, resources and an enquiry route.</p>
+      <div class="page-head__badges">
+        <span class="badge">{courses.length} tracks</span>
+        <span class="badge">{totalChapters} chapters in Access 360°</span>
+        <span class="badge">{totalTopics} topics mapped</span>
+        <span class="badge">{site.availability}</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid grid--3">
+        {courses.map((course) => <CourseCard course={course} />)}
+      </div>
+      <div class="notice" style="margin-top:2rem">
+        Courses and materials are available on request. There are no prices on this site and no checkout: you review the curriculum, then ask for the current enrolment information for the track you want.
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--gray">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">How a track is built</p>
+        <h2>Every course page answers the same questions</h2>
+      </div>
+      <div class="grid grid--3">
+        <div class="card"><h3>What it covers</h3><p>An overview, the learning outcomes and the full curriculum chapter by chapter, not a marketing summary.</p></div>
+        <div class="card"><h3>Who it is for</h3><p>The audience it was written for, the prerequisites, and the jobs the track points at.</p></div>
+        <div class="card"><h3>What you get</h3><p>The learning resources, the certification path, related articles, and a direct line to ask about enrolment.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <CTABand />
+  </section>
+</BaseLayout>

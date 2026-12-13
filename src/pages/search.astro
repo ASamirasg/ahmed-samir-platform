@@ -1,0 +1,107 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { url } from '../lib/url';
+---
+<BaseLayout
+  title="Search"
+  description="Search courses, chapters, topics, articles, Islamic studies sections and language roadmaps."
+  path="/search/"
+  noindex
+>
+  <section class="page-head">
+    <div class="container">
+      <Breadcrumbs items={[{ label: 'Search' }]} />
+      <h1>Search</h1>
+      <p>Courses, chapters and topics, articles, Islamic studies sections and language roadmaps. Everything is searched in the browser; nothing is sent anywhere.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container container-narrow">
+      <div class="search-box">
+        <input type="search" id="q" placeholder="Try: GPON, OTDR, VLAN, Power BI, tajweed, German" aria-label="Search the site" autocomplete="off" />
+      </div>
+      <p class="small muted" id="search-status" style="margin-top:0.9rem">Type to search.</p>
+      <ul class="result-list" id="results"></ul>
+    </div>
+  </section>
+</BaseLayout>
+
+<script is:inline define:vars={{ indexUrl: url('/search-index.json') }}>
+  (function () {
+    const input = document.getElementById('q');
+    const status = document.getElementById('search-status');
+    const list = document.getElementById('results');
+    let index = null;
+    let loading = null;
+
+    function load() {
+      if (!loading) {
+        loading = fetch(indexUrl)
+          .then((r) => r.json())
+          .then((data) => (index = data))
+          .catch(() => (index = []));
+      }
+      return loading;
+    }
+
+    function render(items, q) {
+      list.innerHTML = '';
+      if (!q) {
+        status.textContent = 'Type to search.';
+        return;
+      }
+      status.textContent = items.length === 0 ? 'No results for "' + q + '".' : items.length + ' result' + (items.length === 1 ? '' : 's') + ' for "' + q + '"';
+      const frag = document.createDocumentFragment();
+      items.slice(0, 40).forEach((item) => {
+        const li = document.createElement('li');
+        const kind = document.createElement('div');
+        kind.className = 'result-kind';
+        kind.textContent = item.kind;
+        const a = document.createElement('a');
+        a.href = item.url;
+        a.textContent = item.title;
+        const p = document.createElement('p');
+        const text = item.text || '';
+        const at = text.toLowerCase().indexOf(q.toLowerCase());
+        p.textContent = at > -1 ? '…' + text.slice(Math.max(0, at - 60), at + 120) + '…' : text.slice(0, 160);
+        li.appendChild(kind);
+        li.appendChild(a);
+        li.appendChild(p);
+        frag.appendChild(li);
+      });
+      list.appendChild(frag);
+    }
+
+    async function run() {
+      const q = input.value.trim();
+      if (!q) return render([], '');
+      const data = await load();
+      const lower = q.toLowerCase();
+      const scored = [];
+      for (const item of data) {
+        const title = item.title.toLowerCase();
+        const text = (item.text || '').toLowerCase();
+        let score = 0;
+        if (title.includes(lower)) score += 10;
+        if (title.startsWith(lower)) score += 5;
+        if (text.includes(lower)) score += 3;
+        if (score > 0) scored.push({ item, score });
+      }
+      scored.sort((a, b) => b.score - a.score);
+      render(scored.map((s) => s.item), q);
+    }
+
+    let t;
+    input.addEventListener('input', () => {
+      clearTimeout(t);
+      t = setTimeout(run, 120);
+    });
+    const params = new URLSearchParams(location.search);
+    if (params.get('q')) {
+      input.value = params.get('q');
+      run();
+    }
+  })();
+</script>

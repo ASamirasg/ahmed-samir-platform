@@ -1,0 +1,108 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { languages } from '../../lib/content';
+import { url } from '../../lib/url';
+
+export async function getStaticPaths() {
+  return languages.languages.map((l) => ({ params: { lang: l.id }, props: { lang: l } }));
+}
+
+type Item = { title: string; url?: string; level?: string; note?: string };
+
+const { lang } = Astro.props;
+const res = lang.resources as unknown as Record<string, Item[]>;
+const skillGroups = languages.skills.map((s) => ({ id: s.id, label: s.label, items: res[s.id] ?? [] }));
+const raw = lang as unknown as Record<string, Item[]>;
+const otherGroups = [
+  { key: 'books', label: 'Books' },
+  { key: 'websites', label: 'Useful websites' },
+  { key: 'youtube', label: 'YouTube channels' },
+  { key: 'practice', label: 'Practice resources' },
+].map((g) => ({ label: g.label, items: raw[g.key] ?? [] }));
+---
+<BaseLayout
+  title={`${lang.title} — learning roadmap`}
+  description={`${lang.title} learning hub: roadmap from A1 to C2, with grammar, vocabulary, listening, speaking, reading and writing resources.`}
+  path={`/languages/${lang.id}/`}
+>
+  <section class="page-head">
+    <div class="container">
+      <Breadcrumbs items={[{ label: 'Languages', href: '/languages/' }, { label: lang.title }]} />
+      <p class="eyebrow">{lang.native}</p>
+      <h1>{lang.title}</h1>
+      <p>{lang.summary}</p>
+      <div class="page-head__badges">
+        <span class="badge">Goal: {lang.goal}</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Roadmap</p>
+        <h2>Learning roadmap</h2>
+      </div>
+      <div class="grid grid--3">
+        {lang.roadmap.map((r) => (
+          <div class="panel">
+            <p class="card__meta">Level {r.level}</p>
+            <p class="small" style="margin:0">{r.focus}</p>
+          </div>
+        ))}
+      </div>
+
+      <div style="margin-top:3rem">
+        <div class="section-head">
+          <p class="eyebrow">Skills</p>
+          <h2>Resources by skill</h2>
+        </div>
+        <div class="grid grid--2">
+          {skillGroups.map((s) => (
+            <div class="panel">
+              <h3>{s.label}</h3>
+              {s.items.length > 0 ? (
+                <ul class="check-list">
+                  {s.items.map((i) => (
+                    <li>
+                      {i.url ? <a href={i.url} rel="noopener">{i.title}</a> : i.title}
+                      {i.level && <span class="small muted"> · {i.level}</span>}
+                    </li>
+                  ))}
+                </ul>
+              ) : (
+                <div class="empty">Nothing added for {s.label.toLowerCase()} yet.</div>
+              )}
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <div style="margin-top:3rem">
+        <div class="section-head">
+          <p class="eyebrow">More</p>
+          <h2>Books, channels and practice</h2>
+        </div>
+        <div class="grid grid--2">
+          {otherGroups.map((g) => (
+            <div class="panel">
+              <h3>{g.label}</h3>
+              {g.items.length > 0 ? (
+                <ul class="check-list">
+                  {g.items.map((i) => <li>{i.url ? <a href={i.url} rel="noopener">{i.title}</a> : i.title}</li>)}
+                </ul>
+              ) : (
+                <div class="empty">Nothing listed yet.</div>
+              )}
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <div class="btn-row" style="margin-top:2rem">
+        <a class="btn btn--ghost" href={url('/languages/')}>← All languages</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

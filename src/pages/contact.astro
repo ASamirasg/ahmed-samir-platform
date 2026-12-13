@@ -1,0 +1,108 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Icon from '../components/Icon.astro';
+import WhatsAppButton from '../components/WhatsAppButton.astro';
+import { site, courses, configuredSocial, pendingSocial } from '../lib/content';
+import { url } from '../lib/url';
+const emailHref = `mailto:${site.email}?subject=${encodeURIComponent('Course enquiry')}`;
+---
+<BaseLayout
+  title="Contact — course enquiries"
+  description="Contact Ahmed Samir about a course, a training group or professional work. WhatsApp and email, with a course enquiry message you can send directly."
+  path="/contact/"
+>
+  <section class="page-head">
+    <div class="container">
+      <Breadcrumbs items={[{ label: 'Contact' }]} />
+      <h1>Contact &amp; connect</h1>
+      <p>Course information, group training, or professional work. Pick the track you are interested in and the message writes itself.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container course-layout">
+      <div>
+        <p class="eyebrow">Course enquiry</p>
+        <h2>Ask about a track</h2>
+        <p>Choose a track, then send the message on WhatsApp. It arrives with the track name already in it, so I know what you are asking about.</p>
+
+        <div class="panel" style="margin-top:1.4rem">
+          <label for="course-select" class="small" style="font-weight:600;display:block;margin-bottom:0.5rem">Which track?</label>
+          <select id="course-select" style="width:100%;padding:0.8rem 1rem;border-radius:10px;border:1px solid var(--line);font-size:1rem;font-family:var(--font-sans);background:#fff">
+            <option value="">General enquiry</option>
+            {courses.map((c) => <option value={c.title}>{c.title} — {c.subtitle}</option>)}
+            <option value="Group training">Group training for a team</option>
+            <option value="Other">Something else</option>
+          </select>
+          <div class="btn-row" style="margin-top:1rem">
+            <a class="btn btn--primary" id="course-wa" href={`https://wa.me/${site.whatsapp}`} rel="noopener" target="_blank">Send on WhatsApp</a>
+            <a class="btn btn--ghost" id="course-mail" href={emailHref}>Send by email instead</a>
+          </div>
+          <p class="small muted" style="margin-top:0.9rem">WhatsApp opens with the message ready; you send it yourself. Nothing is submitted or stored by this page.</p>
+        </div>
+
+        <div class="grid grid--2" style="margin-top:2.2rem">
+          <div class="panel">
+            <h3><Icon name="users" size={18} /> Interested in a course?</h3>
+            <p class="small muted">Ask for the outline, the schedule and what enrolment involves. Courses are available on request.</p>
+          </div>
+          <div class="panel">
+            <h3><Icon name="briefcase" size={18} /> Professional opportunities</h3>
+            <p class="small muted">Design work, training for a team, project controls support, or collaboration on technical content.</p>
+          </div>
+        </div>
+      </div>
+
+      <aside class="course-aside">
+        <div class="course-aside__card">
+          <h4 style="margin-bottom:0.8rem">Direct</h4>
+          <ul class="fact-list">
+            <li><span>WhatsApp</span><b><a href={`https://wa.me/${site.whatsapp}`} rel="noopener">+20 106 022 5211</a></b></li>
+            <li><span>Email</span><b><a href={`mailto:${site.email}`}>{site.email}</a></b></li>
+            <li><span>Location</span><b>{site.location}</b></li>
+            <li><span>Response</span><b>Usually within a day</b></li>
+          </ul>
+          <div style="margin-top:1rem">
+            <WhatsAppButton message="Hello Ahmed, I would like some information about your courses." label="Open WhatsApp" class="btn btn--sm btn--primary" />
+          </div>
+        </div>
+        <div class="course-aside__card" style="margin-top:1rem">
+          <h4 style="margin-bottom:0.8rem">Elsewhere</h4>
+          <ul class="toc">
+            {configuredSocial.filter((l) => l.id !== 'whatsapp' && l.id !== 'email').map((l) => (
+              <li><a href={l.url} rel="noopener">{l.label}</a></li>
+            ))}
+            {pendingSocial.length > 0 && (
+              <li class="small muted" style="padding:0.4rem 0.55rem">
+                {pendingSocial.map((l) => l.label).join(', ')} — added here once each account is confirmed.
+              </li>
+            )}
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+</BaseLayout>
+
+<script is:inline>
+  (function () {
+    const select = document.getElementById('course-select');
+    const wa = document.getElementById('course-wa');
+    const mail = document.getElementById('course-mail');
+    const phone = '201060225211';
+    function text() {
+      const v = select && select.value ? select.value : '';
+      return v ? `Hello Ahmed, I would like information about ${v}.` : 'Hello Ahmed, I would like some information about your courses.';
+    }
+    function update() {
+      const t = text();
+      if (wa) wa.href = `https://wa.me/${phone}?text=${encodeURIComponent(t)}`;
+      if (mail) mail.href = `mailto:ahmed.samir.gbr@gmail.com?subject=${encodeURIComponent('Course enquiry')}&body=${encodeURIComponent(t)}`;
+    }
+    if (select) {
+      select.addEventListener('change', update);
+      update();
+    }
+  })();
+</script>

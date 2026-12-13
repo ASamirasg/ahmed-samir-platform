@@ -1,0 +1,33 @@
+---
+import type { CurriculumNode } from '../lib/content';
+interface Props { node: CurriculumNode; depth?: number; maxOpen?: number }
+const { node, depth = 0, maxOpen = 2 } = Astro.props;
+const kids = node.children ?? [];
+const hasKids = kids.length > 0;
+const label = kids.length === 1 ? '1 item' : `${kids.length} items`;
+---
+<li>
+  {hasKids ? (
+    <details class="tree__details" open={depth < maxOpen}>
+      <summary class="tree__node">
+        {node.code && <span class="tree__code">{node.code}</span>}
+        <span class="tree__title">
+          {node.title}
+          {node.description && <span class="tree__desc">{node.description}</span>}
+        </span>
+        <span class="tree__count">{label}</span>
+      </summary>
+      <ul>
+        {kids.map((child) => <Astro.self node={child} depth={depth + 1} maxOpen={maxOpen} />)}
+      </ul>
+    </details>
+  ) : (
+    <div class="tree__node">
+      {node.code && <span class="tree__code">{node.code}</span>}
+      <span class="tree__title">
+        {node.title}
+        {node.description && <span class="tree__desc">{node.description}</span>}
+      </span>
+    </div>
+  )}
+</li>

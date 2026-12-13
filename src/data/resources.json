@@ -1,0 +1,40 @@
+{
+  "intro": "Material that is ready to use now: the curriculum map, the design checklist and the article library. Course files are shared on request.",
+  "items": [
+    {
+      "title": "Access 360° complete curriculum",
+      "kind": "Curriculum map",
+      "description": "All 22 chapters with every topic and sub-topic, on one page.",
+      "href": "/courses/access-360/#curriculum",
+      "external": false
+    },
+    {
+      "title": "All five learning tracks",
+      "kind": "Course catalogue",
+      "description": "What each track covers, who it is for and what the certification path is.",
+      "href": "/courses/",
+      "external": false
+    },
+    {
+      "title": "FTTH design checklist",
+      "kind": "Article",
+      "description": "What a design has to deliver before the first trench is opened.",
+      "href": "/articles/ftth-design-checklist",
+      "external": false
+    },
+    {
+      "title": "Reading an OTDR trace",
+      "kind": "Article",
+      "description": "How to read an event table and decide whether a span passes.",
+      "href": "/articles/reading-an-otdr-trace",
+      "external": false
+    },
+    {
+      "title": "Course files and Drive folders",
+      "kind": "Available on request",
+      "description": "Chapter scripts, decks, workbooks and video lessons. Shared per cohort; not published publicly.",
+      "href": "/contact/",
+      "external": false
+    }
+  ]
+}

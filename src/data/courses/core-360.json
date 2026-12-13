@@ -1,0 +1,43 @@
+{
+  "id": "core-360",
+  "title": "Core 360°",
+  "tagline": "Professional Learning Track",
+  "subtitle": "The network behind the access layer",
+  "summary": "The core-network companion track to Access 360°: the systems, protocols and services that carry traffic once it leaves the access node.",
+  "status": "published",
+  "order": 2,
+  "icon": "core",
+  "curriculumStatus": "in-preparation",
+  "curriculumNote": "The chapter structure for this track is being written from Ahmed's own outline. Until it is added here, the current outline is sent on request.",
+  "overview": [
+    "Access 360° ends at the access node. Core 360° picks the traffic up from there: the transport, switching and service layers that connect an access network to the rest of the operator's network and to the internet.",
+    "The track follows the same shape as Access 360°: concepts first, then the architecture, then the service flows, then the configuration and the troubleshooting that field engineers actually get called for."
+  ],
+  "audience": [
+    "Access and transmission engineers moving toward core and service work",
+    "NOC and field engineers who need the end-to-end picture, not only their own node",
+    "Engineers preparing for vendor core-network certifications"
+  ],
+  "outcomes": [
+    "Explain how an access network connects into the core and what changes at each boundary",
+    "Describe the main service flows and how a subscriber session is established and forwarded",
+    "Read a core network topology and place the equipment on it",
+    "Work through a service fault from the access node outward"
+  ],
+  "prerequisites": [
+    "Comfort with basic network concepts: Ethernet, VLANs, IP addressing",
+    "Access network fundamentals (Access 360° chapters 02 to 05 cover these)"
+  ],
+  "careers": [
+    "Core network engineer",
+    "Transmission and transport engineer",
+    "NOC engineer (L2)",
+    "Network implementation and commissioning engineer"
+  ],
+  "certifications": [
+    { "name": "Vendor core / datacom certification path", "note": "The specific certification route is confirmed with each cohort." }
+  ],
+  "modules": [],
+  "resources": [],
+  "relatedArticles": []
+}

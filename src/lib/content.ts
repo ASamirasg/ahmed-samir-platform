@@ -57,8 +57,23 @@ export type Course = {
   assessments?: Assessment[];
 };
 
+/**
+ * One language's chapter or module introduction: a plain paragraph, or the
+ * labelled parts (what it covers, why it matters, what you can do after it,
+ * and how it connects to the chapter before and after).
+ */
+export type IntroText =
+  | string
+  | {
+      covers?: string;
+      why?: string;
+      can?: string[];
+      buildsOn?: string;
+      leadsTo?: string;
+    };
+
 /** A two-language introduction to a chapter or module. Either side may be empty. */
-export type BilingualIntro = { en?: string; ar?: string };
+export type BilingualIntro = { en?: IntroText; ar?: IntroText };
 
 /** Course delivery facts. Empty strings render as "Available on request" rather than a guess. */
 export type Delivery = {

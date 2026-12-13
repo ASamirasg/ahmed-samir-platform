@@ -1,0 +1,109 @@
+---
+/**
+ * One introduction, in one language, for a chapter or a module.
+ *
+ * Two shapes are accepted, and both render in the same place:
+ *   - a plain string: one paragraph, the simple form Ahmed can paste his own
+ *     Arabic into without touching any structure;
+ *   - an object: the fixed template used for the English text, in this order —
+ *     what the chapter covers, why it matters to an access network engineer,
+ *     what the reader can do after it, and how it connects to the chapter
+ *     before and after.
+ *
+ * Text lives in src/data/courses/<course>.json under `intro.en` and `intro.ar`.
+ */
+import type { IntroText } from '../lib/content';
+
+interface Props {
+  text?: IntroText;
+  lang?: 'en' | 'ar';
+}
+
+const { text, lang = 'en' } = Astro.props;
+const isArabic = lang === 'ar';
+const block = typeof text === 'string' ? { covers: text } : text ?? {};
+const can = (block.can ?? []).filter((item) => item && item.trim().length > 0);
+const hasParts = Boolean(block.why || can.length > 0 || block.buildsOn || block.leadsTo);
+
+const labels = isArabic
+  ? { why: 'لماذا يهم.', can: 'بعد هذا الفصل تستطيع', buildsOn: 'يبني على:', leadsTo: 'يؤدي إلى:' }
+  : { why: 'Why it matters.', can: 'After this chapter you can', buildsOn: 'Builds on:', leadsTo: 'Leads to:' };
+---
+
+{text && (typeof text === 'string' || !hasParts) && (
+  <p class="chapter__intro" class:list={[{ 'chapter__intro--ar': isArabic }]} dir={isArabic ? 'rtl' : undefined} lang={isArabic ? 'ar' : undefined}>
+    {typeof text === 'string' ? text : block.covers}
+  </p>
+)}
+
+{text && typeof text !== 'string' && hasParts && (
+  <div class="chapter-intro" dir={isArabic ? 'rtl' : undefined} lang={isArabic ? 'ar' : undefined}>
+    {block.covers && <p class="chapter-intro__lead">{block.covers}</p>}
+    {block.why && <p><span class="chapter-intro__term">{labels.why} </span>{block.why}</p>}
+    {can.length > 0 && (
+      <>
+        <p class="chapter-intro__term">{labels.can}</p>
+        <ul class="chapter-intro__can">
+          {can.map((item) => <li>{item}</li>)}
+        </ul>
+      </>
+    )}
+    {(block.buildsOn || block.leadsTo) && (
+      <p class="chapter-intro__nav">
+        {block.buildsOn && <span><span class="chapter-intro__term">{labels.buildsOn} </span>{block.buildsOn}</span>}
+        {block.leadsTo && <span><span class="chapter-intro__term">{labels.leadsTo} </span>{block.leadsTo}</span>}
+      </p>
+    )}
+  </div>
+)}
+
+<style>
+  .chapter-intro {
+    border-left: 3px solid var(--purple-200);
+    background: var(--gray-50);
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    padding: 0.9rem 1rem 0.85rem;
+    margin: 0 0 1.1rem;
+  }
+  .chapter-intro[dir='rtl'] {
+    border-left: 0;
+    border-right: 3px solid var(--purple-200);
+    border-radius: var(--radius-sm) 0 0 var(--radius-sm);
+    font-family: var(--font-arabic);
+    line-height: 1.9;
+  }
+  .chapter-intro p {
+    margin: 0 0 0.55rem;
+    font-size: 0.94rem;
+    line-height: 1.6;
+    color: #26314d;
+  }
+  .chapter-intro p:last-child { margin-bottom: 0; }
+  .chapter-intro .chapter-intro__lead { color: var(--ink); }
+  .chapter-intro__term { font-weight: 600; color: var(--ink); }
+  .chapter-intro__can {
+    margin: 0.15rem 0 0.6rem;
+    padding-left: 1.15rem;
+  }
+  .chapter-intro[dir='rtl'] .chapter-intro__can {
+    padding-left: 0;
+    padding-right: 1.15rem;
+  }
+  .chapter-intro__can li {
+    font-size: 0.92rem;
+    line-height: 1.55;
+    color: #26314d;
+    margin-bottom: 0.25rem;
+  }
+  .chapter-intro__can li:last-child { margin-bottom: 0; }
+  .chapter-intro .chapter-intro__nav {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+    border-top: 1px dashed var(--line);
+    padding-top: 0.6rem;
+    margin-top: 0.5rem;
+    margin-bottom: 0;
+  }
+  .chapter-intro__nav > span { font-size: 0.9rem; }
+</style>

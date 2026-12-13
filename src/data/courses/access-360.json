@@ -315,7 +315,21 @@
        }
       ]
      }
-    ]
+    ],
+    "intro": {
+     "en": {
+      "covers": "The guide to the track: why access networks are growing, what the job asks of an engineer in planning, deployment and maintenance, what the certification covers, what the course sets out to teach, and how the chapters are ordered.",
+      "why": "Starting with the destination saves weeks. You can see which chapters serve the field work, which ones the certification leans on, and in what order the material is meant to be studied.",
+      "can": [
+       "Describe what an access network engineer is expected to do in planning, deployment and maintenance",
+       "Place every chapter of the track in its module and say what it prepares you for",
+       "Explain what the certification covers and how the track sits relative to it"
+      ],
+      "buildsOn": "Nothing. This is where the track starts.",
+      "leadsTo": "Chapter 01, where the technical work begins with how access networks evolved."
+     },
+     "ar": ""
+    }
    },
    {
     "title": "Access Network Evolution and Application",
@@ -1189,7 +1203,21 @@
       "title": "Quiz",
       "code": "01.4"
      }
-    ]
+    ],
+    "intro": {
+     "en": {
+      "covers": "How access networks reached their current form: the wired media in use, the access technologies that competed along the way, why PON became the default in the access segment, and how an Ethernet frame is encapsulated and decapsulated as it crosses a PON.",
+      "why": "Every design argument starts here: copper or fibre, point-to-point or point-to-multipoint, and where the encapsulation boundary sits. Without it, a design is a copy of the last one.",
+      "can": [
+       "Explain the move from copper access to PON and the trade-off at each step",
+       "Describe a typical PON application and where the split sits in the network",
+       "Trace an Ethernet frame from encapsulation on the way down to decapsulation on the way up"
+      ],
+      "buildsOn": "Chapter 00, which sets the professional frame for the track.",
+      "leadsTo": "Chapter 02, the networking basics the rest of the technical chapters assume."
+     },
+     "ar": ""
+    }
    },
    {
     "title": "Network Communication Basics",
@@ -1225,7 +1253,21 @@
       "title": "Quiz",
       "code": "02.4"
      }
-    ]
+    ],
+    "intro": {
+     "en": {
+      "covers": "The networking foundation the access chapters rely on: how data communication works, the structure of the TCP/IP model, how a packet is built as it moves down the stack, and how IP addressing and routing decide where it goes.",
+      "why": "Access faults rarely stay in the access layer. Reading a subscriber's problem means following a packet from the ONU to the uplink, and this chapter is the map for that.",
+      "can": [
+       "Name what each layer of the TCP/IP model does and what it adds to a packet",
+       "Read an IP address and a route and say where the traffic will go",
+       "Explain encapsulation well enough to follow a frame across the access network"
+      ],
+      "buildsOn": "Chapter 01's encapsulation discussion.",
+      "leadsTo": "Chapter 03, where VLANs start shaping that traffic per subscriber."
+     },
+     "ar": ""
+    }
    },
    {
     "title": "VLAN Technology Principles",
@@ -1285,7 +1327,21 @@
       "title": "Quiz",
       "code": "03.5"
      }
-    ]
+    ],
+    "intro": {
+     "en": {
+      "covers": "Why VLANs exist, how a network is divided into them, the link types that carry them, how frames are forwarded between ports, how traffic moves between VLANs, and what VLANs do specifically in an access network.",
+      "why": "In access work the VLAN is the unit of service. A subscriber, a service, a cabinet and an uplink are each identified by tags, and a mistake in the VLAN model is inherited by everything configured above it.",
+      "can": [
+       "Explain what a flat network costs and how VLANs divide it",
+       "Read access, trunk and hybrid link types and predict how a frame is forwarded",
+       "Configure routing between VLANs and describe how VLANs are used on access equipment"
+      ],
+      "buildsOn": "Chapter 02's Ethernet and IP basics.",
+      "leadsTo": "Chapter 04, which takes the routing side further."
+     },
+     "ar": ""
+    }
    },
    {
     "title": "Routing Basics",
@@ -1321,7 +1377,21 @@
       "title": "Quiz",
       "code": "04.4"
      }
-    ]
+    ],
+    "intro": {
+     "en": {
+      "covers": "How a device decides where to send a packet: the structure of the IP routing table, how routes are classified, how a static route is written and when it is the right tool, and how traffic is routed between VLANs.",
+      "why": "An access node has to reach the aggregation network and the management network. Most no-internet tickets that survive the PON layer end in a missing or wrong route.",
+      "can": [
+       "Read a routing table and explain which entry wins and why",
+       "Add a static route for a management or uplink path and know its limits",
+       "Explain how inter-VLAN traffic is routed on access equipment"
+      ],
+      "buildsOn": "Chapter 03's VLAN model.",
+      "leadsTo": "Chapter 05, which turns from general networking to the PON itself."
+     },
+     "ar": ""
+    }
    },
    {
     "title": "PON Network Overview",
@@ -1353,7 +1423,21 @@
       "title": "Quiz",
       "code": "05.3"
      }
-    ]
+    ],
+    "intro": {
+     "en": {
+      "covers": "The shape of a passive optical network: the OLT at the exchange, the passive split and the optical distribution network, the ONU at the customer end, and how the parts connect with no powered device in between.",
+      "why": "This is the picture you draw on a whiteboard for a customer, a contractor or a new colleague. Everything after it, from GPON frames to ODN testing, hangs on this architecture.",
+      "can": [
+       "Draw a PON from OLT to ONU and name each element on the path",
+       "Explain what the OLT and the ONU each do",
+       "Place a site in the PON hierarchy: which OLT, which port, which splitter"
+      ],
+      "buildsOn": "Chapter 01's PON application and Chapter 02's network basics.",
+      "leadsTo": "Chapter 06, the GPON principles behind that picture."
+     },
+     "ar": ""
+    }
    },
    {
     "title": "GPON Principles",
@@ -1387,7 +1471,21 @@
       "title": "Quiz",
       "code": "06.6"
      }
-    ]
+    ],
+    "intro": {
+     "en": {
+      "covers": "How GPON works: the network architecture, the framing and protocol, the technologies that let many subscribers share one fibre, the management and provisioning modes, and the protection options.",
+      "why": "When an ONT will not come online, or a customer's upstream collapses under load, the cause sits in ranging, in a traffic container or in a profile, not in the fibre. This chapter is what lets you look in the right place.",
+      "can": [
+       "Explain how upstream and downstream capacity is shared across a PON",
+       "Describe the frame structure and the fields that carry a subscriber's traffic",
+       "Choose a protection scheme and a provisioning mode for a given site"
+      ],
+      "buildsOn": "Chapter 05's overview.",
+      "leadsTo": "Chapter 07, where the same principles move to 10-gigabit rates."
+     },
+     "ar": ""
+    }
    },
    {
     "title": "XG(S)-PON Principles",
@@ -1427,7 +1525,21 @@
       "title": "Quiz",
       "code": "07.5"
      }
-    ]
+    ],
+    "intro": {
+     "en": {
+      "covers": "The 10-gigabit generation of PON: the system overview, the wavelengths and line rates that change, the key technologies, the typical networking arrangements, and the migration path from an existing GPON.",
+      "why": "A capacity upgrade is a design decision, not a purchase. Which customers can move, what stays on GPON, and how the two generations coexist on one ODN are questions this chapter answers.",
+      "can": [
+       "Compare GPON and XG(S)-PON on rate, wavelength, split ratio and budget",
+       "Say what has to change on the ODN for the upgrade and what does not",
+       "Plan a coexistence or migration scenario for a live network"
+      ],
+      "buildsOn": "Chapter 06's GPON principles.",
+      "leadsTo": "Chapter 08, which returns to copper access."
+     },
+     "ar": ""
+    }
    },
    {
     "title": "xDSL Principles and Applications",
@@ -1467,7 +1579,21 @@
       "title": "Quiz",
       "code": "08.5"
      }
-    ]
+    ],
+    "intro": {
+     "en": {
+      "covers": "The copper access technologies that still carry a large share of subscribers: the xDSL family, the principles behind ADSL/ADSL2+ and VDSL/VDSL2, and how a copper port is configured for high-speed internet service on a multi-service access unit.",
+      "why": "Fibre does not reach every building yet. Where copper remains, the engineer who can read a line rate and configure the port is the one who closes the ticket.",
+      "can": [
+       "Explain what limits a copper line and how the xDSL variants trade rate for distance",
+       "Compare ADSL2+ and VDSL2 and pick the profile a site needs",
+       "Configure a copper port for high-speed internet service and confirm the subscriber comes up"
+      ],
+      "buildsOn": "Chapter 01's comparison of access technologies.",
+      "leadsTo": "Chapter 09, which pushes copper further with vectoring and G.fast."
+     },
+     "ar": ""
+    }
    },
    {
     "title": "Vectoring and G.fast Principles",
@@ -1539,7 +1665,21 @@
       "title": "Quiz",
       "code": "09.5"
      }
-    ]
+    ],
+    "intro": {
+     "en": {
+      "covers": "The two techniques that keep copper competitive: vectoring, which cancels the crosstalk that limits a bundle of lines, and G.fast, which trades reach for rate; how each is deployed and how the service is configured for both.",
+      "why": "In a dense copper area the difference between a 40 Mbit and a 100 Mbit service is often crosstalk, not distance. Vectoring and G.fast are the levers, and they change how the cabinet is built.",
+      "can": [
+       "Explain crosstalk and how vectoring cancels it",
+       "Say when G.fast is the right answer and how far it reaches",
+       "Configure vectoring and G.fast service on an access node"
+      ],
+      "buildsOn": "Chapter 08's xDSL principles.",
+      "leadsTo": "Chapter 10, the session protocols that carry the subscriber's connection."
+     },
+     "ar": ""
+    }
    },
    {
     "title": "PPP and PPPoE",
@@ -1561,7 +1701,21 @@
       "title": "Quiz",
       "code": "10.3"
      }
-    ]
+    ],
+    "intro": {
+     "en": {
+      "covers": "The session most subscribers still authenticate with: how PPP sets up, negotiates and closes a link, and how PPPoE carries that session over Ethernet between the subscriber's router and the broadband network gateway.",
+      "why": "A router that will not connect, a session that drops at the same time every night, an authentication failure: the PPPoE exchange tells you which of the three it is before you touch anything.",
+      "can": [
+       "Describe the PPP phases and what is negotiated in each",
+       "Explain how a PPPoE session is established and where it terminates",
+       "Read a failing connection attempt and name the phase that broke"
+      ],
+      "buildsOn": "Chapter 02's protocol stack and Chapter 03's VLANs.",
+      "leadsTo": "Chapter 11, the other way subscribers get an address."
+     },
+     "ar": ""
+    }
    },
    {
     "title": "DHCP Principles",
@@ -1587,7 +1741,21 @@
       "title": "Quiz",
       "code": "11.4"
      }
-    ]
+    ],
+    "intro": {
+     "en": {
+      "covers": "How subscribers get an address without typing one: the DHCP exchange, why a relay is needed once the server sits on another segment, and how DHCP is laid out across a real access network.",
+      "why": "Address assignment is where an access design meets the IP plan. A missing relay or a wrong option leaves the customer with a link and no service.",
+      "can": [
+       "Follow the DHCP exchange message by message",
+       "Explain why a relay is required and what it puts in the request",
+       "Design the DHCP path for a multi-node access network"
+      ],
+      "buildsOn": "Chapter 02's IP addressing and Chapter 10's session setup.",
+      "leadsTo": "Chapter 12, which moves to the interfaces on the customer's device."
+     },
+     "ar": ""
+    }
    },
    {
     "title": "ONU Service Interface",
@@ -1609,7 +1777,21 @@
       "title": "Quiz",
       "code": "12.3"
      }
-    ]
+    ],
+    "intro": {
+     "en": {
+      "covers": "The customer end of the network: the scenarios an ONU is deployed in, the interface types it offers, and what each interface is for.",
+      "why": "Half the arguments at handover are about which port does what: where the service is tagged, where the voice port sits, which port feeds the customer's router. Reading the device correctly settles them.",
+      "can": [
+       "Match an ONU model and interface set to a deployment scenario",
+       "Describe each interface type and the service it carries",
+       "Identify the port a subscriber's service should be delivered on"
+      ],
+      "buildsOn": "Chapter 05's OLT and ONU roles.",
+      "leadsTo": "Chapter 13, where those interfaces get VLANs and service flows."
+     },
+     "ar": ""
+    }
    },
    {
     "title": "VLAN and Service Flow of Huawei Access Network",
@@ -1661,7 +1843,21 @@
       "title": "Quiz",
       "code": "13.4"
      }
-    ]
+    ],
+    "intro": {
+     "en": {
+      "covers": "How VLANs are actually used on access equipment: the VLAN types an operator runs, the attributes that stack and translate tags, how a VLAN plan is written and configured, how a service flow is built from ONU port to uplink, and how layer 2 interoperation works between nodes.",
+      "why": "This is the chapter that turns a service order into configuration. A service flow is a chain of mappings, and every fault in that chain looks the same from the customer's side.",
+      "can": [
+       "Choose the VLAN type and attribute a service needs",
+       "Build a service flow from the ONU port through the PON to the uplink VLAN",
+       "Find the link in the chain that a dead service broke"
+      ],
+      "buildsOn": "Chapter 03's VLAN principles and Chapter 12's interfaces.",
+      "leadsTo": "Chapter 14, where you log into the OLT and configure it."
+     },
+     "ar": ""
+    }
    },
    {
     "title": "GPON OLT Basic Operation",
@@ -1709,7 +1905,21 @@
       "title": "Quiz",
       "code": "14.5"
      }
-    ]
+    ],
+    "intro": {
+     "en": {
+      "covers": "Getting onto the OLT and staying in control of it: connecting to the device, the command line and its modes, managing operation users, basic system and hardware operations, and configuring the management environment.",
+      "why": "Every later configuration chapter assumes you can reach the node, find your way around the command line and know what you changed. Careless work on a live OLT is how outages start.",
+      "can": [
+       "Connect to an OLT and move between command modes safely",
+       "Manage operation users and keep a record of what changed",
+       "Configure the management environment so the node is reachable and monitored"
+      ],
+      "buildsOn": "Chapter 05's device roles.",
+      "leadsTo": "Chapter 15, where ONUs are added and brought into service."
+     },
+     "ar": ""
+    }
    },
    {
     "title": "GPON ONU Basic Operations",
@@ -1757,7 +1967,21 @@
       "title": "Quiz",
       "code": "15.5"
      }
-    ]
+    ],
+    "intro": {
+     "en": {
+      "covers": "Bringing a subscriber's ONU into service: the profile types that define how an ONU behaves, the steps to add one, worked deployment examples in both management modes with matching labs, and the queries that report an ONU's state.",
+      "why": "Adding an ONU is the most repeated task in access operations. Done in the right order with the right profiles it takes minutes; done from memory it leaves half-configured devices in the network.",
+      "can": [
+       "Choose the right profile set for an ONU before adding it",
+       "Add an ONU and deploy a service on it in OMCI mode and in SNMP mode",
+       "Query an ONU's registration, optical level and service state"
+      ],
+      "buildsOn": "Chapter 14's access to the OLT.",
+      "leadsTo": "Chapter 16, the data service configuration in full."
+     },
+     "ar": ""
+    }
    },
    {
     "title": "GPON Data Service Configuration",
@@ -1807,7 +2031,21 @@
       "title": "Quiz",
       "code": "16.4"
      }
-    ]
+    ],
+    "intro": {
+     "en": {
+      "covers": "The data service end to end: the concepts behind it, how traffic is forwarded, how a data plan is written, the typical scenarios configured in each management mode, and the maintenance checks that keep the service up.",
+      "why": "This is the configuration a customer pays for. Here the pieces from VLANs, PPPoE, DHCP and interfaces come together into one working service.",
+      "can": [
+       "Write a data plan for a site: VLANs, profiles and service ports",
+       "Configure a data service on ONU and OLT in either management mode",
+       "Run the maintenance checks that catch a service drifting out of spec"
+      ],
+      "buildsOn": "Chapters 10, 11, 13 and 15.",
+      "leadsTo": "Chapter 17, which moves out of the equipment room into the ODN."
+     },
+     "ar": ""
+    }
    },
    {
     "title": "ODN Engineering and Maintenance",
@@ -1837,7 +2075,21 @@
       "title": "Quiz",
       "code": "17.5"
      }
-    ]
+    ],
+    "intro": {
+     "en": {
+      "covers": "The passive half of the network: the components that make up the optical distribution network, how ODN work is implemented on site, how it is tested and accepted, and how it is maintained afterwards.",
+      "why": "Most PON faults are in the ODN, and the ODN is where the money goes. Knowing the components, the loss budget and the acceptance tests is what keeps a build from being rejected at handover.",
+      "can": [
+       "List the ODN components and the loss each contributes",
+       "Follow ODN implementation from design to installed network",
+       "Test an ODN against its loss budget and run an acceptance that will stand"
+      ],
+      "buildsOn": "Chapter 05's PON picture and Chapter 13's service flows.",
+      "leadsTo": "Chapter 18, the management systems that watch the whole network."
+     },
+     "ar": ""
+    }
    },
    {
     "title": "NMS Basics",
@@ -1875,7 +2127,21 @@
       "title": "Quiz",
       "code": "18.7"
      }
-    ]
+    ],
+    "intro": {
+     "en": {
+      "covers": "How a network of access nodes is managed: the architecture of a network management system, the SNMP protocol underneath it, and the management platforms an operator uses, with what each one is for.",
+      "why": "Nobody configures a thousand ONUs one command line at a time. The engineer who can use the management system works at network scale, and alarm and performance data is where faults are found before customers call.",
+      "can": [
+       "Describe how a management system collects, stores and presents network state",
+       "Explain SNMP and what an agent and a manager exchange",
+       "Choose the management platform and workflow for a given network size"
+      ],
+      "buildsOn": "Chapter 14's management environment.",
+      "leadsTo": "Chapter 19, where the track turns to design."
+     },
+     "ar": ""
+    }
    },
    {
     "title": "FTTH Network Design",
@@ -1917,7 +2183,21 @@
       "title": "Quiz",
       "code": "19.8"
      }
-    ]
+    ],
+    "intro": {
+     "en": {
+      "covers": "Designing a fibre access network: what a design has to deliver, the inputs and rules behind it, the tools used as one chain from spatial design to route checking to the drawing sheet, and the review that releases it to the build team.",
+      "why": "A build team can only construct what the design shows. A design missing a rule or a route becomes a change order, a delay and an argument on site.",
+      "can": [
+       "Turn a survey and a customer plan into a design brief",
+       "Produce the spatial and drawing outputs a build team can work from",
+       "Run a design review and release a package that will not come back"
+      ],
+      "buildsOn": "Chapter 17's ODN components and Chapter 05's PON architecture.",
+      "leadsTo": "Chapter 20, which turns that design into quantities and a bill of quantities."
+     },
+     "ar": ""
+    }
    },
    {
     "title": "Quantity Calculation and BOQ",
@@ -1955,7 +2235,21 @@
       "title": "Quiz",
       "code": "20.7"
      }
-    ]
+    ],
+    "intro": {
+     "en": {
+      "covers": "Turning a drawing into a priced bill of quantities: how quantities are taken off a design, how a BOQ is structured, how a spreadsheet is used to build and price it, how the numbers are checked, and how the BOQ is used in the project.",
+      "why": "A BOQ is where a design becomes a budget. One missing item is a cost the project absorbs, and one inflated item is a tender that loses.",
+      "can": [
+       "Take quantities off a drawing and justify each line",
+       "Build and price a BOQ that survives review",
+       "Check a BOQ against the design and the site before it goes out"
+      ],
+      "buildsOn": "Chapter 19's design outputs.",
+      "leadsTo": "Chapter 21, the field work that delivers what the BOQ priced."
+     },
+     "ar": ""
+    }
    },
    {
     "title": "Practical OSP Work",
@@ -1998,7 +2292,21 @@
       "title": "Quiz",
       "code": "21.8"
      }
-    ]
+    ],
+    "intro": {
+     "en": {
+      "covers": "What happens outside the exchange: the route survey, ducts and microduct, manholes and handholes, pulling and blowing cable, splicing and closures, optical testing, and the as-built and handover that close the job.",
+      "why": "The network is built by crews. The engineer who can walk a route, read a test trace and refuse a bad splice is the one the build is judged by.",
+      "can": [
+       "Survey a route and record what the build will meet",
+       "Follow a cable from duct to splice to closure and test it",
+       "Read a test trace and sign off, or reject, a handover"
+      ],
+      "buildsOn": "Chapter 19's design and Chapter 20's quantities.",
+      "leadsTo": "Nothing further: this chapter closes the loop from design to a working network."
+     },
+     "ar": ""
+    }
    }
   ]
  },

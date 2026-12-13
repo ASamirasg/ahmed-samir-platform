@@ -1,5 +1,6 @@
 ---
 import CurriculumNode from './CurriculumNode.astro';
+import ChapterIntro from './ChapterIntro.astro';
 import { countNodes, curriculumStats, type Course } from '../lib/content';
 interface Props { course: Course }
 const { course } = Astro.props;
@@ -61,10 +62,8 @@ const introAr = chapters.filter((c) => c.intro?.ar).length;
         </summary>
         <div class="chapter__body">
           {chapter.description && <p class="muted small">{chapter.description}</p>}
-          {chapter.intro?.en && <p class="chapter__intro">{chapter.intro.en}</p>}
-          {chapter.intro?.ar && (
-            <p class="chapter__intro chapter__intro--ar" dir="rtl" lang="ar">{chapter.intro.ar}</p>
-          )}
+          {chapter.intro?.en && <ChapterIntro text={chapter.intro.en} />}
+          {chapter.intro?.ar && <ChapterIntro text={chapter.intro.ar} lang="ar" />}
           <ul class="tree">
             {(chapter.children ?? []).map((child) => <CurriculumNode node={child} depth={0} />)}
           </ul>

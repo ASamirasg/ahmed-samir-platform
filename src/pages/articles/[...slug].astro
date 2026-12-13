@@ -3,6 +3,7 @@ import { render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import ArticleCard from '../../components/ArticleCard.astro';
+import ArticleByline from '../../components/ArticleByline.astro';
 import WhatsAppButton from '../../components/WhatsAppButton.astro';
 import { publishedArticles, categoryLabel, formatDate, readingTime, articlePath } from '../../lib/content';
 import { url } from '../../lib/url';
@@ -48,14 +49,13 @@ const jsonLd = {
       <span class="badge badge--purple">{categoryLabel(data.category)}</span>
       <h1 style="margin-top:1rem" dir={rtl ? 'rtl' : undefined} lang={rtl ? 'ar' : undefined}>{data.title}</h1>
       <p dir={rtl ? 'rtl' : undefined} lang={rtl ? 'ar' : undefined}>{data.description}</p>
-      <div class="article-meta">
-        <span>Ahmed Samir</span>
-        <span aria-hidden="true">·</span>
-        <time datetime={data.pubDate.toISOString()}>{formatDate(data.pubDate, data.lang)}</time>
-        <span aria-hidden="true">·</span>
-        <span>{readingTime(article.body)} min read</span>
-        {rtl && <span class="badge">العربية · RTL</span>}
-      </div>
+      <ArticleByline
+        date={data.pubDate.toISOString()}
+        dateLabel={formatDate(data.pubDate, data.lang)}
+        minutes={readingTime(article.body)}
+        categoryLabel={categoryLabel(data.category)}
+        rtl={rtl}
+      />
     </div>
   </section>
 
@@ -65,8 +65,11 @@ const jsonLd = {
         <Content />
 
         {data.tags.length > 0 && (
-          <div class="tag-row" style="margin-top:2.2rem">
-            {data.tags.map((t) => <span class="tag">{t}</span>)}
+          <div class="tag-strip">
+            <span class="tag-strip__label">{rtl ? 'الوسوم' : 'Tags'}</span>
+            <div class="tag-row">
+              {data.tags.map((t) => <span class="tag">{t}</span>)}
+            </div>
           </div>
         )}
 

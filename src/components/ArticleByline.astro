@@ -1,0 +1,55 @@
+---
+import { url } from '../lib/url';
+import site from '../data/site.json';
+
+type Props = {
+  /** ISO date string for the machine-readable time element. */
+  date: string;
+  /** Already formatted, human date. */
+  dateLabel: string;
+  minutes: number;
+  categoryLabel: string;
+  rtl?: boolean;
+};
+
+const { date, dateLabel, minutes, categoryLabel, rtl = false } = Astro.props;
+---
+<div class="byline" dir={rtl ? 'rtl' : undefined}>
+  <img
+    class="byline__photo"
+    src={url('/images/ahmed-samir.png')}
+    alt="Ahmed Samir"
+    width="56"
+    height="56"
+    loading="lazy"
+    decoding="async"
+  />
+  <div class="byline__who">
+    <span class="byline__name">Ahmed Samir</span>
+    <span class="byline__role">{site.owner.role}</span>
+  </div>
+  <div class="byline__meta" dir="ltr">
+    <time datetime={date}>{dateLabel}</time>
+    <span aria-hidden="true">·</span>
+    <span>{minutes} min read</span>
+  </div>
+  <svg class="byline__logo" viewBox="0 0 64 64" role="img" aria-label="Ahmed Samir logo">
+    <defs>
+      <linearGradient id="asMark" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#9b6bff" />
+        <stop offset="1" stop-color="#5b21b6" />
+      </linearGradient>
+    </defs>
+    <rect width="64" height="64" rx="15" fill="#0a1330" />
+    <rect x="3" y="3" width="58" height="58" rx="13" fill="url(#asMark)" />
+    <text
+      x="32"
+      y="43"
+      text-anchor="middle"
+      font-family="Montserrat, Segoe UI, sans-serif"
+      font-size="25"
+      font-weight="800"
+      fill="#ffffff"
+    >AS</text>
+  </svg>
+</div>

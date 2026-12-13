@@ -347,7 +347,7 @@ Each course page is driven by one JSON file in `src/data/courses/`. The sections
 
 | Section | Field in the course JSON | Notes |
 | --- | --- | --- |
-| Course information | `delivery` | `duration`, `language`, `method`, `practical`, `support`, `prerequisitesNote`, `audienceNote`. An empty string renders "Available on request". |
+| Course information | `delivery` | `duration`, `language`, `method`, `practical`, `support`, `prerequisitesNote`, `audienceNote`. An empty string renders "Available on request". Prerequisites: the page shows only `prerequisitesNote` ("No previous experience is required. The course starts from the beginning and assumes no prior knowledge."). The per-track `prerequisites` arrays are kept in the data but deliberately not rendered, because Ahmed confirmed nothing is required of the student. |
 | Learning outcomes | `outcomeMap` | One entry per outcome: `{ outcome, chapters: ["19"], detail }`. The chapter chips link to the curriculum anchors. |
 | Certification path | `certifications` + `certificationNote` | Panel A lists the vendor exam; panel B explains the professional skills. |
 | Sample lesson | `sampleLessons` | `{ code, title, kind: "video" \| "pdf" \| "demo" \| "external", url, description }`. With no `url` the card offers a request instead of a dead link. |

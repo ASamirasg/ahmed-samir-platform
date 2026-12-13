@@ -127,17 +127,9 @@ const jsonLd = {
             </div>
             <div class="panel" id="prerequisites">
               <h3><Icon name="target" size={18} /> Prerequisites</h3>
-              {course.delivery?.prerequisitesNote && (
-                <p class="prereq-lead">{course.delivery.prerequisitesNote}</p>
-              )}
-              {(course.prerequisites ?? []).length > 0 && (
-                <>
-                  <p class="small muted" style="margin-bottom:0.5rem">Prerequisites listed for this track:</p>
-                  <ul class="check-list">
-                    {(course.prerequisites ?? []).map((p) => <li>{p}</li>)}
-                  </ul>
-                </>
-              )}
+              {course.delivery?.prerequisitesNote
+                ? <p class="prereq-lead">{course.delivery.prerequisitesNote}</p>
+                : <p class="small muted">Available on request.</p>}
             </div>
           </div>
           {(course.careers ?? []).length > 0 && (

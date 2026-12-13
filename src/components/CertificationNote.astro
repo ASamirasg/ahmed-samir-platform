@@ -1,0 +1,34 @@
+---
+import type { Course } from '../lib/content';
+interface Props { course: Course }
+const { course } = Astro.props;
+const certs = course.certifications ?? [];
+---
+<div class="info-grid">
+  <div class="panel">
+    <p class="eyebrow">A — Exam preparation</p>
+    <h3>Vendor certification preparation</h3>
+    {certs.length > 0 ? (
+      <ul class="check-list">
+        {certs.map((c) => (
+          <li><b>{c.name}</b>{c.note && <span class="small muted"> — {c.note}</span>}</li>
+        ))}
+      </ul>
+    ) : (
+      <p class="small muted">No vendor certification is tied to this track.</p>
+    )}
+    <p class="small muted" style="margin-top:1rem">
+      The exam is booked with the vendor, under the vendor's name and fees. The course covers the knowledge areas it tests.
+    </p>
+  </div>
+  <div class="panel">
+    <p class="eyebrow">B — Professional skills</p>
+    <h3>Engineering practice</h3>
+    <p class="small">
+      {course.certificationNote ?? 'The professional skills this track builds are the learning outcomes listed above, worked through in the chapters and the practical material.'}
+    </p>
+  </div>
+</div>
+<div class="notice" style="margin-top:1rem">
+  Completing a course does not grant an official vendor certification. Certificates are issued by the vendor after you pass their exam.
+</div>

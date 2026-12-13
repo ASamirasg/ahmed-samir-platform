@@ -1,51 +1,86 @@
 {
-  "id": "project-management",
-  "title": "Project Management",
-  "tagline": "Professional Learning Track",
-  "subtitle": "Planning, controls and the systems that hold a project together",
-  "summary": "Project management for infrastructure and telecom work: the fundamentals, the PMP body of knowledge, Primavera P6 scheduling and the controls that keep a rollout on plan.",
-  "status": "published",
-  "order": 4,
-  "icon": "pm",
-  "curriculumStatus": "modules",
-  "curriculumNote": "Each module below is a self-contained track. The detailed topic list for each module is sent on request while it is being published here.",
-  "overview": [
-    "A telecom rollout fails on the schedule long before it fails in the field. This track covers the planning and control side of that: scope, schedule, cost, risk and the reporting that tells you early enough to act.",
-    "The modules move from the vocabulary of project management to the tool that holds a real schedule, then to the control system that keeps the schedule honest."
-  ],
-  "audience": [
-    "Engineers moving into planning, coordination or project engineering",
-    "Project controls staff who build and maintain schedules",
-    "Team leads who report progress and cost to a client"
-  ],
-  "outcomes": [
-    "Build a work breakdown structure that a schedule and a BOQ can both hang from",
-    "Build and update a resource-loaded schedule in Primavera P6",
-    "Report progress, earned value and variance without reworking the plan each month",
-    "Set up a project management information system for a multi-site rollout"
-  ],
-  "prerequisites": [
-    "Working knowledge of a delivery project (any discipline)",
-    "Comfort with spreadsheets"
-  ],
-  "careers": [
-    "Planning engineer",
-    "Project controls engineer",
-    "Project coordinator / project engineer",
-    "PMO analyst"
-  ],
-  "certifications": [
-    { "name": "PMP (Project Management Professional)", "note": "Aligned with the PMP module and the PMBOK fundamentals." },
-    { "name": "Oracle Primavera P6 certification path", "note": "Aligned with the Primavera module." }
-  ],
-  "modules": [
-    { "title": "Project Management Fundamentals", "summary": "Scope, schedule, cost, quality, risk and stakeholders, in the language a client uses." },
-    { "title": "PMP", "summary": "The PMP body of knowledge and exam structure, worked through delivery scenarios." },
-    { "title": "Primavera P6", "summary": "Activities, logic, calendars, resources and baselines in a schedule people can trust." },
-    { "title": "Planning & Scheduling", "summary": "Building a schedule that reflects how the work is actually sequenced on site." },
-    { "title": "Project Controls", "summary": "Progress measurement, earned value, variance and the reporting rhythm." },
-    { "title": "Project Management Information Systems (PMIS)", "summary": "One system of record for a multi-site rollout: data, dashboards and governance." }
-  ],
-  "resources": [],
-  "relatedArticles": []
+ "id": "project-management",
+ "title": "Project Management",
+ "tagline": "Professional Learning Track",
+ "subtitle": "Planning, controls and the systems that hold a project together",
+ "summary": "Project management for infrastructure and telecom work: the fundamentals, the PMP body of knowledge, Primavera P6 scheduling and the controls that keep a rollout on plan.",
+ "status": "published",
+ "order": 4,
+ "icon": "pm",
+ "curriculumStatus": "modules",
+ "curriculumNote": "Each module below is a self-contained track. The detailed topic list for each module is sent on request while it is being published here.",
+ "overview": [
+  "A telecom rollout fails on the schedule long before it fails in the field. This track covers the planning and control side of that: scope, schedule, cost, risk and the reporting that tells you early enough to act.",
+  "The modules move from the vocabulary of project management to the tool that holds a real schedule, then to the control system that keeps the schedule honest."
+ ],
+ "audience": [
+  "Engineers moving into planning, coordination or project engineering",
+  "Project controls staff who build and maintain schedules",
+  "Team leads who report progress and cost to a client"
+ ],
+ "outcomes": [
+  "Build a work breakdown structure that a schedule and a BOQ can both hang from",
+  "Build and update a resource-loaded schedule in Primavera P6",
+  "Report progress, earned value and variance without reworking the plan each month",
+  "Set up a project management information system for a multi-site rollout"
+ ],
+ "prerequisites": [
+  "Working knowledge of a delivery project (any discipline)",
+  "Comfort with spreadsheets"
+ ],
+ "careers": [
+  "Planning engineer",
+  "Project controls engineer",
+  "Project coordinator / project engineer",
+  "PMO analyst"
+ ],
+ "certifications": [
+  {
+   "name": "PMP (Project Management Professional)",
+   "note": "Aligned with the PMP module and the PMBOK fundamentals."
+  },
+  {
+   "name": "Oracle Primavera P6 certification path",
+   "note": "Aligned with the Primavera module."
+  }
+ ],
+ "modules": [
+  {
+   "title": "Project Management Fundamentals",
+   "summary": "Scope, schedule, cost, quality, risk and stakeholders, in the language a client uses."
+  },
+  {
+   "title": "PMP",
+   "summary": "The PMP body of knowledge and exam structure, worked through delivery scenarios."
+  },
+  {
+   "title": "Primavera P6",
+   "summary": "Activities, logic, calendars, resources and baselines in a schedule people can trust."
+  },
+  {
+   "title": "Planning & Scheduling",
+   "summary": "Building a schedule that reflects how the work is actually sequenced on site."
+  },
+  {
+   "title": "Project Controls",
+   "summary": "Progress measurement, earned value, variance and the reporting rhythm."
+  },
+  {
+   "title": "Project Management Information Systems (PMIS)",
+   "summary": "One system of record for a multi-site rollout: data, dashboards and governance."
+  }
+ ],
+ "resources": [],
+ "relatedArticles": [],
+ "delivery": {
+  "confirmed": false,
+  "duration": "",
+  "language": "",
+  "method": "",
+  "practical": "",
+  "support": "",
+  "prerequisitesNote": "",
+  "audienceNote": "",
+  "notes": "Duration, teaching language, delivery method and student support are confirmed for each cohort."
+ }
 }

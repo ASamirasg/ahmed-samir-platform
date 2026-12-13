@@ -1350,7 +1350,7 @@
       ]
      },
      {
-      "title": "QUIZ",
+      "title": "Quiz",
       "code": "05.3"
      }
     ]
@@ -1474,7 +1474,7 @@
     "code": "09",
     "children": [
      {
-      "title": "Introduction to This Chapter",
+      "title": "Introduction to this Chapter",
       "code": "09.0"
      },
      {
@@ -1750,7 +1750,7 @@
       ]
      },
      {
-      "title": "ONU Maintenance  and Query",
+      "title": "ONU Maintenance and Query",
       "code": "15.4"
      },
      {
@@ -2015,5 +2015,322 @@
   "gpon-vs-xgs-pon",
   "ftth-design-checklist",
   "reading-an-otdr-trace"
+ ],
+ "delivery": {
+  "confirmed": false,
+  "duration": "",
+  "language": "",
+  "method": "",
+  "practical": "Chapters 14 to 21 carry the hands-on work: OLT and ONU operations, data-service configuration, ODN engineering, FTTH design, quantity calculation and outside-plant practice. Chapters 01 to 13 build the principles those tasks rest on.",
+  "support": "",
+  "prerequisitesNote": "",
+  "audienceNote": "",
+  "notes": "Duration, teaching language, delivery method and student support are confirmed for each cohort. They are not published here until Ahmed confirms them."
+ },
+ "outcomeMap": [
+  {
+   "outcome": "Understand access network architecture",
+   "chapters": [
+    "01",
+    "05",
+    "06",
+    "07"
+   ],
+   "detail": "01 Access Network Evolution and Application, 05 PON Network Overview, 06 GPON Principles, 07 XG(S)-PON Principles."
+  },
+  {
+   "outcome": "Configure Huawei access equipment",
+   "chapters": [
+    "13",
+    "14",
+    "15",
+    "16"
+   ],
+   "detail": "13 VLAN and Service Flow of Huawei Access Network, 14 GPON OLT Basic Operation, 15 GPON ONU Basic Operations, 16 GPON Data Service Configuration."
+  },
+  {
+   "outcome": "Perform FTTH planning and design",
+   "chapters": [
+    "19"
+   ],
+   "detail": "19 FTTH Network Design: design inputs and rules, QGIS, Google Earth, AutoCAD, design review and release to build."
+  },
+  {
+   "outcome": "Calculate network quantities and prepare BOQs",
+   "chapters": [
+    "20"
+   ],
+   "detail": "20 Quantity Calculation and BOQ: from drawing to quantities, the BOQ sheet, Excel, pricing and checking the numbers."
+  },
+  {
+   "outcome": "Understand OSP deployment activities",
+   "chapters": [
+    "21"
+   ],
+   "detail": "21 Practical OSP Work: route survey, duct and microduct, manholes and handholes, pulling and blowing cable, splicing and closures."
+  },
+  {
+   "outcome": "Perform testing, commissioning and acceptance",
+   "chapters": [
+    "17",
+    "21"
+   ],
+   "detail": "17 ODN Engineering and Maintenance (ODN test and acceptance) and 21.6 OTDR Testing and Handover."
+  },
+  {
+   "outcome": "Understand operation and maintenance",
+   "chapters": [
+    "17",
+    "18"
+   ],
+   "detail": "17.4 ODN Operation and Maintenance and 18 NMS Basics: SNMP, eSight, iManager U2000, iMaster NCE-FAN."
+  }
+ ],
+ "certificationNote": "Chapter 00.3 covers the HCIA-Access certification and the knowledge system it tests, and chapters 01 to 18 follow that knowledge system. Chapters 19 to 21 (FTTH design, quantity calculation and BOQ, outside-plant work) are professional engineering practice and go beyond the exam scope. Completing this course prepares you for the HCIA-Access knowledge areas; it does not grant a Huawei certification. The certificate is issued by Huawei after you pass their exam.",
+ "sampleLessons": [
+  {
+   "code": "05.1",
+   "title": "PON Network Overview",
+   "kind": "video",
+   "url": "",
+   "description": ""
+  },
+  {
+   "code": "06.1",
+   "title": "GPON Network Architecture",
+   "kind": "video",
+   "url": "",
+   "description": ""
+  },
+  {
+   "code": "19.4",
+   "title": "QGIS: Spatial Design",
+   "kind": "video",
+   "url": "",
+   "description": ""
+  },
+  {
+   "code": "21.6",
+   "title": "OTDR Testing and Handover",
+   "kind": "video",
+   "url": "",
+   "description": ""
+  }
+ ],
+ "labs": [
+  {
+   "title": "GPON OLT and ONU basic operations",
+   "chapters": [
+    "14",
+    "15"
+   ],
+   "description": "Bring an OLT and an ONU up, add the ONU, and read the state of the link.",
+   "tools": [
+    "Huawei OLT",
+    "Huawei ONU",
+    "Command line"
+   ],
+   "objectives": [
+    "14.1 Device Connection",
+    "14.2 Introduction to Command Line Features",
+    "14.3 Basic System Operation",
+    "15.1 ONU Profile Types",
+    "15.2 Process of adding an ONU",
+    "15.3 ONU Service Deployment Example"
+   ],
+   "videoUrl": "",
+   "resources": []
+  },
+  {
+   "title": "ODN engineering, test and acceptance",
+   "chapters": [
+    "17"
+   ],
+   "description": "Build the ODN picture, then test it and accept it against the design.",
+   "tools": [
+    "OTDR",
+    "ODN components"
+   ],
+   "objectives": [
+    "17.1 ODN Components",
+    "17.2 ODN Engineering Implementation",
+    "17.3 ODN Test and Acceptance",
+    "17.4 ODN Operation and Maintenance"
+   ],
+   "videoUrl": "",
+   "resources": []
+  },
+  {
+   "title": "FTTH design in QGIS, Google Earth and AutoCAD",
+   "chapters": [
+    "19"
+   ],
+   "description": "Take a set of design inputs through the three tools to a released design.",
+   "tools": [
+    "QGIS",
+    "Google Earth",
+    "AutoCAD"
+   ],
+   "objectives": [
+    "19.1 What a Design Must Deliver",
+    "19.2 Design Inputs and Rules",
+    "19.3 The Toolset as One Chain",
+    "19.4 QGIS: Spatial Design",
+    "19.5 Google Earth: Checking the Route",
+    "19.6 AutoCAD: The Design Sheet",
+    "19.7 Design Review and Release to Build"
+   ],
+   "videoUrl": "",
+   "resources": []
+  },
+  {
+   "title": "Quantities and BOQ in Excel",
+   "chapters": [
+    "20"
+   ],
+   "description": "Turn the released design into quantities, a BOQ sheet and a checked price.",
+   "tools": [
+    "Excel"
+   ],
+   "objectives": [
+    "20.1 From Drawing to Quantities",
+    "20.2 The BOQ Sheet",
+    "20.3 Excel for the BOQ",
+    "20.4 Pricing the BOQ",
+    "20.5 Checking the Numbers",
+    "20.6 The BOQ in the Project"
+   ],
+   "videoUrl": "",
+   "resources": []
+  },
+  {
+   "title": "Outside plant practice: cable, splicing and OTDR",
+   "chapters": [
+    "21"
+   ],
+   "description": "The field sequence from route survey to a tested span and a handover pack.",
+   "tools": [
+    "Cable pulling and blowing equipment",
+    "Splicing and closures",
+    "OTDR"
+   ],
+   "objectives": [
+    "21.1 Route Survey",
+    "21.2 Duct and Microduct",
+    "21.3 Manholes and Handholes",
+    "21.4 Pulling and Blowing Cable",
+    "21.5 Splicing and Closures",
+    "21.6 OTDR Testing and Handover",
+    "21.7 As-built and Handover"
+   ],
+   "videoUrl": "",
+   "resources": []
+  }
+ ],
+ "projects": [
+  {
+   "title": "FTTH design package for a coverage area",
+   "chapters": [
+    "19"
+   ],
+   "overview": "Start from the design inputs and the rules, lay the network out spatially, check the route, draw the sheet and release the design to build.",
+   "scope": [
+    "19.1 What a Design Must Deliver",
+    "19.2 Design Inputs and Rules",
+    "19.3 The Toolset as One Chain",
+    "19.4 QGIS: Spatial Design",
+    "19.5 Google Earth: Checking the Route",
+    "19.6 AutoCAD: The Design Sheet",
+    "19.7 Design Review and Release to Build"
+   ],
+   "tools": [
+    "QGIS",
+    "Google Earth",
+    "AutoCAD"
+   ],
+   "deliverables": [
+    "Route and layer set",
+    "Design sheet",
+    "Design review pack"
+   ],
+   "media": []
+  },
+  {
+   "title": "Quantities and BOQ for that design",
+   "chapters": [
+    "20"
+   ],
+   "overview": "Carry the released design into quantities, build the BOQ sheet, price it and check the numbers before it reaches procurement.",
+   "scope": [
+    "20.1 From Drawing to Quantities",
+    "20.2 The BOQ Sheet",
+    "20.3 Excel for the BOQ",
+    "20.4 Pricing the BOQ",
+    "20.5 Checking the Numbers",
+    "20.6 The BOQ in the Project"
+   ],
+   "tools": [
+    "Excel"
+   ],
+   "deliverables": [
+    "Quantity take-off",
+    "Priced BOQ",
+    "Checked numbers"
+   ],
+   "media": []
+  },
+  {
+   "title": "Outside plant build and handover",
+   "chapters": [
+    "21"
+   ],
+   "overview": "Work the field sequence: survey, ducts and manholes, cable pulling and blowing, splicing, OTDR testing and the handover pack.",
+   "scope": [
+    "21.1 Route Survey",
+    "21.2 Duct and Microduct",
+    "21.3 Manholes and Handholes",
+    "21.4 Pulling and Blowing Cable",
+    "21.5 Splicing and Closures",
+    "21.6 OTDR Testing and Handover",
+    "21.7 As-built and Handover"
+   ],
+   "tools": [
+    "OTDR",
+    "Splicing and closures",
+    "Cable pulling and blowing equipment"
+   ],
+   "deliverables": [
+    "Route survey notes",
+    "Test results",
+    "As-built and handover pack"
+   ],
+   "media": []
+  }
+ ],
+ "assessments": [
+  {
+   "kind": "Chapter quizzes",
+   "title": "A quiz at the end of every chapter",
+   "description": "Chapters 01 to 21 each close with a quiz that checks the chapter before the next one opens.",
+   "derived": true
+  },
+  {
+   "kind": "Practical assignments",
+   "title": "Design, quantities and outside-plant assignments",
+   "description": "Chapters 19 to 21 are worked as assignments: a design, the quantities behind it, and the field sequence.",
+   "derived": true
+  },
+  {
+   "kind": "Engineering exercises",
+   "title": "BOQ and loss-budget exercises",
+   "description": "The quantity and BOQ chapter is exercised on a real design so the numbers are checked against the drawing, not against a template.",
+   "derived": true
+  },
+  {
+   "kind": "Final project",
+   "title": "A complete design package",
+   "description": "The design, its quantities and its test and handover record, reviewed as one package.",
+   "derived": true
+  }
  ]
 }

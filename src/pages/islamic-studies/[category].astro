@@ -48,7 +48,7 @@ const total = blocks.reduce((s, b) => s + b.items.length, 0);
               <ul class="check-list">
                 {b.items.map((item) => (
                   <li>
-                    {item.url ? <a href={item.url} rel="noopener">{item.title}</a> : item.title}
+                    {item.url ? <a href={item.url} rel="noopener noreferrer" target="_blank">{item.title}</a> : item.title}
                     {item.note && <span class="small muted"> — {item.note}</span>}
                   </li>
                 ))}

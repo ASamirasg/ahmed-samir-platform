@@ -282,3 +282,74 @@ src/
 public/                   favicon, social share image
 .github/workflows/        GitHub Pages deployment
 ```
+
+---
+
+## 13. Security review (13 December 2026)
+
+What this site is: a static build. There is no server, no database, no login, no payment and no form that submits anywhere. Nothing on it can be "logged into", and nothing it shows is protected content.
+
+Checked at this review:
+
+- **No secrets in the repository.** A scan for tokens, API keys, private keys and `.env` files returns nothing. There is no runtime secret: the site is built from files and deployed by GitHub Actions with its own short-lived token.
+- **Repository visibility.** `ASamirasg/ahmed-samir-platform` is public, which GitHub Pages requires on a free account. Only site source is in it: no course files, no student data, no Drive links that are private.
+- **Actions permissions.** `.github/workflows/deploy.yml` requests `contents: read`, `pages: write`, `id-token: write` and nothing else, so the workflow can deploy the site and cannot write to the repository.
+- **Dependencies.** Everything is build-time. `npm audit` reports advisories in transitive build dependencies (`sharp`, `zod` through Astro); none of them ship to the browser. Fixing them needs a major Astro upgrade, so it is deliberately not done inside a content-and-UX change.
+- **External links.** Every link that leaves the site opens with `rel="noopener noreferrer"`, and `Referrer-Policy: strict-origin-when-cross-origin` is set in the document head.
+- **Course material.** Chapter files, decks and videos stay in Google Drive and are shared per cohort. The site never links a Drive folder, and the `resources` array in each course file only renders entries marked `"public": true` that also carry a `url`.
+- **No false claims.** The site says "available on request", never a price. Certification wording states that completing a course does not grant a vendor certificate.
+
+GitHub Pages cannot set HTTP security headers (CSP, HSTS, X-Frame-Options). That is a platform limit, not an oversight: if those headers are needed, the site has to move behind Cloudflare (free tier) with the same build.
+
+## 14. Backup and recovery
+
+**The backup is the Git history.** Every change is a commit on `main`; the previous version of any file is one command away.
+
+Restore one file to the last commit:
+
+```bash
+git checkout origin/main -- src/pages/index.astro
+```
+
+Roll the whole site back to a previous deploy:
+
+```bash
+git revert <commit-sha>          # makes a new commit that undoes that change
+git push origin main             # Actions rebuilds and redeploys
+```
+
+Look at what changed before deciding:
+
+```bash
+git log --oneline -20
+git show <commit-sha> --stat
+```
+
+A full local copy, which is also how the site is edited and tested:
+
+```bash
+git clone https://github.com/ASamirasg/ahmed-samir-platform.git
+cd ahmed-samir-platform
+npm ci
+npm run dev                      # local preview on http://localhost:4321
+npm run build                    # the same build Actions runs
+```
+
+If the deploy itself breaks, the previous successful build is still in the Actions run history and can be re-run from the Actions tab: **Deploy to GitHub Pages → the last green run → Re-run all jobs**. GitHub keeps the deployed artefact, so the live site returns without touching the code.
+
+What is **not** in the repository and needs its own backup: the Google Drive course folders (chapter scripts, decks, videos). Those are backed up separately in Drive; the repository only holds the curriculum structure.
+
+## 15. Course page sections and where their content lives
+
+Each course page is driven by one JSON file in `src/data/courses/`. The sections added in the December review read these optional fields, and every one of them degrades to an honest "available on request" state when empty:
+
+| Section | Field in the course JSON | Notes |
+| --- | --- | --- |
+| Course information | `delivery` | `duration`, `language`, `method`, `practical`, `support`, `prerequisitesNote`, `audienceNote`. An empty string renders "Available on request". |
+| Learning outcomes | `outcomeMap` | One entry per outcome: `{ outcome, chapters: ["19"], detail }`. The chapter chips link to the curriculum anchors. |
+| Certification path | `certifications` + `certificationNote` | Panel A lists the vendor exam; panel B explains the professional skills. |
+| Sample lesson | `sampleLessons` | `{ code, title, kind: "video" \| "pdf" \| "demo" \| "external", url, description }`. With no `url` the card offers a request instead of a dead link. |
+| Practical labs | `labs` | `{ title, description, chapters, tools, objectives, videoUrl }`. |
+| Engineering projects | `projects` | `{ title, overview, chapters, scope, tools, deliverables, media }`. |
+| Assessments | `assessments` | `{ kind, title, description }`. The chapter-quiz count is computed from the curriculum, not typed in. |
+| Per-topic resources | `resources` on any curriculum node | `{ label, type, url }` renders a Drive / PDF / video button beside the topic. |

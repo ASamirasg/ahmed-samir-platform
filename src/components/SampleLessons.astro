@@ -1,0 +1,43 @@
+---
+import WhatsAppButton from './WhatsAppButton.astro';
+import type { Course } from '../lib/content';
+interface Props { course: Course }
+const { course } = Astro.props;
+const items = (course.sampleLessons ?? []).filter((s) => s.title);
+const kindLabel: Record<string, string> = {
+  video: 'Video lesson',
+  pdf: 'Sample PDF',
+  demo: 'Demonstration',
+  external: 'External resource',
+};
+---
+{items.length > 0 ? (
+  <>
+    <div class="grid grid--2">
+      {items.map((s) => (
+        <div class="card">
+          <span class="card__meta">{s.code ? `${s.code} · ` : ''}{kindLabel[s.kind] ?? 'Lesson'}</span>
+          <h3>{s.title}</h3>
+          {s.description && <p>{s.description}</p>}
+          {s.note && <p class="small muted">{s.note}</p>}
+          <span class="card__foot">
+            {s.url
+              ? <a href={s.url} rel="noopener noreferrer" target="_blank">Open the sample <span class="card__arrow" aria-hidden="true">→</span></a>
+              : <WhatsAppButton
+                  message={`Hello Ahmed, I would like to see the sample lesson for ${course.title}${s.code ? ` — ${s.code} ${s.title}` : ''}.`}
+                  label="Request this sample"
+                  class="btn btn--sm btn--ghost"
+                />}
+          </span>
+        </div>
+      ))}
+    </div>
+    <p class="small muted" style="margin-top:1rem">
+      A sample lesson is the same material the course is taught from, opened up so you can judge the level before you ask about enrolment.
+    </p>
+  </>
+) : (
+  <div class="empty">
+    Sample lessons for {course.title} are not published on this site yet. Ask for the current sample and I will send what is available.
+  </div>
+)}

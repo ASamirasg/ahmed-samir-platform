@@ -1,0 +1,51 @@
+---
+import WhatsAppButton from './WhatsAppButton.astro';
+import Icon from './Icon.astro';
+import type { Course } from '../lib/content';
+interface Props { course: Course }
+const { course } = Astro.props;
+const items = course.labs ?? [];
+---
+{items.length > 0 ? (
+  <div class="grid grid--2">
+    {items.map((lab) => (
+      <div class="card lab-card">
+        <span class="card__meta">Practical lab{lab.chapters && lab.chapters.length ? ` · Chapters ${lab.chapters.join(', ')}` : ''}</span>
+        <h3>{lab.title}</h3>
+        {lab.description && <p>{lab.description}</p>}
+
+        {(lab.tools ?? []).length > 0 && (
+          <div class="lab-card__block">
+            <h4>Required tools</h4>
+            <div class="tag-row">
+              {(lab.tools ?? []).map((t) => <span class="tag">{t}</span>)}
+            </div>
+          </div>
+        )}
+
+        {(lab.objectives ?? []).length > 0 && (
+          <details class="lab-card__details">
+            <summary>Practical objectives ({lab.objectives!.length})</summary>
+            <ul class="check-list small-list">
+              {lab.objectives!.map((o) => <li>{o}</li>)}
+            </ul>
+          </details>
+        )}
+
+        <span class="card__foot">
+          {lab.videoUrl
+            ? <a href={lab.videoUrl} rel="noopener noreferrer" target="_blank">Watch the demonstration <span class="card__arrow" aria-hidden="true">→</span></a>
+            : <WhatsAppButton
+                message={`Hello Ahmed, I would like information about the lab "${lab.title}" in ${course.title}.`}
+                label="Ask about this lab"
+                class="btn btn--sm btn--ghost"
+              />}
+        </span>
+      </div>
+    ))}
+  </div>
+) : (
+  <div class="empty">
+    Practical labs for {course.title} are not published on this site yet. Ask for the current lab list and the tools each one needs.
+  </div>
+)}

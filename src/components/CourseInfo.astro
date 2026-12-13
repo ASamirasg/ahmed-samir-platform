@@ -1,0 +1,35 @@
+---
+import type { Course } from '../lib/content';
+interface Props { course: Course }
+const { course } = Astro.props;
+const d = course.delivery ?? {};
+const pending = 'Available on request';
+const rows = [
+  { label: 'Course duration', value: d.duration ?? '' },
+  { label: 'Teaching language', value: d.language ?? '' },
+  { label: 'Delivery method', value: d.method ?? '' },
+  { label: 'Practical vs theoretical', value: d.practical ?? '' },
+  { label: 'Student support', value: d.support ?? '' },
+  { label: 'Prerequisites', value: d.prerequisitesNote ?? '', href: '#prerequisites', linkLabel: 'Listed on this page' },
+  { label: 'Target audience', value: d.audienceNote ?? '', href: '#audience', linkLabel: 'Listed on this page' },
+];
+---
+<div class="panel panel--gray course-info">
+  <dl class="course-info__list">
+    {rows.map((r) => (
+      <div class="course-info__row">
+        <dt class="course-info__label">{r.label}</dt>
+        <dd class="course-info__value">
+          {r.value
+            ? r.value
+            : r.href
+              ? <a href={r.href}>{r.linkLabel}</a>
+              : <span class="course-info__pending">{pending}</span>}
+        </dd>
+      </div>
+    ))}
+  </dl>
+  <p class="small muted" style="margin-top:1.1rem">
+    {d.notes ?? 'Fields marked Available on request are confirmed with each cohort. Nothing on this page is a price: enrolment information is sent on request.'}
+  </p>
+</div>

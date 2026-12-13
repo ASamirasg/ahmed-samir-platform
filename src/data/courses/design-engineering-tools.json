@@ -1,50 +1,82 @@
 {
-  "id": "design-engineering-tools",
-  "title": "Design & Engineering Tools",
-  "tagline": "Professional Learning Track",
-  "subtitle": "The toolset as one chain, not five separate programs",
-  "summary": "QGIS, AutoCAD, Google Earth and the planning tools used in telecom network design, taught as a single workflow from survey to issued design.",
-  "status": "published",
-  "order": 5,
-  "icon": "design",
-  "curriculumStatus": "modules",
-  "curriculumNote": "Each module below is a self-contained track. The detailed topic list for each module is sent on request while it is being published here.",
-  "overview": [
-    "A network design moves through several tools before it reaches the field. Most courses teach each tool on its own and leave the handover between them to the student. This track treats the tools as one chain.",
-    "The chain runs: check the route in Google Earth, design the network spatially in QGIS, draw the sheet in AutoCAD, and carry the quantities into the BOQ."
-  ],
-  "audience": [
-    "Design engineers and draftsmen working on FTTH and outside plant projects",
-    "Field engineers who receive designs and need to read them properly",
-    "Anyone moving from drawing work into design ownership"
-  ],
-  "outcomes": [
-    "Build a spatial design in QGIS with the layers, attributes and symbology a project needs",
-    "Check a route against imagery and elevation before committing to it",
-    "Produce a design sheet in AutoCAD that a construction team can build from",
-    "Carry design quantities into a BOQ without retyping them"
-  ],
-  "prerequisites": [
-    "Basic computer literacy",
-    "Some familiarity with network concepts helps but is not required for the tool modules"
-  ],
-  "careers": [
-    "FTTH design engineer",
-    "Outside plant (OSP) designer",
-    "GIS technician / network planning technician",
-    "Telecom CAD draftsman"
-  ],
-  "certifications": [
-    { "name": "QGIS certification path", "note": "Aligned with the QGIS module." },
-    { "name": "Autodesk AutoCAD certification path", "note": "Aligned with the AutoCAD module." }
-  ],
-  "modules": [
-    { "title": "QGIS / GIS", "summary": "Layers, coordinate systems, attributes, symbology and print layouts for network design." },
-    { "title": "AutoCAD", "summary": "Drawing setup, blocks, annotation and sheets that read the same way in the field as on screen." },
-    { "title": "Google Earth", "summary": "Route checking, distance and terrain before the survey, not after." },
-    { "title": "Engineering Design", "summary": "What a design has to deliver: inputs, rules, review and release to build." },
-    { "title": "Telecom Network Planning Tools", "summary": "The planning calculations behind a design: loss budget, split ratio, capacity and reach." }
-  ],
-  "resources": [],
-  "relatedArticles": []
+ "id": "design-engineering-tools",
+ "title": "Design & Engineering Tools",
+ "tagline": "Professional Learning Track",
+ "subtitle": "The toolset as one chain, not five separate programs",
+ "summary": "QGIS, AutoCAD, Google Earth and the planning tools used in telecom network design, taught as a single workflow from survey to issued design.",
+ "status": "published",
+ "order": 5,
+ "icon": "design",
+ "curriculumStatus": "modules",
+ "curriculumNote": "Each module below is a self-contained track. The detailed topic list for each module is sent on request while it is being published here.",
+ "overview": [
+  "A network design moves through several tools before it reaches the field. Most courses teach each tool on its own and leave the handover between them to the student. This track treats the tools as one chain.",
+  "The chain runs: check the route in Google Earth, design the network spatially in QGIS, draw the sheet in AutoCAD, and carry the quantities into the BOQ."
+ ],
+ "audience": [
+  "Design engineers and draftsmen working on FTTH and outside plant projects",
+  "Field engineers who receive designs and need to read them properly",
+  "Anyone moving from drawing work into design ownership"
+ ],
+ "outcomes": [
+  "Build a spatial design in QGIS with the layers, attributes and symbology a project needs",
+  "Check a route against imagery and elevation before committing to it",
+  "Produce a design sheet in AutoCAD that a construction team can build from",
+  "Carry design quantities into a BOQ without retyping them"
+ ],
+ "prerequisites": [
+  "Basic computer literacy",
+  "Some familiarity with network concepts helps but is not required for the tool modules"
+ ],
+ "careers": [
+  "FTTH design engineer",
+  "Outside plant (OSP) designer",
+  "GIS technician / network planning technician",
+  "Telecom CAD draftsman"
+ ],
+ "certifications": [
+  {
+   "name": "QGIS certification path",
+   "note": "Aligned with the QGIS module."
+  },
+  {
+   "name": "Autodesk AutoCAD certification path",
+   "note": "Aligned with the AutoCAD module."
+  }
+ ],
+ "modules": [
+  {
+   "title": "QGIS / GIS",
+   "summary": "Layers, coordinate systems, attributes, symbology and print layouts for network design."
+  },
+  {
+   "title": "AutoCAD",
+   "summary": "Drawing setup, blocks, annotation and sheets that read the same way in the field as on screen."
+  },
+  {
+   "title": "Google Earth",
+   "summary": "Route checking, distance and terrain before the survey, not after."
+  },
+  {
+   "title": "Engineering Design",
+   "summary": "What a design has to deliver: inputs, rules, review and release to build."
+  },
+  {
+   "title": "Telecom Network Planning Tools",
+   "summary": "The planning calculations behind a design: loss budget, split ratio, capacity and reach."
+  }
+ ],
+ "resources": [],
+ "relatedArticles": [],
+ "delivery": {
+  "confirmed": false,
+  "duration": "",
+  "language": "",
+  "method": "",
+  "practical": "",
+  "support": "",
+  "prerequisitesNote": "",
+  "audienceNote": "",
+  "notes": "Duration, teaching language, delivery method and student support are confirmed for each cohort."
+ }
 }

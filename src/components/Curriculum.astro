@@ -8,13 +8,33 @@ const stats = curriculumStats(course);
 ---
 <div class="curriculum" id="curriculum">
   <div class="curriculum__toolbar">
-    <p class="small muted" style="margin:0">
+    <p class="small muted curriculum__summary">
       {stats.chapters} chapters · {stats.nodes} topics and sub-topics · kept exactly as written in the course outline.
     </p>
-    <div class="btn-row">
-      <button class="btn btn--sm btn--ghost" type="button" data-curriculum="expand">Expand all</button>
-      <button class="btn btn--sm btn--ghost" type="button" data-curriculum="collapse">Collapse all</button>
+    <div class="curriculum__tools">
+      <label class="curriculum__filter">
+        <span class="sr-only">Search the curriculum</span>
+        <input type="search" id="curriculum-filter" placeholder="Search chapters and topics" autocomplete="off" />
+      </label>
+      {chapters.length > 3 && (
+        <label class="curriculum__jump">
+          <span class="sr-only">Jump to a chapter</span>
+          <select id="curriculum-jump">
+            <option value="">Jump to a chapter…</option>
+            {chapters.map((ch) => (
+              <option value={`chapter-${(ch.code ?? '').replace(/\./g, '-')}`}>
+                {ch.code ? `${ch.code} — ` : ''}{ch.title}
+              </option>
+            ))}
+          </select>
+        </label>
+      )}
+      <div class="btn-row">
+        <button class="btn btn--sm btn--ghost" type="button" data-curriculum="expand">Expand all</button>
+        <button class="btn btn--sm btn--ghost" type="button" data-curriculum="collapse">Collapse all</button>
+      </div>
     </div>
+    <p class="small muted curriculum__status" id="curriculum-status" role="status" aria-live="polite"></p>
   </div>
 
   {chapters.length === 0 && (
@@ -46,10 +66,106 @@ const stats = curriculumStats(course);
 </div>
 
 <script is:inline>
-  document.querySelectorAll('[data-curriculum]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const open = btn.dataset.curriculum === 'expand';
-      document.querySelectorAll('#curriculum details').forEach((d) => (d.open = open));
+  (function () {
+    const root = document.getElementById('curriculum');
+    if (!root) return;
+    const filter = document.getElementById('curriculum-filter');
+    const jump = document.getElementById('curriculum-jump');
+    const status = document.getElementById('curriculum-status');
+    const chapters = Array.from(root.querySelectorAll('.chapter'));
+
+    const ownText = (li) => {
+      const head = li.querySelector(':scope > summary') || li.querySelector(':scope > .tree__node');
+      return head ? head.textContent.toLowerCase() : '';
+    };
+
+    document.querySelectorAll('[data-curriculum]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const open = btn.dataset.curriculum === 'expand';
+        root.querySelectorAll('details').forEach((d) => (d.open = open));
+      });
     });
-  });
+
+    if (jump) {
+      jump.addEventListener('change', () => {
+        const id = jump.value;
+        if (!id) return;
+        const target = document.getElementById(id);
+        if (!target) return;
+        target.open = true;
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        history.replaceState(null, '', '#' + id);
+        jump.value = '';
+      });
+    }
+
+    function reset() {
+      root.querySelectorAll('li').forEach((li) => li.classList.remove('is-hidden'));
+      chapters.forEach((ch, i) => {
+        ch.classList.remove('is-hidden');
+        ch.open = i === 0;
+      });
+      if (status) status.textContent = '';
+    }
+
+    function apply() {
+      const q = (filter && filter.value ? filter.value : '').trim().toLowerCase();
+      if (!q) return reset();
+
+      let shownChapters = 0;
+      let shownItems = 0;
+
+      chapters.forEach((ch) => {
+        const title = (ch.querySelector('.chapter__title')?.textContent || '').toLowerCase();
+        const code = (ch.querySelector('.chapter__code')?.textContent || '').toLowerCase();
+        const chapterHit = title.includes(q) || code.includes(q);
+        const items = Array.from(ch.querySelectorAll('.tree li'));
+        let chapterItems = 0;
+
+        // deepest first, so a parent stays visible when one of its children matches
+        for (let i = items.length - 1; i >= 0; i--) {
+          const li = items[i];
+          const self = ownText(li).includes(q);
+          const childVisible = !!li.querySelector('li:not(.is-hidden)');
+          const show = chapterHit || self || childVisible;
+          li.classList.toggle('is-hidden', !show);
+          if (show) {
+            chapterItems++;
+            const parent = li.parentElement?.closest('details');
+            if (parent) parent.open = true;
+          }
+        }
+
+        const visible = chapterHit || chapterItems > 0;
+        ch.classList.toggle('is-hidden', !visible);
+        if (visible) {
+          shownChapters++;
+          shownItems += chapterHit ? items.length : chapterItems;
+          if (!chapterHit) ch.open = true;
+        }
+      });
+
+      if (status) {
+        status.textContent =
+          shownChapters === 0
+            ? 'Nothing in the curriculum matches "' + q + '".'
+            : shownChapters + (shownChapters === 1 ? ' chapter' : ' chapters') + ' and ' + shownItems +
+              (shownItems === 1 ? ' item match "' : ' items match "') + q + '".';
+      }
+    }
+
+    if (filter) {
+      let t;
+      filter.addEventListener('input', () => {
+        clearTimeout(t);
+        t = setTimeout(apply, 140);
+      });
+      filter.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          filter.value = '';
+          reset();
+        }
+      });
+    }
+  })();
 </script>

@@ -6,11 +6,17 @@ import CourseCard from '../components/CourseCard.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import CTABand from '../components/CTABand.astro';
 import { courses, site, resources, publishedArticles, curriculumStats, getCourse } from '../lib/content';
-import { url } from '../lib/url';
+import { url, absoluteUrl } from '../lib/url';
 
 const articles = (await publishedArticles()).slice(0, 3);
 const access = getCourse('access-360');
 const stats = access ? curriculumStats(access) : { chapters: 0, nodes: 0, topics: 0 };
+const trackLine = (id: string, fallback: string) => {
+  const c = courses.find((x) => x.id === id);
+  if (!c) return fallback;
+  const s = curriculumStats(c);
+  return s.chapters > 0 ? `${s.chapters} chapters · ${s.nodes} topics` : `${c.modules?.length ?? 0} modules`;
+};
 const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -28,33 +34,98 @@ const jsonLd = {
       alternateName: 'Ahmed Samir — Engineering & Professional Development',
       url: Astro.site?.toString(),
     },
+    {
+      '@type': 'ItemList',
+      name: 'Learning tracks',
+      itemListElement: courses.map((c, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: c.title,
+        url: absoluteUrl(`/courses/${c.id}/`, Astro.site),
+      })),
+    },
   ],
 };
 ---
 <BaseLayout
   title="AHMED SAMIR — Engineering & Professional Development"
-  description="A learning platform for telecommunications engineering: access and core networks, data analysis, project management and engineering design tools. Courses, articles and learning resources by Ahmed Samir."
+  description="Engineering learning tracks in access networks, core networks, data analysis, project management and design tools. Full curricula, practical labs and project work, taught by a working telecommunications engineer."
   path="/"
   jsonLd={jsonLd}
 >
   <section class="hero">
     <div class="container hero__grid">
       <div>
-        <p class="hero__kicker">Ahmed Samir</p>
-        <h1>Engineering &amp; Professional Development</h1>
-        <p class="hero__sub">Access networks, core networks, data and the controls that hold a project together.</p>
+        <p class="hero__kicker">Ahmed Samir · Telecommunications engineering</p>
+        <h1>Engineering courses built from the field</h1>
+        <p class="hero__sub">Five learning tracks: access networks, core networks, data analysis, project management, and the design tools that hold a build together.</p>
         <p class="hero__intro">{site.intro}</p>
         <div class="btn-row hero__cta">
-          <a class="btn btn--primary" href={url('/courses/')}>Explore courses</a>
-          <a class="btn btn--outline-light" href={url('/contact/')}>Contact me</a>
+          <a class="btn btn--primary" href={url('/courses/')}>Explore the five tracks</a>
+          <a class="btn btn--outline-light" href={url('/contact/')}>Ask about a course</a>
         </div>
+        <p class="hero__link">
+          <a href={url('/courses/access-360/')}>See the Access 360° curriculum — {stats.chapters} chapters, {stats.nodes} topics →</a>
+        </p>
         <div class="hero__stats">
           <div class="hero__stat"><b>{courses.length}</b><span>Learning tracks</span></div>
-          <div class="hero__stat"><b>{stats.chapters}</b><span>Access 360 chapters</span></div>
-          <div class="hero__stat"><b>{stats.nodes}</b><span>Topics mapped</span></div>
+          <div class="hero__stat"><b>{stats.chapters}</b><span>Access 360° chapters</span></div>
+          <div class="hero__stat"><b>{stats.nodes}</b><span>Topics &amp; sub-topics</span></div>
         </div>
       </div>
       <div class="hero__visual"><MapVisual /></div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">The five tracks</p>
+        <h2>Pick the track you are here for</h2>
+        <p>Each track is a full learning pathway with its own curriculum, practical work and enquiry route. Access 360° is the deepest of the five.</p>
+      </div>
+      <ul class="track-strip">
+        {courses.map((c, i) => (
+          <li class="track-strip__item">
+            <a href={url(`/courses/${c.id}/`)}>
+              <span class="track-strip__num">{String(i + 1).padStart(2, '0')}</span>
+              <span class="track-strip__body">
+                <span class="track-strip__title">{c.title}</span>
+                <span class="track-strip__meta">{trackLine(c.id, 'Outline on request')}</span>
+                <span class="track-strip__sub">{c.subtitle}</span>
+              </span>
+              <span class="track-strip__arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--gray section--tight">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">What this platform is</p>
+        <h2>Teaching that ends in work you can hand over</h2>
+        <p>Every track is written the same way, so you know what you are getting before you ask about enrolment.</p>
+      </div>
+      <div class="grid grid--3">
+        <div class="card">
+          <span class="card__icon"><Icon name="book" /></span>
+          <h3>The curriculum in full</h3>
+          <p>Chapters, topics and sub-topics published as written, not a marketing summary. You can read the whole outline before you decide.</p>
+        </div>
+        <div class="card">
+          <span class="card__icon"><Icon name="design" /></span>
+          <h3>Practical work, not only theory</h3>
+          <p>Design, quantity calculation, BOQ and outside-plant work sit beside the principles, with labs and project work drawn from real delivery.</p>
+        </div>
+        <div class="card">
+          <span class="card__icon"><Icon name="target" /></span>
+          <h3>Direct enquiry, no checkout</h3>
+          <p>No prices and no payment on this site. You ask about the track, and the current outline, schedule and enrolment details come back to you.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -63,7 +134,7 @@ const jsonLd = {
       <div class="section-head reveal">
         <p class="eyebrow">Learning tracks</p>
         <h2>Five tracks, one architecture</h2>
-        <p>Each track is a full learning pathway with its own curriculum, learning resources and enquiry route. Access 360° is the deepest of the five: 22 chapters, every topic and sub-topic published.</p>
+        <p>Each track has a full course page: overview, how it runs, audience, outcomes, certification path, sample lesson, labs, projects, assessments and the complete curriculum.</p>
       </div>
       <div class="grid grid--3">
         {courses.map((course) => <CourseCard course={course} />)}

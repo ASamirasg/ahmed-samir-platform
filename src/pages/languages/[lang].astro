@@ -66,7 +66,7 @@ const otherGroups = [
                 <ul class="check-list">
                   {s.items.map((i) => (
                     <li>
-                      {i.url ? <a href={i.url} rel="noopener">{i.title}</a> : i.title}
+                      {i.url ? <a href={i.url} rel="noopener noreferrer" target="_blank">{i.title}</a> : i.title}
                       {i.level && <span class="small muted"> · {i.level}</span>}
                     </li>
                   ))}
@@ -90,7 +90,7 @@ const otherGroups = [
               <h3>{g.label}</h3>
               {g.items.length > 0 ? (
                 <ul class="check-list">
-                  {g.items.map((i) => <li>{i.url ? <a href={i.url} rel="noopener">{i.title}</a> : i.title}</li>)}
+                  {g.items.map((i) => <li>{i.url ? <a href={i.url} rel="noopener noreferrer" target="_blank">{i.title}</a> : i.title}</li>)}
                 </ul>
               ) : (
                 <div class="empty">Nothing listed yet.</div>

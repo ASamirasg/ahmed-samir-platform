@@ -1,10 +1,14 @@
 ---
+import Icon from './Icon.astro';
 import type { CurriculumNode } from '../lib/content';
 interface Props { node: CurriculumNode; depth?: number; maxOpen?: number }
 const { node, depth = 0, maxOpen = 2 } = Astro.props;
 const kids = node.children ?? [];
 const hasKids = kids.length > 0;
 const label = kids.length === 1 ? '1 item' : `${kids.length} items`;
+const links = (node.resources ?? []).filter((r) => r.url);
+const iconFor = (type: string) =>
+  type === 'drive-folder' ? 'drive' : type === 'pdf' ? 'doc' : type === 'video' ? 'video' : 'link';
 ---
 <li>
   {hasKids ? (
@@ -15,6 +19,16 @@ const label = kids.length === 1 ? '1 item' : `${kids.length} items`;
           {node.title}
           {node.description && <span class="tree__desc">{node.description}</span>}
         </span>
+        {links.length > 0 && (
+          <span class="tree__res">
+            {links.map((r) => (
+              <a class="tree__res-link" href={r.url} rel="noopener noreferrer" target="_blank" title={r.label}>
+                <Icon name={iconFor(r.type)} size={14} />
+                <span class="sr-only">{r.label}</span>
+              </a>
+            ))}
+          </span>
+        )}
         <span class="tree__count">{label}</span>
       </summary>
       <ul>
@@ -28,6 +42,16 @@ const label = kids.length === 1 ? '1 item' : `${kids.length} items`;
         {node.title}
         {node.description && <span class="tree__desc">{node.description}</span>}
       </span>
+      {links.length > 0 && (
+        <span class="tree__res">
+          {links.map((r) => (
+            <a class="tree__res-link" href={r.url} rel="noopener noreferrer" target="_blank" title={r.label}>
+              <Icon name={iconFor(r.type)} size={14} />
+              <span class="sr-only">{r.label}</span>
+            </a>
+          ))}
+        </span>
+      )}
     </div>
   )}
 </li>

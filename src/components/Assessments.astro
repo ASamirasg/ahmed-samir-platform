@@ -1,0 +1,35 @@
+---
+import type { Course, Assessment } from '../lib/content';
+interface Props { course: Course }
+const { course } = Astro.props;
+const items: Assessment[] = course.assessments ?? [];
+const quizChapters = (course.curriculum?.children ?? [])
+  .filter((ch) => (ch.children ?? []).some((t) => /^quiz$/i.test(t.title.trim())))
+  .map((ch) => ch.code)
+  .filter(Boolean) as string[];
+---
+{items.length > 0 ? (
+  <>
+    <div class="grid grid--2">
+      {items.map((a) => (
+        <div class="card">
+          <span class="card__meta">{a.kind}</span>
+          <h3>{a.title}</h3>
+          {a.description && <p>{a.description}</p>}
+          {a.kind === 'Chapter quizzes' && quizChapters.length > 0 && (
+            <p class="small muted">
+              {quizChapters.length} quizzes, one in each of chapters {quizChapters[0]} to {quizChapters[quizChapters.length - 1]}.
+            </p>
+          )}
+        </div>
+      ))}
+    </div>
+    <p class="small muted" style="margin-top:1rem">
+      Assessments are worked inside the course. They are not sold separately and there is no online exam on this site.
+    </p>
+  </>
+) : (
+  <div class="empty">
+    Assessments for {course.title} are not published on this site yet. Ask how the track is assessed.
+  </div>
+)}

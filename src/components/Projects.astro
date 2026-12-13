@@ -1,0 +1,69 @@
+---
+import WhatsAppButton from './WhatsAppButton.astro';
+import type { Course } from '../lib/content';
+interface Props { course: Course }
+const { course } = Astro.props;
+const items = course.projects ?? [];
+---
+{items.length > 0 ? (
+  <div class="stack" style="gap:1.15rem">
+    {items.map((p) => (
+      <article class="panel project">
+        <div class="project__head">
+          <p class="eyebrow" style="margin-bottom:0.5rem">
+            Engineering project{p.chapters && p.chapters.length ? ` · Chapters ${p.chapters.join(', ')}` : ''}
+          </p>
+          <h3>{p.title}</h3>
+          {p.overview && <p>{p.overview}</p>}
+        </div>
+        <div class="project__cols">
+          {(p.scope ?? []).length > 0 && (
+            <div>
+              <h4>Technical scope</h4>
+              <ul class="check-list small-list">
+                {p.scope!.map((s) => <li>{s}</li>)}
+              </ul>
+            </div>
+          )}
+          <div>
+            {(p.tools ?? []).length > 0 && (
+              <>
+                <h4>Tools used</h4>
+                <div class="tag-row" style="margin-bottom:1rem">
+                  {p.tools!.map((t) => <span class="tag">{t}</span>)}
+                </div>
+              </>
+            )}
+            {(p.deliverables ?? []).length > 0 && (
+              <>
+                <h4>Expected deliverables</h4>
+                <ul class="check-list small-list">
+                  {p.deliverables!.map((d) => <li>{d}</li>)}
+                </ul>
+              </>
+            )}
+          </div>
+        </div>
+        {(p.media ?? []).length > 0 ? (
+          <div class="project__media">
+            {p.media!.map((m) => (
+              <a class="btn btn--sm btn--ghost" href={m.url} rel="noopener noreferrer" target="_blank">{m.label}</a>
+            ))}
+          </div>
+        ) : (
+          <div class="project__media">
+            <WhatsAppButton
+              message={`Hello Ahmed, I would like to see the project work "${p.title}" from ${course.title}.`}
+              label="Ask for the project pack"
+              class="btn btn--sm btn--ghost"
+            />
+          </div>
+        )}
+      </article>
+    ))}
+  </div>
+) : (
+  <div class="empty">
+    Project work for {course.title} is not published on this site yet. Ask for the current project brief and deliverables.
+  </div>
+)}

@@ -1,0 +1,32 @@
+---
+import type { Course } from '../lib/content';
+interface Props { course: Course }
+const { course } = Astro.props;
+const items = course.outcomeMap ?? [];
+---
+{items.length > 0 ? (
+  <ol class="outcome-map">
+    {items.map((item, i) => (
+      <li class="outcome-map__item">
+        <span class="outcome-map__num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+        <div class="outcome-map__body">
+          <h3>{item.outcome}</h3>
+          {item.detail && <p class="small muted">{item.detail}</p>}
+          {item.chapters.length > 0 && (
+            <div class="outcome-map__chips">
+              {item.chapters.map((code) => (
+                <a class="badge badge--purple" href={`#chapter-${code.replace(/\./g, '-')}`}>Chapter {code}</a>
+              ))}
+            </div>
+          )}
+        </div>
+      </li>
+    ))}
+  </ol>
+) : (
+  <div class="panel panel--gray">
+    <ul class="check-list">
+      {(course.outcomes ?? []).map((o) => <li>{o}</li>)}
+    </ul>
+  </div>
+)}

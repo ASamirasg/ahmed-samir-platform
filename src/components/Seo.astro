@@ -9,22 +9,27 @@ interface Props {
   noindex?: boolean;
 }
 import { absoluteUrl } from '../lib/url';
-const { title, description, path, type = 'website', jsonLd = null, noindex = false } = Astro.props;
+const { title, description, path, type = 'website', image, jsonLd = null, noindex = false } = Astro.props;
 const site = Astro.site;
 const canonical = absoluteUrl(path, site);
-const ogImage = absoluteUrl('/og-default.svg', site);
+const ogImage = absoluteUrl(image ?? '/og-default.jpg', site);
 const fullTitle = title.includes('AHMED SAMIR') ? title : `${title} | AHMED SAMIR`;
 ---
 <title>{fullTitle}</title>
 <meta name="description" content={description} />
+<meta name="author" content="Ahmed Samir" />
 <link rel="canonical" href={canonical} />
-{noindex && <meta name="robots" content="noindex" />}
+<meta name="robots" content={noindex ? 'noindex' : 'index, follow'} />
 <meta property="og:type" content={type} />
 <meta property="og:site_name" content="AHMED SAMIR" />
 <meta property="og:title" content={fullTitle} />
 <meta property="og:description" content={description} />
 <meta property="og:url" content={canonical} />
 <meta property="og:image" content={ogImage} />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:alt" content="AHMED SAMIR — Engineering & Professional Development" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content={fullTitle} />
 <meta name="twitter:description" content={description} />

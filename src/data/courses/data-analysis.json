@@ -1,53 +1,91 @@
 {
-  "id": "data-analysis",
-  "title": "Data Analysis",
-  "tagline": "Professional Learning Track",
-  "subtitle": "From spreadsheets to models you can defend",
-  "summary": "The analysis stack an engineer actually uses: Excel, Power Query, Power Pivot, SQL, Python and Power BI, taught against engineering and operations data.",
-  "status": "published",
-  "order": 3,
-  "icon": "data",
-  "curriculumStatus": "modules",
-  "curriculumNote": "Each module below is a self-contained track. The detailed topic list for each module is sent on request while it is being published here.",
-  "overview": [
-    "Most engineering decisions are made on a spreadsheet someone built in a hurry. This track is about making that spreadsheet trustworthy: clean data in, a model that holds, and a chart that says one thing clearly.",
-    "The modules run in the order data actually moves: clean it (Power Query), model it (Power Pivot), query it (SQL), analyse it (Python), and present it (Power BI)."
-  ],
-  "audience": [
-    "Engineers who own reporting and planning spreadsheets",
-    "Project controls and planning staff",
-    "Anyone moving from manual reporting toward automated dashboards"
-  ],
-  "outcomes": [
-    "Clean and reshape messy data without breaking the source",
-    "Build a relational model and write measures that hold up to review",
-    "Query operational data with SQL instead of exporting it by hand",
-    "Automate a recurring analysis in Python",
-    "Publish a dashboard that answers a specific question"
-  ],
-  "prerequisites": [
-    "Basic Excel use (typing, simple formulas)",
-    "No programming experience needed for the Excel and Power BI modules"
-  ],
-  "careers": [
-    "Data analyst",
-    "Reporting and performance analyst",
-    "Project controls analyst",
-    "Operations analyst in telecom and utilities"
-  ],
-  "certifications": [
-    { "name": "Microsoft PL-300 (Power BI Data Analyst)", "note": "Aligned with the Power BI module." },
-    { "name": "Microsoft MOS Excel Expert", "note": "Aligned with the Excel and Power Query modules." }
-  ],
-  "modules": [
-    { "title": "Excel", "summary": "Formulas, lookups, structured references and the habits that keep a workbook readable six months later." },
-    { "title": "Power Query", "summary": "Import, clean and reshape data as a repeatable step instead of a monthly manual job." },
-    { "title": "Power Pivot", "summary": "A relational model inside the workbook, with measures instead of copy-paste summaries." },
-    { "title": "SQL", "summary": "Select, join, group and filter real operational data, and read a query someone else wrote." },
-    { "title": "Python for Data Analysis", "summary": "pandas and notebooks for the analysis that outgrows a workbook." },
-    { "title": "Power BI", "summary": "Model, visualise and publish a report that refreshes on its own." },
-    { "title": "Data Visualisation", "summary": "Choosing the chart that answers the question, and removing everything that does not." }
-  ],
-  "resources": [],
-  "relatedArticles": []
+ "id": "data-analysis",
+ "title": "Data Analysis",
+ "tagline": "Professional Learning Track",
+ "subtitle": "From spreadsheets to models you can defend",
+ "summary": "The analysis stack an engineer actually uses: Excel, Power Query, Power Pivot, SQL, Python and Power BI, taught against engineering and operations data.",
+ "status": "published",
+ "order": 3,
+ "icon": "data",
+ "curriculumStatus": "modules",
+ "curriculumNote": "Each module below is a self-contained track. The detailed topic list for each module is sent on request while it is being published here.",
+ "overview": [
+  "Most engineering decisions are made on a spreadsheet someone built in a hurry. This track is about making that spreadsheet trustworthy: clean data in, a model that holds, and a chart that says one thing clearly.",
+  "The modules run in the order data actually moves: clean it (Power Query), model it (Power Pivot), query it (SQL), analyse it (Python), and present it (Power BI)."
+ ],
+ "audience": [
+  "Engineers who own reporting and planning spreadsheets",
+  "Project controls and planning staff",
+  "Anyone moving from manual reporting toward automated dashboards"
+ ],
+ "outcomes": [
+  "Clean and reshape messy data without breaking the source",
+  "Build a relational model and write measures that hold up to review",
+  "Query operational data with SQL instead of exporting it by hand",
+  "Automate a recurring analysis in Python",
+  "Publish a dashboard that answers a specific question"
+ ],
+ "prerequisites": [
+  "Basic Excel use (typing, simple formulas)",
+  "No programming experience needed for the Excel and Power BI modules"
+ ],
+ "careers": [
+  "Data analyst",
+  "Reporting and performance analyst",
+  "Project controls analyst",
+  "Operations analyst in telecom and utilities"
+ ],
+ "certifications": [
+  {
+   "name": "Microsoft PL-300 (Power BI Data Analyst)",
+   "note": "Aligned with the Power BI module."
+  },
+  {
+   "name": "Microsoft MOS Excel Expert",
+   "note": "Aligned with the Excel and Power Query modules."
+  }
+ ],
+ "modules": [
+  {
+   "title": "Excel",
+   "summary": "Formulas, lookups, structured references and the habits that keep a workbook readable six months later."
+  },
+  {
+   "title": "Power Query",
+   "summary": "Import, clean and reshape data as a repeatable step instead of a monthly manual job."
+  },
+  {
+   "title": "Power Pivot",
+   "summary": "A relational model inside the workbook, with measures instead of copy-paste summaries."
+  },
+  {
+   "title": "SQL",
+   "summary": "Select, join, group and filter real operational data, and read a query someone else wrote."
+  },
+  {
+   "title": "Python for Data Analysis",
+   "summary": "pandas and notebooks for the analysis that outgrows a workbook."
+  },
+  {
+   "title": "Power BI",
+   "summary": "Model, visualise and publish a report that refreshes on its own."
+  },
+  {
+   "title": "Data Visualisation",
+   "summary": "Choosing the chart that answers the question, and removing everything that does not."
+  }
+ ],
+ "resources": [],
+ "relatedArticles": [],
+ "delivery": {
+  "confirmed": false,
+  "duration": "",
+  "language": "",
+  "method": "",
+  "practical": "",
+  "support": "",
+  "prerequisitesNote": "",
+  "audienceNote": "",
+  "notes": "Duration, teaching language, delivery method and student support are confirmed for each cohort."
+ }
 }

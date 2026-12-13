@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import Icon from '../components/Icon.astro';
 import WhatsAppButton from '../components/WhatsAppButton.astro';
-import { site, courses, configuredSocial, pendingSocial } from '../lib/content';
+import { site, courses, social } from '../lib/content';
 import { url } from '../lib/url';
 const emailHref = `mailto:${site.email}?subject=${encodeURIComponent('Course enquiry')}`;
 ---
@@ -52,6 +52,19 @@ const emailHref = `mailto:${site.email}?subject=${encodeURIComponent('Course enq
             <p class="small muted">Design work, training for a team, project controls support, or collaboration on technical content.</p>
           </div>
         </div>
+
+        <div class="panel panel--gray" style="margin-top:1rem">
+          <h3><Icon name="target" size={18} /> What to put in the message</h3>
+          <ul class="check-list">
+            <li>The track, and the chapter or topic if you already know it.</li>
+            <li>Your current level and what you work on now.</li>
+            <li>What you want to be able to do after the course.</li>
+            <li>Your timezone, if you are outside Egypt, and the hours you can study.</li>
+          </ul>
+          <p class="small muted" style="margin-top:0.9rem">
+            With those four lines the reply can carry the current outline, the schedule and the prerequisites for your case instead of a general answer.
+          </p>
+        </div>
       </div>
 
       <aside class="course-aside">
@@ -68,17 +81,20 @@ const emailHref = `mailto:${site.email}?subject=${encodeURIComponent('Course enq
           </div>
         </div>
         <div class="course-aside__card" style="margin-top:1rem">
-          <h4 style="margin-bottom:0.8rem">Elsewhere</h4>
-          <ul class="toc">
-            {configuredSocial.filter((l) => l.id !== 'whatsapp' && l.id !== 'email').map((l) => (
-              <li><a href={l.url} rel="noopener">{l.label}</a></li>
-            ))}
-            {pendingSocial.length > 0 && (
-              <li class="small muted" style="padding:0.4rem 0.55rem">
-                {pendingSocial.map((l) => l.label).join(', ')} — added here once each account is confirmed.
+          <h4 style="margin-bottom:0.8rem">Channels</h4>
+          <ul class="channel-list">
+            {social.links.map((l) => (
+              <li>
+                {l.configured && l.url
+                  ? <a href={l.url} rel={l.url.startsWith('http') ? 'noopener noreferrer' : undefined} target={l.url.startsWith('http') ? '_blank' : undefined}>{l.label}</a>
+                  : <span class="muted">{l.label}</span>}
+                {!(l.configured && l.url) && <span class="badge badge--soon">not published yet</span>}
               </li>
-            )}
+            ))}
           </ul>
+          <p class="small muted" style="margin-top:0.9rem">
+            Only WhatsApp and email are live. The other channels appear here once the account is confirmed, so nothing on this page is a guess.
+          </p>
         </div>
       </aside>
     </div>

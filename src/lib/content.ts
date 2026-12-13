@@ -43,10 +43,74 @@ export type Course = {
   prerequisites?: string[];
   careers?: string[];
   certifications?: { name: string; note?: string }[];
+  certificationNote?: string;
   modules?: { title: string; summary?: string; topics?: string[] }[];
   curriculum?: CurriculumNode | null;
   resources?: ResourceLink[];
   relatedArticles?: string[];
+  /* --- optional, data-driven sections added for the 13 Dec brief --- */
+  delivery?: Delivery;
+  outcomeMap?: OutcomeMapItem[];
+  sampleLessons?: SampleLesson[];
+  labs?: Lab[];
+  projects?: Project[];
+  assessments?: Assessment[];
+};
+
+/** Course delivery facts. Empty strings render as "Available on request" rather than a guess. */
+export type Delivery = {
+  confirmed?: boolean;
+  duration?: string;
+  language?: string;
+  method?: string;
+  practical?: string;
+  support?: string;
+  prerequisitesNote?: string;
+  audienceNote?: string;
+  notes?: string;
+};
+
+/** A learning outcome, with the chapters of the curriculum that deliver it. */
+export type OutcomeMapItem = {
+  outcome: string;
+  chapters: string[];
+  detail?: string;
+};
+
+export type SampleLesson = {
+  code?: string;
+  title: string;
+  kind: 'video' | 'pdf' | 'demo' | 'external';
+  url: string;
+  description?: string;
+  note?: string;
+};
+
+export type Lab = {
+  title: string;
+  description?: string;
+  chapters?: string[];
+  tools?: string[];
+  objectives?: string[];
+  videoUrl?: string;
+  resources?: ResourceLink[];
+};
+
+export type Project = {
+  title: string;
+  overview?: string;
+  chapters?: string[];
+  scope?: string[];
+  tools?: string[];
+  deliverables?: string[];
+  media?: { label: string; url: string }[];
+};
+
+export type Assessment = {
+  kind: string;
+  title: string;
+  description?: string;
+  derived?: boolean;
 };
 
 export type ResourceLink = {
@@ -61,6 +125,8 @@ export type CurriculumNode = {
   code?: string;
   title: string;
   description?: string;
+  /** Per-topic external resources (for example a Drive folder). Rendered as buttons when a url is set. */
+  resources?: ResourceLink[];
   children?: CurriculumNode[];
 };
 

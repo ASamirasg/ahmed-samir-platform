@@ -2,7 +2,6 @@
    AHMED SAMIR — design system
    Navy base, purple accent, light gray sections, white content
    ========================================================= */
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap');
 
 :root {
   --navy-950: #04091c;
@@ -413,3 +412,93 @@ select:focus { outline: none; border-color: var(--purple-400); box-shadow: 0 0 0
 .empty { border: 1px dashed var(--gray-200); border-radius: 12px; padding: 1.4rem; color: var(--muted); font-size: 0.94rem; background: var(--gray-50); }
 .skip-link { position: absolute; left: -999px; top: 0; background: #fff; color: var(--navy-900); padding: 0.7rem 1rem; border-radius: 0 0 8px 0; z-index: 100; }
 .skip-link:focus { left: 0; }
+
+/* ---------- homepage track strip ---------- */
+.section--tight { padding-block: clamp(2.2rem, 1.6rem + 2.4vw, 3.4rem); }
+.hero__link { margin-top: 1.1rem; font-size: 0.92rem; }
+.hero__link a { color: var(--purple-200); text-decoration: none; border-bottom: 1px solid rgba(217, 203, 255, 0.35); padding-bottom: 1px; }
+.hero__link a:hover { color: #fff; border-bottom-color: #fff; }
+.track-strip { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.75rem; }
+@media (max-width: 1100px) { .track-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 720px) { .track-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 460px) { .track-strip { grid-template-columns: 1fr; } }
+.track-strip__item { margin: 0; }
+.track-strip__item a {
+  display: flex; gap: 0.7rem; align-items: flex-start; height: 100%; padding: 1rem 1.05rem;
+  border: 1px solid var(--line); border-radius: 12px; background: #fff; text-decoration: none; color: inherit;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+.track-strip__item a:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); border-color: var(--purple-200); color: inherit; }
+.track-strip__num { font-family: var(--font-mono); font-size: 0.75rem; color: var(--purple-600); padding-top: 0.2rem; }
+.track-strip__body { display: flex; flex-direction: column; gap: 0.15rem; flex: 1; min-width: 0; }
+.track-strip__title { font-family: var(--font-display); font-weight: 700; font-size: 0.98rem; line-height: 1.25; }
+.track-strip__meta { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--purple-600); }
+.track-strip__sub { font-size: 0.84rem; color: var(--muted); line-height: 1.4; }
+.track-strip__arrow { color: var(--purple-500); font-size: 0.95rem; }
+
+/* ---------- course information table ---------- */
+.course-info__list { margin: 0; }
+.course-info__row { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 0.35rem 1.4rem; padding: 0.65rem 0; border-bottom: 1px dashed var(--line); }
+.course-info__row:last-of-type { border-bottom: 0; }
+.course-info__label { margin: 0; font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); padding-top: 0.2rem; }
+.course-info__value { margin: 0; font-size: 0.95rem; color: #2a3450; }
+.course-info__pending { display: inline-block; font-size: 0.84rem; background: #fff7e6; color: #8a5a00; border-radius: 6px; padding: 0.1rem 0.5rem; }
+@media (max-width: 640px) { .course-info__row { grid-template-columns: 1fr; gap: 0.15rem; } }
+
+/* ---------- outcomes map ---------- */
+.outcome-map { list-style: none; margin: 0; padding: 0; }
+.outcome-map__item { display: grid; grid-template-columns: 46px minmax(0, 1fr); gap: 1rem; padding: 1.1rem 0; border-bottom: 1px solid var(--line); }
+.outcome-map__item:first-child { padding-top: 0.4rem; }
+.outcome-map__item:last-child { border-bottom: 0; }
+.outcome-map__num { font-family: var(--font-display); font-weight: 800; font-size: 1.15rem; color: var(--purple-400); line-height: 1.2; }
+.outcome-map__body h3 { font-size: 1.05rem; margin-bottom: 0.3rem; }
+.outcome-map__chips { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.55rem; }
+.outcome-map__chips a { text-decoration: none; }
+
+/* ---------- labs and projects ---------- */
+.lab-card__block { margin-top: 0.9rem; }
+.lab-card h4, .project h4 { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.45rem; }
+.lab-card__details { margin-top: 0.9rem; border-top: 1px dashed var(--line); padding-top: 0.7rem; }
+.lab-card__details summary { cursor: pointer; font-size: 0.88rem; font-weight: 600; color: var(--purple-700); }
+.small-list li { font-size: 0.9rem; margin-bottom: 0.4rem; }
+.project__cols { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 1.4rem; margin-top: 1.1rem; }
+@media (max-width: 760px) { .project__cols { grid-template-columns: 1fr; } }
+.project__media { margin-top: 1.2rem; padding-top: 1rem; border-top: 1px dashed var(--line); display: flex; flex-wrap: wrap; gap: 0.6rem; }
+
+/* ---------- curriculum toolbar: search, jump, sticky ---------- */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.curriculum__toolbar {
+  position: sticky; top: 68px; z-index: 20; background: #fff; border: 1px solid var(--line);
+  border-radius: 12px; padding: 0.85rem 1rem; margin-bottom: 1rem; box-shadow: var(--shadow-sm);
+  display: grid; gap: 0.55rem;
+}
+.curriculum__summary { margin: 0; }
+.curriculum__tools { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; }
+.curriculum__filter { flex: 1 1 240px; min-width: 0; }
+.curriculum__filter input {
+  width: 100%; padding: 0.6rem 0.8rem; border-radius: 9px; border: 1px solid var(--line);
+  font-size: 0.92rem; font-family: var(--font-sans); background: #fff; color: var(--ink);
+}
+.curriculum__filter input:focus { outline: none; border-color: var(--purple-400); box-shadow: 0 0 0 3px var(--purple-50); }
+.curriculum__jump { flex: 0 1 260px; }
+.curriculum__jump select {
+  width: 100%; padding: 0.6rem 0.8rem; border-radius: 9px; border: 1px solid var(--line);
+  font-size: 0.9rem; font-family: var(--font-sans); background: #fff; color: var(--ink);
+}
+.curriculum__status { margin: 0; }
+.curriculum__status:empty { display: none; }
+.is-hidden { display: none !important; }
+.tree__res { display: inline-flex; gap: 0.3rem; flex: none; }
+.tree__res-link {
+  display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px;
+  border-radius: 6px; border: 1px solid var(--line); color: var(--purple-600); background: #fff;
+}
+.tree__res-link:hover { background: var(--purple-50); border-color: var(--purple-200); }
+@media (max-width: 1020px) { .curriculum__toolbar { position: static; } }
+
+/* ---------- contact channels ---------- */
+.channel-list { list-style: none; margin: 0; padding: 0; font-size: 0.9rem; }
+.channel-list li { display: flex; justify-content: space-between; gap: 0.6rem; align-items: center; padding: 0.42rem 0; border-bottom: 1px dashed var(--line); }
+.channel-list li:last-child { border-bottom: 0; }
+.channel-list a { text-decoration: none; font-weight: 500; }
+.channel-list .badge--soon { font-size: 0.7rem; padding: 0.15rem 0.45rem; }

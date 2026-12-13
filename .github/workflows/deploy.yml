@@ -30,6 +30,10 @@ jobs:
       - name: Configure Pages
         id: pages
         uses: actions/configure-pages@v5
+        with:
+          # Turns Pages on for the repository the first time the workflow runs.
+          # It is a no-op once Pages is enabled.
+          enablement: true
 
       - name: Install dependencies
         run: npm ci

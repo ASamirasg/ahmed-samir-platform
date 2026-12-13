@@ -197,7 +197,9 @@ All in `src/data/social-links.json`:
 - Leave `url` empty and `configured` false and the link is not rendered anywhere. The site never shows a guessed profile.
 - The contact page also lists the channels still waiting, so it is obvious what is missing.
 
-Phone, email and location are in `src/data/site.json` (`whatsapp`, `email`, `location`). The WhatsApp number is used to build the "enquire about this course" message on every course page and on the contact page.
+Phone and location are in `src/data/site.json` (`whatsapp`, `location`). The WhatsApp number is used to build the "enquire about this course" message on every course page and on the contact page.
+
+Ahmed's email address is deliberately not on this site: a public address is an account takeover target. There is no `email` field in `site.json` and no email entry in `social-links.json`. Do not add one back, and do not encode or obfuscate an address as a workaround, because an encoded address is still the address. Enquiries go through WhatsApp (direct or the group), Telegram, or the social profiles listed in `social-links.json`.
 
 ---
 

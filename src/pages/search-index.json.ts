@@ -65,7 +65,7 @@ export const GET: APIRoute = async () => {
 
   for (const p of [
     { title: 'About Ahmed Samir', url: url('/about/'), kind: 'Page', text: 'telecommunications engineer background experience' },
-    { title: 'Contact', url: url('/contact/'), kind: 'Page', text: 'whatsapp email course enquiry training' },
+    { title: 'Contact', url: url('/contact/'), kind: 'Page', text: 'whatsapp telegram course enquiry training group' },
     { title: 'Courses', url: url('/courses/'), kind: 'Page', text: 'all learning tracks list' },
     { title: 'Articles', url: url('/articles/'), kind: 'Page', text: 'knowledge hub library' },
     { title: 'Search', url: url('/search/'), kind: 'Page', text: 'search everything' },

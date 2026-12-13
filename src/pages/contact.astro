@@ -5,11 +5,12 @@ import Icon from '../components/Icon.astro';
 import WhatsAppButton from '../components/WhatsAppButton.astro';
 import { site, courses, social } from '../lib/content';
 import { url } from '../lib/url';
-const emailHref = `mailto:${site.email}?subject=${encodeURIComponent('Course enquiry')}`;
+const chatChannels = social.links.filter((l) => l.kind === 'chat' && l.configured && l.url);
+const profileChannels = social.links.filter((l) => l.kind !== 'chat' && l.configured && l.url);
 ---
 <BaseLayout
   title="Contact — course enquiries"
-  description="Contact Ahmed Samir about a course, a training group or professional work. WhatsApp and email, with a course enquiry message you can send directly."
+  description="Contact Ahmed Samir about a course, a training group or professional work. WhatsApp, Telegram and the social profiles, with a course enquiry message that writes itself."
   path="/contact/"
 >
   <section class="page-head">
@@ -17,29 +18,38 @@ const emailHref = `mailto:${site.email}?subject=${encodeURIComponent('Course enq
       <Breadcrumbs items={[{ label: 'Contact' }]} />
       <h1>Contact &amp; connect</h1>
       <p>Course information, group training, or professional work. Pick the track you are interested in and the message writes itself.</p>
+      <div class="btn-row" style="margin-top:1.3rem">
+        <WhatsAppButton message="Hello Ahmed, I would like some information about your courses." label="Message on WhatsApp" class="btn btn--light" />
+        <a class="btn btn--outline-light" href="#enquiry">Pick a track first</a>
+      </div>
     </div>
   </section>
 
   <section class="section">
     <div class="container course-layout">
       <div>
-        <p class="eyebrow">Course enquiry</p>
-        <h2>Ask about a track</h2>
-        <p>Choose a track, then send the message on WhatsApp. It arrives with the track name already in it, so I know what you are asking about.</p>
+        <div id="enquiry">
+          <p class="eyebrow">Course enquiry</p>
+          <h2>Ask about a track</h2>
+          <p>Choose a track, then send the message on WhatsApp. It arrives with the track name already in it, so I know what you are asking about.</p>
 
-        <div class="panel" style="margin-top:1.4rem">
-          <label for="course-select" class="small" style="font-weight:600;display:block;margin-bottom:0.5rem">Which track?</label>
-          <select id="course-select" style="width:100%;padding:0.8rem 1rem;border-radius:10px;border:1px solid var(--line);font-size:1rem;font-family:var(--font-sans);background:#fff">
-            <option value="">General enquiry</option>
-            {courses.map((c) => <option value={c.title}>{c.title} — {c.subtitle}</option>)}
-            <option value="Group training">Group training for a team</option>
-            <option value="Other">Something else</option>
-          </select>
-          <div class="btn-row" style="margin-top:1rem">
-            <a class="btn btn--primary" id="course-wa" href={`https://wa.me/${site.whatsapp}`} rel="noopener" target="_blank">Send on WhatsApp</a>
-            <a class="btn btn--ghost" id="course-mail" href={emailHref}>Send by email instead</a>
+          <div class="panel" style="margin-top:1.4rem">
+            <label for="course-select" class="small" style="font-weight:600;display:block;margin-bottom:0.5rem">Which track?</label>
+            <select id="course-select" style="width:100%;padding:0.8rem 1rem;border-radius:10px;border:1px solid var(--line);font-size:1rem;font-family:var(--font-sans);background:#fff">
+              <option value="">General enquiry</option>
+              {courses.map((c) => <option value={c.title}>{c.title} — {c.subtitle}</option>)}
+              <option value="Group training">Group training for a team</option>
+              <option value="Other">Something else</option>
+            </select>
+            <div class="btn-row" style="margin-top:1rem">
+              <a class="btn btn--primary" id="course-wa" href={`https://wa.me/${site.whatsapp}`} rel="noopener noreferrer" target="_blank">Send on WhatsApp</a>
+              <button class="btn btn--ghost" id="course-copy" type="button">Copy the message</button>
+            </div>
+            <p class="small muted" style="margin-top:0.9rem">
+              WhatsApp opens with the message ready; you send it yourself. If you would rather write on Telegram or anywhere else,
+              copy the message and paste it there.
+            </p>
           </div>
-          <p class="small muted" style="margin-top:0.9rem">WhatsApp opens with the message ready; you send it yourself. Nothing is submitted or stored by this page.</p>
         </div>
 
         <div class="grid grid--2" style="margin-top:2.2rem">
@@ -71,8 +81,7 @@ const emailHref = `mailto:${site.email}?subject=${encodeURIComponent('Course enq
         <div class="course-aside__card">
           <h4 style="margin-bottom:0.8rem">Direct</h4>
           <ul class="fact-list">
-            <li><span>WhatsApp</span><b><a href={`https://wa.me/${site.whatsapp}`} rel="noopener">+20 106 022 5211</a></b></li>
-            <li><span>Email</span><b><a href={`mailto:${site.email}`}>{site.email}</a></b></li>
+            <li><span>WhatsApp</span><b><a href={`https://wa.me/${site.whatsapp}`} rel="noopener noreferrer" target="_blank">+20 106 022 5211</a></b></li>
             <li><span>Location</span><b>{site.location}</b></li>
             <li><span>Response</span><b>Usually within a day</b></li>
           </ul>
@@ -80,20 +89,29 @@ const emailHref = `mailto:${site.email}?subject=${encodeURIComponent('Course enq
             <WhatsAppButton message="Hello Ahmed, I would like some information about your courses." label="Open WhatsApp" class="btn btn--sm btn--primary" />
           </div>
         </div>
+
         <div class="course-aside__card" style="margin-top:1rem">
-          <h4 style="margin-bottom:0.8rem">Channels</h4>
+          <h4 style="margin-bottom:0.8rem">Chat</h4>
           <ul class="channel-list">
-            {social.links.map((l) => (
+            {chatChannels.map((l) => (
               <li>
-                {l.configured && l.url
-                  ? <a href={l.url} rel={l.url.startsWith('http') ? 'noopener noreferrer' : undefined} target={l.url.startsWith('http') ? '_blank' : undefined}>{l.label}</a>
-                  : <span class="muted">{l.label}</span>}
-                {!(l.configured && l.url) && <span class="badge badge--soon">not published yet</span>}
+                <a href={l.url} rel="noopener noreferrer" target="_blank">{l.label}</a>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div class="course-aside__card" style="margin-top:1rem">
+          <h4 style="margin-bottom:0.8rem">Profiles</h4>
+          <ul class="channel-list">
+            {profileChannels.map((l) => (
+              <li>
+                <a href={l.url} rel="noopener noreferrer" target="_blank">{l.label}</a>
               </li>
             ))}
           </ul>
           <p class="small muted" style="margin-top:0.9rem">
-            Only WhatsApp and email are live. The other channels appear here once the account is confirmed, so nothing on this page is a guess.
+            WhatsApp is the fastest route. Every profile above is the account itself, nothing forwarded through a third party.
           </p>
         </div>
       </aside>
@@ -105,7 +123,7 @@ const emailHref = `mailto:${site.email}?subject=${encodeURIComponent('Course enq
   (function () {
     const select = document.getElementById('course-select');
     const wa = document.getElementById('course-wa');
-    const mail = document.getElementById('course-mail');
+    const copy = document.getElementById('course-copy');
     const phone = '201060225211';
     function text() {
       const v = select && select.value ? select.value : '';
@@ -114,11 +132,32 @@ const emailHref = `mailto:${site.email}?subject=${encodeURIComponent('Course enq
     function update() {
       const t = text();
       if (wa) wa.href = `https://wa.me/${phone}?text=${encodeURIComponent(t)}`;
-      if (mail) mail.href = `mailto:ahmed.samir.gbr@gmail.com?subject=${encodeURIComponent('Course enquiry')}&body=${encodeURIComponent(t)}`;
     }
     if (select) {
       select.addEventListener('change', update);
       update();
+    }
+    if (copy) {
+      copy.addEventListener('click', async () => {
+        const t = text();
+        try {
+          await navigator.clipboard.writeText(t);
+          copy.textContent = 'Copied';
+        } catch (e) {
+          copy.textContent = 'Select and copy the text below';
+          const box = document.createElement('textarea');
+          box.value = t;
+          box.setAttribute('readonly', 'readonly');
+          box.style.marginTop = '0.7rem';
+          box.style.width = '100%';
+          box.style.minHeight = '4.5rem';
+          box.style.fontFamily = 'inherit';
+          box.style.fontSize = '0.95rem';
+          copy.insertAdjacentElement('afterend', box);
+          box.select();
+        }
+        setTimeout(() => { copy.textContent = 'Copy the message'; }, 2500);
+      });
     }
   })();
 </script>

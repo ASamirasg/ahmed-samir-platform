@@ -1,0 +1,4412 @@
+{
+ "meta": {
+  "measuredAt": "13 December 2026, 17:05\u201317:12 EET",
+  "folders": 5163,
+  "totals": {
+   "topics": 189,
+   "video": 21,
+   "script": 52,
+   "none": 116,
+   "drawn": 22,
+   "blank": 115
+  },
+  "tracks": {
+   "Access": {
+    "topics": 135,
+    "video": 21,
+    "script": 0,
+    "none": 114,
+    "drawn": 12,
+    "blank": 114
+   },
+   "Core": {
+    "topics": 54,
+    "video": 0,
+    "script": 52,
+    "none": 2,
+    "drawn": 10,
+    "blank": 1
+   }
+  }
+ },
+ "tracks": [
+  {
+   "id": "Access",
+   "name": "Access 360",
+   "chapters": [
+    {
+     "name": "00. Course Guide",
+     "num": 0,
+     "topics": [
+      {
+       "name": "00.1 Course Introduction",
+       "video": "video",
+       "nvideos": 5,
+       "nscripts": 11,
+       "drawing": "drawn",
+       "ndrawio": 1,
+       "nfiles": 159,
+       "empty": [],
+       "act": "Fill the empty folders",
+       "owner": "We build"
+      },
+      {
+       "name": "00.10 Career Opportunities and Certification",
+       "video": "video",
+       "nvideos": 1,
+       "nscripts": 4,
+       "drawing": "drawn",
+       "ndrawio": 1,
+       "nfiles": 154,
+       "empty": [],
+       "act": "Fill the empty folders",
+       "owner": "We build"
+      },
+      {
+       "name": "00.2 Engineer Requirements",
+       "video": "video",
+       "nvideos": 3,
+       "nscripts": 8,
+       "drawing": "drawn",
+       "ndrawio": 3,
+       "nfiles": 131,
+       "empty": [],
+       "act": "Fill the empty folders",
+       "owner": "We build"
+      },
+      {
+       "name": "00.3 HCIA-Access Certification",
+       "video": "video",
+       "nvideos": 1,
+       "nscripts": 2,
+       "drawing": "drawn",
+       "ndrawio": 2,
+       "nfiles": 111,
+       "empty": [],
+       "act": "Fill the empty folders",
+       "owner": "We build"
+      },
+      {
+       "name": "00.4 Course Objectives",
+       "video": "video",
+       "nvideos": 2,
+       "nscripts": 5,
+       "drawing": "drawn",
+       "ndrawio": 2,
+       "nfiles": 145,
+       "empty": [],
+       "act": "Fill the empty folders",
+       "owner": "We build"
+      },
+      {
+       "name": "00.5 What You Will Learn",
+       "video": "video",
+       "nvideos": 2,
+       "nscripts": 5,
+       "drawing": "drawn",
+       "ndrawio": 2,
+       "nfiles": 143,
+       "empty": [],
+       "act": "Fill the empty folders",
+       "owner": "We build"
+      },
+      {
+       "name": "00.6 Course Logical Structure",
+       "video": "video",
+       "nvideos": 2,
+       "nscripts": 7,
+       "drawing": "drawn",
+       "ndrawio": 2,
+       "nfiles": 177,
+       "empty": [],
+       "act": "Fill the empty folders",
+       "owner": "We build"
+      },
+      {
+       "name": "00.7 Learning Approaches",
+       "video": "video",
+       "nvideos": 1,
+       "nscripts": 7,
+       "drawing": "drawn",
+       "ndrawio": 2,
+       "nfiles": 135,
+       "empty": [],
+       "act": "Fill the empty folders",
+       "owner": "We build"
+      },
+      {
+       "name": "00.8 The Design Toolset",
+       "video": "video",
+       "nvideos": 4,
+       "nscripts": 4,
+       "drawing": "drawn",
+       "ndrawio": 2,
+       "nfiles": 135,
+       "empty": [],
+       "act": "Fill the empty folders",
+       "owner": "We build"
+      },
+      {
+       "name": "00.9 OSP Practical Work",
+       "video": "video",
+       "nvideos": 3,
+       "nscripts": 3,
+       "drawing": "drawn",
+       "ndrawio": 2,
+       "nfiles": 166,
+       "empty": [],
+       "act": "Fill the empty folders",
+       "owner": "We build"
+      }
+     ],
+     "files": [],
+     "subfolders": []
+    },
+    {
+     "name": "01. Access Network Evolution and Application",
+     "num": 1,
+     "topics": [
+      {
+       "name": "01.0 Introduction to this Chapter",
+       "video": "video",
+       "nvideos": 7,
+       "nscripts": 0,
+       "drawing": "drawn",
+       "ndrawio": 7,
+       "nfiles": 20,
+       "empty": [
+        "Mindmap",
+        "Word",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material"
+       ],
+       "act": "Fill the empty folders",
+       "owner": "We build"
+      },
+      {
+       "name": "01.1 Overview and Evolution of Access Network",
+       "video": "video",
+       "nvideos": 3,
+       "nscripts": 0,
+       "drawing": "drawn",
+       "ndrawio": 1,
+       "nfiles": 35,
+       "empty": [
+        "Draw.io",
+        "Social Media"
+       ],
+       "act": "Fill the empty folders",
+       "owner": "We build"
+      },
+      {
+       "name": "01.2 PON Technology Features and Typical Application",
+       "video": "video",
+       "nvideos": 2,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 2,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material"
+       ],
+       "act": "Add the drawing layer",
+       "owner": "We build"
+      },
+      {
+       "name": "01.3 Data Encapsulation Process for PON Network",
+       "video": "video",
+       "nvideos": 2,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 2,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material"
+       ],
+       "act": "Add the drawing layer",
+       "owner": "We build"
+      },
+      {
+       "name": "01.4 Quiz",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      }
+     ],
+     "files": [
+      "Access-360-Carousel-Ch01-Story-AR.pptx",
+      "Access-360-Carousel-Ch01-Story-AR.pdf",
+      "Access-360-Carousel-Ch01-Story-EN.pptx",
+      "Access-360-Carousel-Ch01-Story-EN.pdf",
+      "Access-360-Chapter-01-Power-Loss-and-the-Decibel-EN.pdf",
+      "Access-360-Chapter-01-Rack-Units-and-Shelf-Dimensions-EN.pdf"
+     ],
+     "subfolders": [
+      "99. Material"
+     ]
+    },
+    {
+     "name": "02. Network Communication Basics",
+     "num": 2,
+     "topics": [
+      {
+       "name": "02.0 Introduction to this Chapter",
+       "video": "video",
+       "nvideos": 2,
+       "nscripts": 1,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 9,
+       "empty": [
+        "Mindmap",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Social Media",
+        "99 Material"
+       ],
+       "act": "Add the drawing layer",
+       "owner": "Ahmed"
+      },
+      {
+       "name": "02.1 Overview of Data Communication",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "Ahmed"
+      },
+      {
+       "name": "02.2 Ethernet Overview",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "Ahmed"
+      },
+      {
+       "name": "02.3 TCP/IP Protocol Stack",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "Ahmed"
+      },
+      {
+       "name": "02.4 Quiz",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "Ahmed"
+      }
+     ],
+     "files": [
+      "Access-360-Carousel-Ch02-Story-EN.pptx",
+      "Access-360-Carousel-Ch02-Story-EN.pdf"
+     ],
+     "subfolders": [
+      "02.0.3 Pdf"
+     ]
+    },
+    {
+     "name": "03. VLAN Technology Principles",
+     "num": 3,
+     "topics": [
+      {
+       "name": "03.0 Introduction to this Chapter",
+       "video": "video",
+       "nvideos": 2,
+       "nscripts": 1,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 9,
+       "empty": [
+        "Mindmap",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Social Media",
+        "99 Material"
+       ],
+       "act": "Add the drawing layer",
+       "owner": "Ahmed"
+      },
+      {
+       "name": "03.1 VLAN Overview",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "Ahmed"
+      },
+      {
+       "name": "03.2 VLAN Configuration and Implementation",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "Ahmed"
+      },
+      {
+       "name": "03.3 VLAN Routing",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "Ahmed"
+      },
+      {
+       "name": "03.4 Features of VLAN in the Access Network",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "Ahmed"
+      },
+      {
+       "name": "03.5 Quiz",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "Ahmed"
+      }
+     ],
+     "files": [
+      "Access-360-Carousel-Ch03-VLAN-Story-7.pptx",
+      "Access-360-Carousel-Ch03-VLAN-Story-7.pdf"
+     ],
+     "subfolders": [
+      "03.0.3 Pdf"
+     ]
+    },
+    {
+     "name": "04. Routing Basics",
+     "num": 4,
+     "topics": [
+      {
+       "name": "04.0 Introduction to this Chapter",
+       "video": "video",
+       "nvideos": 2,
+       "nscripts": 1,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 8,
+       "empty": [
+        "Mindmap",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Social Media",
+        "99 Material"
+       ],
+       "act": "Add the drawing layer",
+       "owner": "Ahmed"
+      },
+      {
+       "name": "04.1 Routing Protocols Basics",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "Ahmed"
+      },
+      {
+       "name": "04.2 Static Route Introduction",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "Ahmed"
+      },
+      {
+       "name": "04.3 VLAN Routing",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "Ahmed"
+      },
+      {
+       "name": "04.4 Quiz",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "Ahmed"
+      }
+     ],
+     "files": [
+      "Access-360-Carousel-Ch04-Routing-Basics.pptx",
+      "Access-360-Carousel-Ch04-Routing-Basics.pdf"
+     ],
+     "subfolders": []
+    },
+    {
+     "name": "05. PON Network Overview",
+     "num": 5,
+     "topics": [
+      {
+       "name": "05.0 Introduction to this Chapter",
+       "video": "video",
+       "nvideos": 2,
+       "nscripts": 1,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 9,
+       "empty": [
+        "Mindmap",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Social Media",
+        "99 Material"
+       ],
+       "act": "Add the drawing layer",
+       "owner": "Ahmed"
+      },
+      {
+       "name": "05.1 PON Network Overview",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "Ahmed"
+      },
+      {
+       "name": "05.2 Introduction to PON Devices",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "Ahmed"
+      },
+      {
+       "name": "05.3 QUIZ",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "Ahmed"
+      }
+     ],
+     "files": [
+      "Access-360-Carousel-Ch05-PON-System-Overview.pptx",
+      "Access-360-Carousel-Ch05-PON-System-Overview.pdf"
+     ],
+     "subfolders": []
+    },
+    {
+     "name": "06. GPON Principles",
+     "num": 6,
+     "topics": [
+      {
+       "name": "06.0 Introduction to this Chapter",
+       "video": "video",
+       "nvideos": 2,
+       "nscripts": 1,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 9,
+       "empty": [
+        "Mindmap",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Social Media",
+        "99 Material"
+       ],
+       "act": "Add the drawing layer",
+       "owner": "Ahmed"
+      },
+      {
+       "name": "06.1 GPON Network Architecture",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "Ahmed"
+      },
+      {
+       "name": "06.2 GPON Protocol Analysis",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "Ahmed"
+      },
+      {
+       "name": "06.3 Key GPON Technologies",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "Ahmed"
+      },
+      {
+       "name": "06.4 Management and Service Provisioning Modes of the GPON System",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "Ahmed"
+      },
+      {
+       "name": "06.5 GPON Networking Protection",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "Ahmed"
+      },
+      {
+       "name": "06.6 Quiz",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "Ahmed"
+      }
+     ],
+     "files": [
+      "Access-360-Carousel-Ch06-GPON-Principles.pptx",
+      "Access-360-Carousel-Ch06-GPON-Principles.pdf"
+     ],
+     "subfolders": []
+    },
+    {
+     "name": "07. XG(S)-PON Principles",
+     "num": 7,
+     "topics": [
+      {
+       "name": "07.0 Introduction to this Chapter",
+       "video": "video",
+       "nvideos": 2,
+       "nscripts": 1,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 9,
+       "empty": [
+        "Mindmap",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Social Media",
+        "99 Material"
+       ],
+       "act": "Add the drawing layer",
+       "owner": "Ahmed"
+      },
+      {
+       "name": "07.1 System Overview",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "Ahmed"
+      },
+      {
+       "name": "07.2 XG(S)-PON Technical Principles",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "Ahmed"
+      },
+      {
+       "name": "07.3 XG(S)-PON Typical Networking",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "Ahmed"
+      },
+      {
+       "name": "07.4 Evolution from GPON to XG(S)-PON",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "Ahmed"
+      },
+      {
+       "name": "07.5 Quiz",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "Ahmed"
+      }
+     ],
+     "files": [
+      "Access-360-Carousel-Ch07-XGS-PON-Principles.pptx",
+      "Access-360-Carousel-Ch07-XGS-PON-Principles.pdf"
+     ],
+     "subfolders": []
+    },
+    {
+     "name": "08. xDSL Principles and Applications",
+     "num": 8,
+     "topics": [
+      {
+       "name": "08.0 Introduction to this Chapter",
+       "video": "video",
+       "nvideos": 3,
+       "nscripts": 1,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 11,
+       "empty": [
+        "Mindmap",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Social Media",
+        "99 Material"
+       ],
+       "act": "Add the drawing layer",
+       "owner": "We build"
+      },
+      {
+       "name": "08.1 xDSL Technology Overview",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "08.2 ADSL/ADSL2+ Technical Principles",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "08.3 Introduction to the VDSL/VDSL2 Technology",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "08.4 GPON MxU HSI Service Configuration",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "08.5 Quiz",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      }
+     ],
+     "files": [
+      "Access-360-Carousel-Ch08-xDSL-Technology.pptx",
+      "Access-360-Carousel-Ch08-xDSL-Technology.pdf"
+     ],
+     "subfolders": []
+    },
+    {
+     "name": "09. Vectoring and G.fast Principles",
+     "num": 9,
+     "topics": [
+      {
+       "name": "09.0 Introduction to This Chapter",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "09.1 xDSL Development",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "09.2 Vectoring Principle and Application",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "09.3 G.fast Principle and Application",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "09.4 Vectoring and G.fast Service Configuration",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "09.5 Quiz",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      }
+     ],
+     "files": [],
+     "subfolders": []
+    },
+    {
+     "name": "10. PPP and PPPoE",
+     "num": 10,
+     "topics": [
+      {
+       "name": "10.0 Introduction to this Chapter",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "10.1 PPP Protocol",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "10.2 PPPoE Protocol",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "10.3 Quiz",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      }
+     ],
+     "files": [],
+     "subfolders": []
+    },
+    {
+     "name": "11. DHCP Principles",
+     "num": 11,
+     "topics": [
+      {
+       "name": "11.0 Introduction to this Chapter",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "11.1 Basic DHCP Principles",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "11.2 DHCP Relay Principles",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "11.3 DHCP Networking Application",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "11.4 Quiz",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      }
+     ],
+     "files": [],
+     "subfolders": []
+    },
+    {
+     "name": "12. ONU Service Interface",
+     "num": 12,
+     "topics": [
+      {
+       "name": "12.0 Introduction to this Chapter",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "12.1 Overview of ONU Deployment Scenarios and Interface Types",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "12.2 ONU Interface Description",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "12.3 Quiz",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      }
+     ],
+     "files": [],
+     "subfolders": []
+    },
+    {
+     "name": "13. VLAN and Service Flow of Huawei Access Network",
+     "num": 13,
+     "topics": [
+      {
+       "name": "13.0 Introduction to this Chapter",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "13.1 Access Network VLAN",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "13.2 Service Flow",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "13.3 Layer 2 Interoperation",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "13.4 Quiz",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      }
+     ],
+     "files": [],
+     "subfolders": []
+    },
+    {
+     "name": "14. GPON OLT Basic Operation",
+     "num": 14,
+     "topics": [
+      {
+       "name": "14.0 Introduction to this Chapter",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "14.1 Device Connection",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "14.2 Introduction to Command Line Features",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "14.3 Basic System Operation",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "14.4 Management Environment Configuration",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "14.5 Quiz",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      }
+     ],
+     "files": [],
+     "subfolders": []
+    },
+    {
+     "name": "15. GPON ONU Basic Operations",
+     "num": 15,
+     "topics": [
+      {
+       "name": "15.0 Introduction to this Chapter",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "15.1 ONU Profile Types",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "15.2 Process of adding an ONU",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "15.3 ONU Service Deployment Example",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "15.4 ONU Maintenance  and Query",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "15.5 Quiz",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      }
+     ],
+     "files": [],
+     "subfolders": []
+    },
+    {
+     "name": "16. GPON Data Service Configuration",
+     "num": 16,
+     "topics": [
+      {
+       "name": "16.0 Introduction to this Chapter",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "16.1 Introduction to Data Services",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "16.2 Typical Scenarios and Configurations of Data Services",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "16.3 Data Service Maintenance",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "16.4 Quiz",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      }
+     ],
+     "files": [],
+     "subfolders": []
+    },
+    {
+     "name": "17. ODN Engineering and Maintenance",
+     "num": 17,
+     "topics": [
+      {
+       "name": "17.0 Introduction to this Chapter",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "17.1 ODN Components",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "17.2 ODN Engineering Implementation",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "17.3 ODN Test and Acceptance",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "17.4 ODN Operation and Maintenance",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "17.5 Quiz",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      }
+     ],
+     "files": [],
+     "subfolders": []
+    },
+    {
+     "name": "18. NMS Basics",
+     "num": 18,
+     "topics": [
+      {
+       "name": "18.0 Introduction to this Chapter",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "18.1 NMS Architecture",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "18.2 SNMP",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "18.3 Overview of Huawei Access Network Management System",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "18.4 eSight",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "18.5 iManager U2000",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "18.6 iMaster NCE-FAN",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "18.7 Quiz",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      }
+     ],
+     "files": [],
+     "subfolders": []
+    },
+    {
+     "name": "19. FTTH Network Design",
+     "num": 19,
+     "topics": [
+      {
+       "name": "19.0 Introduction to this Chapter",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "19.1 What a Design Must Deliver",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "19.2 Design Inputs and Rules",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "19.3 The Toolset as One Chain",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "19.4 QGIS: Spatial Design",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "19.5 Google Earth: Checking the Route",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "19.6 AutoCAD: The Design Sheet",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "19.7 Design Review and Release to Build",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "19.8 Quiz",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      }
+     ],
+     "files": [],
+     "subfolders": []
+    },
+    {
+     "name": "20. Quantity Calculation and BOQ",
+     "num": 20,
+     "topics": [
+      {
+       "name": "20.0 Introduction to this Chapter",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "20.1 From Drawing to Quantities",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "20.2 The BOQ Sheet",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "20.3 Excel for the BOQ",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "20.4 Pricing the BOQ",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "20.5 Checking the Numbers",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "20.6 The BOQ in the Project",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "20.7 Quiz",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      }
+     ],
+     "files": [],
+     "subfolders": []
+    },
+    {
+     "name": "21. Practical OSP Work",
+     "num": 21,
+     "topics": [
+      {
+       "name": "21.0 Introduction to this Chapter",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "21.1 Route Survey",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "21.2 Duct and Microduct",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "21.3 Manholes and Handholes",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "21.4 Pulling and Blowing Cable",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "21.5 Splicing and Closures",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "21.6 OTDR Testing and Handover",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "21.7 As-built and Handover",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "21.8 Quiz",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      }
+     ],
+     "files": [],
+     "subfolders": []
+    }
+   ],
+   "loose": [
+    {
+     "name": "Field Introduction - Access Networks.md",
+     "folder": false
+    },
+    {
+     "name": "Access-Network-Intro-Script-AR-Hook-Body-CTA.docx",
+     "folder": false
+    },
+    {
+     "name": "Access chapter scaffold (empty)",
+     "folder": true
+    },
+    {
+     "name": "Publishing Map \u2014 \u062e\u0637\u0629 \u0627\u0644\u0646\u0634\u0631",
+     "folder": false
+    }
+   ]
+  },
+  {
+   "id": "Core",
+   "name": "Core 360",
+   "chapters": [
+    {
+     "name": "00. Course Guide",
+     "num": 0,
+     "topics": [
+      {
+       "name": "00.1 Welcome and Course Introduction",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 19,
+       "empty": [
+        "Draw.io",
+        "Social Media",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "00.2 Who This Course Is For",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 19,
+       "empty": [
+        "Draw.io",
+        "Social Media",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "00.3 Learning Outcomes",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 20,
+       "empty": [
+        "Draw.io",
+        "Social Media",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "00.4 Course Structure and Study Path",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 19,
+       "empty": [
+        "Draw.io",
+        "Social Media",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "00.5 Tools, Equipment and Lab",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 0,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Start the package: script first",
+       "owner": "We build"
+      },
+      {
+       "name": "00.6 Roles and Career Path",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 19,
+       "empty": [
+        "Draw.io",
+        "Social Media",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "00.7 Full Course Syllabus",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 21,
+       "empty": [
+        "Draw.io",
+        "Social Media",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "00.8 Exam Preparation and Practice Bank",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 20,
+       "empty": [
+        "Mindmap",
+        "Draw.io",
+        "Social Media",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      }
+     ],
+     "files": [],
+     "subfolders": [
+      "00.5.10 Lab: EPLAN on an 802.1d Bridge",
+      "00.5.12 Lab: Testing Ethernet Services with Ping",
+      "00.5.11 Lab: EVPLAN on an 802.1q Bridge",
+      "00.5.9 Lab: EVPL with a Shared VCTRUNK",
+      "00.5.5 Lab: SNCP Ring Services",
+      "00.5.6 Lab: Verifying SDH Services with PRBS",
+      "00.5.7 The Ethernet Lab: Objectives and Planning",
+      "00.5.8 Lab: EPL Service",
+      "00.5.2 Lab: Non-Protection Ring Service, End to End",
+      "00.5.3 Lab: 1+1 Linear MSP Services",
+      "00.5.1 The SDH Lab: Network, Objectives and Planning",
+      "00.5.4 Lab: Two-Fiber Bidirectional MSP Services"
+     ]
+    },
+    {
+     "name": "00. Course Map",
+     "num": 0,
+     "topics": [],
+     "files": [
+      "Core Network 360 - 00 Course Map.pdf",
+      "Core Network 360 - 00 Course Map.docx",
+      "Core Network 360 - 00 Course Map.mm"
+     ],
+     "subfolders": []
+    },
+    {
+     "name": "01. Transmission Network Overview",
+     "num": 1,
+     "topics": [
+      {
+       "name": "01.1 Basic Concepts of Transmission Networks",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 4,
+       "drawing": "drawn",
+       "ndrawio": 1,
+       "nfiles": 78,
+       "empty": [
+        "Mindmap"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "01.2 Transmission Network Technologies",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 4,
+       "drawing": "drawn",
+       "ndrawio": 3,
+       "nfiles": 152,
+       "empty": [
+        "Mindmap"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "01.3 Transmission Network Solutions",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 4,
+       "drawing": "drawn",
+       "ndrawio": 2,
+       "nfiles": 64,
+       "empty": [
+        "Mindmap"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      }
+     ],
+     "files": [],
+     "subfolders": []
+    },
+    {
+     "name": "02. SDH Principles",
+     "num": 2,
+     "topics": [
+      {
+       "name": "02.1 SDH Overview",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 4,
+       "drawing": "drawn",
+       "ndrawio": 1,
+       "nfiles": 51,
+       "empty": [
+        "Mindmap"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "02.2 SDH Frame Structure and Multiplexing Procedure",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 4,
+       "drawing": "drawn",
+       "ndrawio": 1,
+       "nfiles": 71,
+       "empty": [
+        "Mindmap"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "02.4 Logical Functional Modules",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 4,
+       "drawing": "drawn",
+       "ndrawio": 2,
+       "nfiles": 74,
+       "empty": [
+        "Mindmap"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "02.5 Application of SDH Trail Layers and Overheads",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 4,
+       "drawing": "drawn",
+       "ndrawio": 1,
+       "nfiles": 65,
+       "empty": [
+        "Mindmap"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "02.6 PCM Technology",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 4,
+       "drawing": "drawn",
+       "ndrawio": 2,
+       "nfiles": 70,
+       "empty": [
+        "Mindmap"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      }
+     ],
+     "files": [],
+     "subfolders": [
+      "02.3.6 Chapter Review",
+      "02.3.5 Pointer",
+      "02.3.4 Lower-Order Path Overhead",
+      "02.3.3 Higher-Order Path Overhead",
+      "02.3.2 Section Overhead",
+      "02.3.1 Overheads Overview"
+     ]
+    },
+    {
+     "name": "03. Transmission Network Products",
+     "num": 3,
+     "topics": [
+      {
+       "name": "03.0 Introduction to this Chapter",
+       "video": "none",
+       "nvideos": 0,
+       "nscripts": 0,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 2,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Write the English script",
+       "owner": "We build"
+      },
+      {
+       "name": "03.1 Product Overview",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "drawn",
+       "ndrawio": 1,
+       "nfiles": 29,
+       "empty": [
+        "Social Media"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "03.10 Common NE Types and Device Functions",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "image-only",
+       "ndrawio": 0,
+       "nfiles": 32,
+       "empty": [
+        "Mindmap",
+        "Social Media"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "03.2 Cabinets and Subracks",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "drawn",
+       "ndrawio": 1,
+       "nfiles": 30,
+       "empty": [
+        "Social Media"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "03.4 MSTP Product Series and Positioning",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "image-only",
+       "ndrawio": 0,
+       "nfiles": 30,
+       "empty": [
+        "Mindmap",
+        "Social Media"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "03.5 Cabinets, Subracks and Chassis",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "image-only",
+       "ndrawio": 0,
+       "nfiles": 30,
+       "empty": [
+        "Mindmap",
+        "Social Media"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "03.6 SDH Unit",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "image-only",
+       "ndrawio": 0,
+       "nfiles": 30,
+       "empty": [
+        "Mindmap",
+        "Social Media"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "03.7 PDH and EOS Unit",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "image-only",
+       "ndrawio": 0,
+       "nfiles": 30,
+       "empty": [
+        "Mindmap",
+        "Social Media"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "03.8 SCC, Cross-Connect and Timing Unit",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "image-only",
+       "ndrawio": 0,
+       "nfiles": 30,
+       "empty": [
+        "Mindmap",
+        "Social Media"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "03.9 Auxiliary Unit",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "image-only",
+       "ndrawio": 0,
+       "nfiles": 30,
+       "empty": [
+        "Mindmap",
+        "Social Media"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      }
+     ],
+     "files": [],
+     "subfolders": [
+      "03.3.3 Boards of the DC908",
+      "03.3.2 Boards of the E6600 and OSN 1800",
+      "03.3.1 Boards of the E9600"
+     ]
+    },
+    {
+     "name": "04. Introduction to the Network Management System (NCE-T)",
+     "num": 4,
+     "topics": [
+      {
+       "name": "04.1 System Architecture",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 6,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 60,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "04.2 Basic Functions",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 10,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 101,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "04.3 Key Features",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 6,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 60,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "04.4 U2000 System Overview",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 20,
+       "empty": [
+        "Mindmap",
+        "Draw.io",
+        "Social Media",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "04.5 U2000 Commissioning and Maintenance Operations",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 20,
+       "empty": [
+        "Mindmap",
+        "Draw.io",
+        "Social Media",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      }
+     ],
+     "files": [],
+     "subfolders": []
+    },
+    {
+     "name": "05. Introduction to Ethernet Principles",
+     "num": 5,
+     "topics": [
+      {
+       "name": "05.1 Ethernet Principles",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 6,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 60,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "05.2 Ethernet Services",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 6,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 61,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "05.3 Ethernet Service Parameters",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 21,
+       "empty": [
+        "Mindmap",
+        "Draw.io",
+        "Social Media",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      }
+     ],
+     "files": [],
+     "subfolders": []
+    },
+    {
+     "name": "06. WDM Principles",
+     "num": 6,
+     "topics": [
+      {
+       "name": "06.1 System Overview",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 21,
+       "empty": [
+        "Draw.io",
+        "Social Media",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "06.2 WDM Transmission Media",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 21,
+       "empty": [
+        "Draw.io",
+        "Social Media",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "06.3 Key Technologies of WDM",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 10,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 96,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "06.4 WDM Technical Specifications",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 20,
+       "empty": [
+        "Mindmap",
+        "Draw.io",
+        "Social Media",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      }
+     ],
+     "files": [],
+     "subfolders": []
+    },
+    {
+     "name": "07. Next-Generation WDM Equipment Networking",
+     "num": 7,
+     "topics": [
+      {
+       "name": "07.1 Network Layers and System Architecture",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 20,
+       "empty": [
+        "Draw.io",
+        "Social Media",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "07.2 Site Types",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 12,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 115,
+       "empty": [
+        "Draw.io",
+        "Social Media",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "07.3 Basic Networking Elements",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 20,
+       "empty": [
+        "Draw.io",
+        "Social Media",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      }
+     ],
+     "files": [],
+     "subfolders": []
+    },
+    {
+     "name": "08. OTN Protocol",
+     "num": 8,
+     "topics": [
+      {
+       "name": "08.1 OTN Overview",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 20,
+       "empty": [
+        "Draw.io",
+        "Social Media",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "08.2 OTN Interface Structures and Multiplexing and Mapping Principles",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 20,
+       "empty": [
+        "Draw.io",
+        "Social Media",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "08.3 OTN Frame Structure",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 19,
+       "empty": [
+        "Draw.io",
+        "Social Media",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "08.4 Frame Structure and Meaning of OTN Electrical-Layer Overheads",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 20,
+       "empty": [
+        "Draw.io",
+        "Social Media",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "08.5 Evolution to Liquid OTN",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 20,
+       "empty": [
+        "Draw.io",
+        "Social Media",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "08.6 OTN Trail Layers and Maintenance Signals",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 20,
+       "empty": [
+        "Mindmap",
+        "Draw.io",
+        "Social Media",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "08.7 OTN Alarms and Performance Events",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 20,
+       "empty": [
+        "Mindmap",
+        "Draw.io",
+        "Social Media",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "08.8 Application of OTN Overheads",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 19,
+       "empty": [
+        "Mindmap",
+        "Draw.io",
+        "Social Media",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      }
+     ],
+     "files": [],
+     "subfolders": []
+    },
+    {
+     "name": "09. Transmission Network Protection Principles",
+     "num": 9,
+     "topics": [
+      {
+       "name": "09.1 Basic Concepts",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 20,
+       "empty": [
+        "Draw.io",
+        "Social Media",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "09.2 Device-Level Protection",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 2,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 20,
+       "empty": [
+        "Draw.io",
+        "Social Media",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "09.3 Network-Level Protection",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 8,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 80,
+       "empty": [
+        "Draw.io",
+        "Social Media",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      }
+     ],
+     "files": [],
+     "subfolders": []
+    },
+    {
+     "name": "10. Practical Track: Field Practice",
+     "num": 10,
+     "topics": [
+      {
+       "name": "10.1 CO-to-CO Connectivity",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 28,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 278,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      },
+      {
+       "name": "10.2 Primavera P6 Project Controls for a CO-to-CO Build",
+       "video": "script",
+       "nvideos": 0,
+       "nscripts": 20,
+       "drawing": "text-only",
+       "ndrawio": 0,
+       "nfiles": 190,
+       "empty": [
+        "Mindmap",
+        "PPTX",
+        "PDF",
+        "Interactive HTML",
+        "Word",
+        "Draw.io",
+        "Obsidian Notes",
+        "Notepad",
+        "Social Media",
+        "99 Material",
+        "100 Recording"
+       ],
+       "act": "Record the video from the finished script",
+       "owner": "We build"
+      }
+     ],
+     "files": [],
+     "subfolders": []
+    }
+   ],
+   "loose": [
+    {
+     "name": "Field Introduction - Core Networks.md",
+     "folder": false
+    },
+    {
+     "name": "Mind Maps",
+     "folder": true
+    },
+    {
+     "name": "Core",
+     "folder": true
+    }
+   ]
+  }
+ ]
+}

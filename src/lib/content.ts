@@ -44,7 +44,7 @@ export type Course = {
   careers?: string[];
   certifications?: { name: string; note?: string }[];
   certificationNote?: string;
-  modules?: { title: string; summary?: string; topics?: string[] }[];
+  modules?: { title: string; summary?: string; intro?: BilingualIntro; topics?: string[] }[];
   curriculum?: CurriculumNode | null;
   resources?: ResourceLink[];
   relatedArticles?: string[];
@@ -56,6 +56,9 @@ export type Course = {
   projects?: Project[];
   assessments?: Assessment[];
 };
+
+/** A two-language introduction to a chapter or module. Either side may be empty. */
+export type BilingualIntro = { en?: string; ar?: string };
 
 /** Course delivery facts. Empty strings render as "Available on request" rather than a guess. */
 export type Delivery = {
@@ -125,6 +128,8 @@ export type CurriculumNode = {
   code?: string;
   title: string;
   description?: string;
+  /** Short introduction to the chapter. English is authored by Instinct, Arabic by Ahmed. */
+  intro?: BilingualIntro;
   /** Per-topic external resources (for example a Drive folder). Rendered as buttons when a url is set. */
   resources?: ResourceLink[];
   children?: CurriculumNode[];

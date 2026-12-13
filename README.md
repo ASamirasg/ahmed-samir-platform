@@ -353,3 +353,4 @@ Each course page is driven by one JSON file in `src/data/courses/`. The sections
 | Engineering projects | `projects` | `{ title, overview, chapters, scope, tools, deliverables, media }`. |
 | Assessments | `assessments` | `{ kind, title, description }`. The chapter-quiz count is computed from the curriculum, not typed in. |
 | Per-topic resources | `resources` on any curriculum node | `{ label, type, url }` renders a Drive / PDF / video button beside the topic. |
+| Chapter introductions | `intro` on any chapter (or on any module) | `{ "en": "...", "ar": "..." }`. Renders inside the chapter in the curriculum, English first and Arabic right to left under it. Either side may be empty; the toolbar reports how many are written. |

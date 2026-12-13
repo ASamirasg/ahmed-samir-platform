@@ -190,6 +190,8 @@ const jsonLd = {
                   <p class="card__meta">Module {String(i + 1).padStart(2, '0')}</p>
                   <h3>{m.title}</h3>
                   {m.summary && <p class="small muted">{m.summary}</p>}
+                  {m.intro?.en && <p class="module__intro">{m.intro.en}</p>}
+                  {m.intro?.ar && <p class="module__intro module__intro--ar" dir="rtl" lang="ar">{m.intro.ar}</p>}
                 </div>
               ))}
             </div>
@@ -258,7 +260,7 @@ const jsonLd = {
         <div class="course-aside__card" style="margin-top:1rem">
           <h4 style="margin-bottom:0.6rem">At a glance</h4>
           <ul class="fact-list">
-            <li><span>Delivery</span><b>{course.delivery?.method || 'On request'}</b></li>
+            <li><span>Delivery</span><b>{course.delivery?.channel || 'On request'}</b></li>
             {stats.chapters > 0 && <li><span>Chapters</span><b>{stats.chapters}</b></li>}
             {stats.nodes > 0 && <li><span>Topics &amp; sub-topics</span><b>{stats.nodes}</b></li>}
             <li><span>Language</span><b>{course.delivery?.language || 'On request'}</b></li>

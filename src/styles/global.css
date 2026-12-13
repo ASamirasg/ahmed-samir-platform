@@ -502,3 +502,9 @@ select:focus { outline: none; border-color: var(--purple-400); box-shadow: 0 0 0
 .channel-list li:last-child { border-bottom: 0; }
 .channel-list a { text-decoration: none; font-weight: 500; }
 .channel-list .badge--soon { font-size: 0.7rem; padding: 0.15rem 0.45rem; }
+
+/* ---------- chapter and module introductions (English authored here, Arabic authored by Ahmed) ---------- */
+.chapter__intro { font-size: 0.98rem; color: #2a3450; margin: 0 0 0.85rem; }
+.chapter__intro--ar { font-family: var(--font-arabic); font-size: 1.04rem; line-height: 1.9; color: #33405e; padding-top: 0.15rem; border-top: 1px dashed var(--line); padding-top: 0.75rem; }
+.module__intro { font-size: 0.92rem; color: #2a3450; margin-top: 0.4rem; }
+.module__intro--ar { font-family: var(--font-arabic); font-size: 1rem; line-height: 1.9; }

@@ -46,12 +46,13 @@
  "delivery": {
   "confirmed": false,
   "duration": "",
-  "language": "",
-  "method": "",
+  "language": "Arabic and English",
+  "method": "Delivered on Google Drive with the full package: mindmap, PDF, interactive HTML for PC and mobile, and draw.io files.",
   "practical": "",
   "support": "",
   "prerequisitesNote": "",
   "audienceNote": "",
-  "notes": "Duration, teaching language, delivery method and student support are confirmed for each cohort."
+  "notes": "The course files are delivered on Google Drive per cohort. Teaching language and delivery method are confirmed; duration, student support and prerequisites are confirmed on request.",
+  "channel": "Google Drive package"
  }
 }

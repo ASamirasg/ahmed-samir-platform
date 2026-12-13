@@ -2019,13 +2019,14 @@
  "delivery": {
   "confirmed": false,
   "duration": "",
-  "language": "",
-  "method": "",
+  "language": "Arabic and English",
+  "method": "Delivered on Google Drive with the full package: mindmap, PDF, interactive HTML for PC and mobile, and draw.io files.",
   "practical": "Chapters 14 to 21 carry the hands-on work: OLT and ONU operations, data-service configuration, ODN engineering, FTTH design, quantity calculation and outside-plant practice. Chapters 01 to 13 build the principles those tasks rest on.",
   "support": "",
   "prerequisitesNote": "",
   "audienceNote": "",
-  "notes": "Duration, teaching language, delivery method and student support are confirmed for each cohort. They are not published here until Ahmed confirms them."
+  "notes": "The course files are delivered on Google Drive per cohort. Teaching language and delivery method are confirmed; duration, student support and prerequisites are confirmed on request.",
+  "channel": "Google Drive package"
  },
  "outcomeMap": [
   {

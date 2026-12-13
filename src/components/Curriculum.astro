@@ -5,11 +5,16 @@ interface Props { course: Course }
 const { course } = Astro.props;
 const chapters = course.curriculum?.children ?? [];
 const stats = curriculumStats(course);
+const introEn = chapters.filter((c) => c.intro?.en).length;
+const introAr = chapters.filter((c) => c.intro?.ar).length;
 ---
 <div class="curriculum" id="curriculum">
   <div class="curriculum__toolbar">
     <p class="small muted curriculum__summary">
       {stats.chapters} chapters · {stats.nodes} topics and sub-topics · kept exactly as written in the course outline.
+      {(introEn > 0 || introAr > 0) && (
+        <> · chapter introductions: {introEn} in English{introAr > 0 ? `, ${introAr} in Arabic` : ''}.</>
+      )}
     </p>
     <div class="curriculum__tools">
       <label class="curriculum__filter">
@@ -56,6 +61,10 @@ const stats = curriculumStats(course);
         </summary>
         <div class="chapter__body">
           {chapter.description && <p class="muted small">{chapter.description}</p>}
+          {chapter.intro?.en && <p class="chapter__intro">{chapter.intro.en}</p>}
+          {chapter.intro?.ar && (
+            <p class="chapter__intro chapter__intro--ar" dir="rtl" lang="ar">{chapter.intro.ar}</p>
+          )}
           <ul class="tree">
             {(chapter.children ?? []).map((child) => <CurriculumNode node={child} depth={0} />)}
           </ul>

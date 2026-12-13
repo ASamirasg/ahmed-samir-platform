@@ -1,13 +1,14 @@
 {
-  "_comment": "Only links with a real url are rendered. Leave url empty until Ahmed provides the account, so the site never shows an invented profile.",
+  "_comment": "Links supplied by Ahmed on 13 Dec 2026, kept exactly as he sent them. TikTok was given without a scheme, so https://www. is added to make it a link; the handle is unchanged. Only entries with configured true are rendered.",
   "links": [
     { "id": "whatsapp", "label": "WhatsApp", "url": "https://wa.me/201060225211", "kind": "chat", "configured": true },
+    { "id": "whatsapp-group", "label": "WhatsApp group", "url": "https://chat.whatsapp.com/FYjBCCMNKtS2ToXLPgeatc", "kind": "chat", "configured": true },
+    { "id": "telegram", "label": "Telegram", "url": "https://t.me/+UVacxXTY6VFmYWVk", "kind": "chat", "configured": true },
     { "id": "email", "label": "Email", "url": "mailto:ahmed.samir.gbr@gmail.com", "kind": "mail", "configured": true },
-    { "id": "linkedin", "label": "LinkedIn", "url": "", "kind": "professional", "configured": false },
-    { "id": "youtube", "label": "YouTube", "url": "", "kind": "video", "configured": false },
-    { "id": "facebook", "label": "Facebook", "url": "", "kind": "social", "configured": false },
-    { "id": "instagram", "label": "Instagram", "url": "", "kind": "social", "configured": false },
-    { "id": "tiktok", "label": "TikTok", "url": "", "kind": "social", "configured": false },
-    { "id": "telegram", "label": "Telegram", "url": "", "kind": "chat", "configured": false }
+    { "id": "youtube", "label": "YouTube", "url": "https://youtube.com/@ahmedsamir_asg?si=WmYVK28VE46_DeHo", "kind": "video", "configured": true },
+    { "id": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/in/ahmed-samir-b8a787125?utm_source=share_via&utm_content=profile&utm_medium=member_android", "kind": "professional", "configured": true },
+    { "id": "facebook", "label": "Facebook", "url": "https://www.facebook.com/share/1K5cGTzTQ6/", "kind": "social", "configured": true },
+    { "id": "instagram", "label": "Instagram", "url": "https://www.instagram.com/ahmedsamir_asg?bqrl=MWJsdTR2M3JoYXVibQ==", "kind": "social", "configured": true },
+    { "id": "tiktok", "label": "TikTok", "url": "https://www.tiktok.com/@ahmed.samir4387", "kind": "social", "configured": true }
   ]
 }

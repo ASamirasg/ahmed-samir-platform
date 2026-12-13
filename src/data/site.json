@@ -1,26 +1,25 @@
 {
   "brand": "AHMED SAMIR",
   "positioning": "Engineering & Professional Development",
-  "tagline": "A learning platform for access networks, core networks, data, project controls and the tools that hold engineering work together.",
-  "intro": "Telecommunications engineer working across FTTH and access networks, optical transmission, core and IP. I build courses, tools and field-ready material for engineers who need to design, deploy, test and hand over real networks.",
+  "tagline": "A learning platform for optical transmission, access networks, data, project controls and the tools that hold engineering work together.",
+  "intro": "Telecommunications engineer working in optical transmission: DWDM and OTN projects, FTTx and outside plant, and the project controls that hold a rollout together. I build courses and field-ready material for engineers who have to design, deploy, test and hand over real networks.",
   "whatsapp": "201060225211",
-  "location": "Egypt",
   "availability": "Courses and materials are available on request.",
   "owner": {
     "name": "Ahmed Samir",
-    "role": "Telecommunications Engineer",
+    "role": "Optical Transmission Project Manager",
     "bio": [
-      "I work in telecommunications implementation: FTTH and access networks, core and IP, optical transmission, network planning, installation and commissioning, and project controls.",
-      "Most of my work sits between the drawing and the field: a design that has to survive a route survey, a loss budget that has to survive an OTDR test, a BOQ that has to survive procurement, and a handover pack that has to survive the client.",
-      "I teach the same material I use: Excel, SQL, Power BI, Python, AutoCAD and QGIS for engineers, alongside the access and core network tracks. This platform is where those courses, the articles behind them and the learning resources live in one place."
+      "I manage optical transmission projects at Telecom Egypt: DWDM and OTN links from equipment delivery through installation, commissioning and acceptance. The work runs on schedules, vendors, test results and a handover pack that has to be right the first time.",
+      "Before that I built access networks. I installed and commissioned MSANs at ZTE and Nokia, coordinated trenching, splicing and testing crews in Egypt, and designed and tested FTTx outside plant in Saudi Arabia. I have worked in telecom since 2014, from a site team to the schedule.",
+      "What I teach is the same work. Every course on this platform is the material I use: how a design survives a route survey, how a loss budget survives an OTDR test, how a BOQ survives procurement, and how a handover survives the client."
     ],
     "focus": [
-      "FTTH and access network planning and design",
-      "GPON, XG(S)-PON and xDSL technologies",
-      "OLT and ONU configuration and service flows",
-      "Optical testing, commissioning and handover",
-      "Project controls, BOQ and quantity calculation",
-      "Data analysis for engineering decisions"
+      "DWDM and OTN transmission projects",
+      "Installation, commissioning and integration on Nokia, Huawei and ZTE equipment",
+      "FTTx outside plant: feeder, distribution and drop networks",
+      "GPON, PON and Ethernet access",
+      "Optical testing: OTDR, optical power meter, end-to-end loss",
+      "Project schedules, vendors and acceptance testing"
     ]
   }
 }

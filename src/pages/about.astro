@@ -5,19 +5,83 @@ import Icon from '../components/Icon.astro';
 import CTABand from '../components/CTABand.astro';
 import MapVisual from '../components/MapVisual.astro';
 import { site, courses } from '../lib/content';
+
+const roles = [
+  {
+    years: '2019 – now',
+    employer: 'Telecom Egypt',
+    role: 'Optical Tx Project Manager',
+    line: 'DWDM and OTN projects: schedules and milestones, vendor management, installation and commissioning, BER and redundancy testing, and compliance with ITU-T for WDM and OTN.',
+  },
+  {
+    years: '2018 – 2019',
+    employer: 'ZTE',
+    role: 'Switching Projects Engineer',
+    line: 'MSAN installation through third-party contractors: cabinet and fibre work, initial configuration with IP addressing and VLANs, KPI checks, and as-built handover documentation.',
+  },
+  {
+    years: '2017 – 2018',
+    employer: 'Nokia',
+    role: 'Network Access Engineer',
+    line: 'Site readiness, MSAN cabinets, power and cable management, initial configuration, and acceptance tests for voice, data and IPTV.',
+  },
+  {
+    years: '2016 – 2017',
+    employer: 'Sky Group',
+    role: 'Project Coordinator',
+    line: 'Trenching, splicing and testing crews: resources, site surveys, OTDR and power meter tests, and the as-built pack the client signs.',
+  },
+  {
+    years: '2015 – 2016',
+    employer: 'Solo Planet, Saudi Arabia',
+    role: 'FTTx OSP Senior Engineer',
+    line: 'Feeder, distribution and drop designs, bills of materials, permits, and contractor management on STC work.',
+  },
+  {
+    years: '2014 – 2015',
+    employer: 'MITT',
+    role: 'FTTx OSP Site Engineer',
+    line: 'Cable pulling and blowing, splicing quality, OTDR testing and fault finding in the field.',
+  },
+];
+
+const projects = [
+  'TE-North cable system, Abu-Talat in Egypt to Marseilles in France: the first network in the Mediterranean to operate at 40 Gbps.',
+  'STC network diversion with the BACS consortium on the Riyadh Metro project.',
+  'Qantara East to Qantara West, a 30 km inter-exchange link.',
+  'Ramses Exchange to Banha Exchange, 60 km.',
+  'Mohandessin Exchange to Smart Village Exchange, 45 km.',
+];
+
+const training = [
+  'WDM / OTN Network Execution course (ZTE)',
+  'OSN9800 Execution training (Huawei)',
+  'HCIA Transmission, training',
+  'BC-101 Optical Networking Basics',
+  'BC-201 XTM Product Overview',
+  'BC-202 XTM Turn up and Test',
+  'Ethernet Access Network Specialist (Calix)',
+];
+
+const education = [
+  'Menoufia University, Faculty of Electronic Engineering, 2012. Industrial Electronics and Electrical Communications Engineering.',
+  'Banha University, MBA, 2024.',
+  'Menoufia University, DBA, in progress.',
+];
+
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Person',
   name: 'Ahmed Samir',
-  jobTitle: 'Telecommunications Engineer',
+  jobTitle: 'Optical Transmission Project Manager',
   description: site.intro,
   knowsAbout: site.owner.focus,
-  address: { '@type': 'PostalAddress', addressCountry: 'EG' },
+  worksFor: { '@type': 'Organization', name: 'Telecom Egypt' },
 };
 ---
 <BaseLayout
   title="About — Ahmed Samir"
-  description="Telecommunications engineer working in FTTH and access networks, optical transmission, core and IP, project controls and the data tools behind engineering decisions."
+  description="Optical transmission project manager at Telecom Egypt: DWDM and OTN projects, FTTx outside plant, and the courses he teaches from that work."
   path="/about/"
   jsonLd={jsonLd}
 >
@@ -27,7 +91,7 @@ const jsonLd = {
         <Breadcrumbs items={[{ label: 'About' }]} />
         <p class="hero__kicker">About</p>
         <h1>Ahmed Samir</h1>
-        <p class="hero__sub">Telecommunications engineer · {site.positioning}</p>
+        <p class="hero__sub">Optical transmission project manager · Telecom Egypt</p>
         <p class="hero__intro">{site.intro}</p>
       </div>
       <div class="hero__visual"><MapVisual /></div>
@@ -41,7 +105,26 @@ const jsonLd = {
         <h2>What I do</h2>
         {site.owner.bio.map((p) => <p>{p}</p>)}
 
-        <h3 style="margin-top:2.2rem">What this platform is for</h3>
+        <h3 style="margin-top:2.4rem">Where I have worked</h3>
+        <ol class="timeline">
+          {roles.map((r) => (
+            <li class="timeline__item">
+              <span class="timeline__years">{r.years}</span>
+              <div class="timeline__body">
+                <h4>{r.role}</h4>
+                <p class="timeline__employer">{r.employer}</p>
+                <p class="small muted">{r.line}</p>
+              </div>
+            </li>
+          ))}
+        </ol>
+
+        <h3 style="margin-top:2.4rem">Selected projects</h3>
+        <ul class="check-list">
+          {projects.map((p) => <li>{p}</li>)}
+        </ul>
+
+        <h3 style="margin-top:2.4rem">What this platform is for</h3>
         <p>The site holds three kinds of material, and they are deliberately separate:</p>
         <ul>
           <li><b>Courses</b> are structured tracks with a curriculum, a learning path and resources. They are not articles, and the two are not mixed.</li>
@@ -50,8 +133,8 @@ const jsonLd = {
         </ul>
         <p>Everything is written so a new course, chapter or article can be added as content, without rebuilding the site.</p>
 
-        <h3 style="margin-top:2.2rem">How I work with engineers</h3>
-        <p>Most of what I teach comes from work that had a deadline: a rollout, a handover, a client review. The courses keep that shape. Concepts come first because they are what survives when the equipment changes; the configuration and the field work come next because that is what the job asks for on the day.</p>
+        <h3 style="margin-top:2.4rem">How I work with engineers</h3>
+        <p>Most of what I teach comes from work that had a deadline: a link that had to be up for a client, a splice that had to pass the OTDR first time, a handover pack that had to survive review. The courses keep that shape. Concepts come first because they are what survives when the equipment changes; the commissioning and the field work come next because that is what the job asks for on the day.</p>
       </div>
       <aside class="course-aside">
         <div class="course-aside__card">
@@ -63,9 +146,9 @@ const jsonLd = {
         <div class="course-aside__card" style="margin-top:1rem">
           <h4 style="margin-bottom:0.8rem">At a glance</h4>
           <ul class="fact-list">
-            <li><span>Based in</span><b>{site.location}</b></li>
+            <li><span>In telecom since</span><b>2014</b></li>
             <li><span>Tracks</span><b>{courses.length}</b></li>
-            <li><span>Languages</span><b>Arabic, English</b></li>
+            <li><span>Languages</span><b>Arabic and English</b></li>
             <li><span>Availability</span><b>On request</b></li>
           </ul>
         </div>
@@ -76,13 +159,36 @@ const jsonLd = {
   <section class="section section--gray">
     <div class="container">
       <div class="section-head">
+        <p class="eyebrow">Training and education</p>
+        <h2>What I studied and what I trained on</h2>
+      </div>
+      <div class="info-grid">
+        <div class="panel">
+          <h3><Icon name="award" size={18} /> Training</h3>
+          <ul class="check-list">
+            {training.map((t) => <li>{t}</li>)}
+          </ul>
+        </div>
+        <div class="panel">
+          <h3><Icon name="book" size={18} /> Education</h3>
+          <ul class="check-list">
+            {education.map((e) => <li>{e}</li>)}
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
         <p class="eyebrow">Expertise</p>
         <h2>Where the courses come from</h2>
       </div>
       <div class="grid grid--3">
-        <div class="card"><span class="card__icon"><Icon name="access" /></span><h3>Access networks</h3><p>FTTH, GPON and XG(S)-PON, xDSL, ODN, OLT and ONU configuration, testing and handover.</p></div>
-        <div class="card"><span class="card__icon"><Icon name="pm" /></span><h3>Project controls</h3><p>Planning, BOQ and quantity calculation, progress measurement and reporting on multi-site rollouts.</p></div>
-        <div class="card"><span class="card__icon"><Icon name="data" /></span><h3>Data and tools</h3><p>Excel, SQL, Power BI and Python applied to engineering reporting, plus QGIS and AutoCAD for design.</p></div>
+        <div class="card"><span class="card__icon"><Icon name="core" /></span><h3>Optical transmission</h3><p>DWDM and OTN links: equipment delivery, installation, commissioning, BER and redundancy testing, and the acceptance the operator signs.</p></div>
+        <div class="card"><span class="card__icon"><Icon name="access" /></span><h3>Access and outside plant</h3><p>FTTx feeder, distribution and drop networks, GPON and PON, MSAN, ducts, splicing, OTDR testing and handover.</p></div>
+        <div class="card"><span class="card__icon"><Icon name="pm" /></span><h3>Projects and data</h3><p>Schedules, vendors, quantities and BOQs, plus Excel, SQL, Power BI and QGIS for the reporting an engineering team actually needs.</p></div>
       </div>
     </div>
   </section>

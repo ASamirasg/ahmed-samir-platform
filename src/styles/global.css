@@ -508,3 +508,6 @@ select:focus { outline: none; border-color: var(--purple-400); box-shadow: 0 0 0
 .chapter__intro--ar { font-family: var(--font-arabic); font-size: 1.04rem; line-height: 1.9; color: #33405e; padding-top: 0.15rem; border-top: 1px dashed var(--line); padding-top: 0.75rem; }
 .module__intro { font-size: 0.92rem; color: #2a3450; margin-top: 0.4rem; }
 .module__intro--ar { font-family: var(--font-arabic); font-size: 1rem; line-height: 1.9; }
+
+/* ---------- prerequisites lead line ---------- */
+.prereq-lead { font-size: 0.96rem; color: #2a3450; background: var(--purple-50); border-left: 3px solid var(--purple-400); border-radius: 0 8px 8px 0; padding: 0.6rem 0.8rem; margin-bottom: 0.9rem; }

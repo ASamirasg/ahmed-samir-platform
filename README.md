@@ -233,12 +233,12 @@ First-time setup (once per repository):
 
 1. Create the repository on GitHub. It must be **public** — GitHub Pages on a free account only publishes from public repositories.
 2. Push this project to the `main` branch.
-3. In the repository: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+3. In the repository: **Settings → Pages → Build and deployment → Source: GitHub Actions**. This one step cannot be done by the workflow itself: GitHub only lets the repository owner create the Pages site.
 4. Push again (or run the workflow from the **Actions** tab). The site goes live at:
    - `https://<username>.github.io/<repository>/` for a project repository, or
    - `https://<username>.github.io/` if the repository is named `<username>.github.io`.
 
-The workflow passes the correct base path and site URL to the build, so the same code works for a project page or a user page without edits. The custom 404 page is copied to `dist/404.html` during the build so GitHub Pages serves it correctly.
+The workflow passes the correct base path and site URL to the build, so the same code works for a project page or a user page without edits. Astro writes the custom 404 page to `dist/404.html`, which is the file GitHub Pages serves for unknown paths.
 
 Every later update is just: commit, push, wait about a minute.
 

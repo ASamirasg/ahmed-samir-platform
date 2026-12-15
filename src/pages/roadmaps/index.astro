@@ -1,0 +1,81 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { allTracks, trackTotals, roadmapPath } from '../../lib/roadmap';
+import { url, absoluteUrl } from '../../lib/url';
+
+const withChapters = allTracks.filter((t) => t.hasChapters);
+const withoutChapters = allTracks.filter((t) => !t.hasChapters);
+const rows = withChapters.map((t) => ({ track: t, totals: trackTotals(t) }));
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: absoluteUrl('/', Astro.site) },
+    { '@type': 'ListItem', position: 2, name: 'Courses', item: absoluteUrl('/courses/', Astro.site) },
+    { '@type': 'ListItem', position: 3, name: 'Roadmaps', item: absoluteUrl('/roadmaps/', Astro.site) },
+  ],
+};
+---
+<BaseLayout
+  title="Roadmaps — every track's path on one page"
+  description="One page per track: every chapter in the order the course teaches it, what is open now, and what is still in production."
+  path="/roadmaps/"
+  jsonLd={jsonLd}
+>
+  <section class="page-head">
+    <div class="container">
+      <Breadcrumbs items={[{ label: 'Courses', href: '/courses/' }, { label: 'Roadmaps' }]} />
+      <h1>Roadmaps</h1>
+      <p>
+        Every track has one page that shows the whole path at once: the chapters in teaching order, the topics inside them, and what opens
+        today. Pick a track and read the map before you read anything else.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid grid--2">
+        {rows.map(({ track, totals }) => (
+          <article class="card">
+            <h3><a href={url(roadmapPath(track.id))}>{track.title}</a></h3>
+            <p class="muted small">
+              {totals.ready} of {totals.chapters} chapters ready · {totals.topics} topics
+              {totals.videos > 0 ? ` · ${totals.videos} recorded videos` : ''}
+            </p>
+            <p>{track.note}</p>
+            <div class="btn-row">
+              <a class="btn btn--primary" href={url(roadmapPath(track.id))}>Open the roadmap</a>
+              <a class="btn btn--ghost" href={url(`/courses/${track.id}/`)}>Course page</a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  {withoutChapters.length > 0 && (
+    <section class="section section--gray">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Chapter list not set yet</p>
+          <h2>Tracks with a module outline and no chapter map</h2>
+          <p>These tracks have their modules written down and no chapter breakdown yet. Nothing is hidden: what exists is listed, and nothing else is claimed.</p>
+        </div>
+        <div class="grid grid--3">
+          {withoutChapters.map((track) => (
+            <article class="card">
+              <h3><a href={url(roadmapPath(track.id))}>{track.title}</a></h3>
+              <p class="muted small">{track.modules.length} modules · chapter list not set yet</p>
+              <div class="btn-row">
+                <a class="btn btn--ghost" href={url(roadmapPath(track.id))}>Open the roadmap</a>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  )}
+</BaseLayout>

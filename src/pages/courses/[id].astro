@@ -15,6 +15,7 @@ import Assessments from '../../components/Assessments.astro';
 import ChapterIntro from '../../components/ChapterIntro.astro';
 import { courses, curriculumStats, publishedArticles, type Course } from '../../lib/content';
 import { url, absoluteUrl } from '../../lib/url';
+import { allTracks } from '../../lib/roadmap';
 
 export async function getStaticPaths() {
   return courses.map((course) => ({ params: { id: course.id }, props: { course } }));
@@ -23,6 +24,7 @@ export async function getStaticPaths() {
 interface Props { course: Course }
 const { course } = Astro.props;
 const stats = curriculumStats(course);
+const hasRoadmap = allTracks.some((t) => t.id === course.id);
 const articles = (await publishedArticles())
   .filter((a) => (course.relatedArticles ?? []).includes(a.id) || a.data.category === course.id)
   .slice(0, 3);
@@ -96,8 +98,8 @@ const jsonLd = {
       <div class="btn-row" style="margin-top:1.3rem">
         <WhatsAppButton message={enrolMessage} label="Ask about this track" class="btn btn--light" />
         <a class="btn btn--outline-light" href="#curriculum">See the curriculum</a>
-        {course.id === 'access-360' && (
-          <a class="btn btn--outline-light" href={url('/courses/access-360/roadmap/')}>See the whole path as a roadmap</a>
+        {hasRoadmap && (
+          <a class="btn btn--outline-light" href={url(`/courses/${course.id}/roadmap/`)}>See the whole path as a roadmap</a>
         )}
       </div>
     </div>
@@ -206,10 +208,10 @@ const jsonLd = {
           <p class="eyebrow">{hasModules ? '11' : '10'} — Curriculum</p>
           <h2>Complete curriculum</h2>
           {course.curriculumNote && <p class="muted small">{course.curriculumNote}</p>}
-          {course.id === 'access-360' && (
+          {hasRoadmap && (
             <p class="muted small">
               Prefer the whole path at a glance? Open the{' '}
-              <a href={url('/courses/access-360/roadmap/')}>Access 360° roadmap</a>: every chapter on one page, with what is open now.
+              <a href={url(`/courses/${course.id}/roadmap/`)}>{course.title} roadmap</a>: every chapter on one page, with what is open now.
             </p>
           )}
           <Curriculum course={course} />

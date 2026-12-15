@@ -4,29 +4,31 @@ import Breadcrumbs from '../../../../components/Breadcrumbs.astro';
 import ChapterIntro from '../../../../components/ChapterIntro.astro';
 import WhatsAppButton from '../../../../components/WhatsAppButton.astro';
 import {
-  chapters,
-  chapterByCode,
-  roadmap,
+  allTracks,
+  trackTotals,
   prevNext,
   chapterPath,
   roadmapPath,
   driveView,
   drivePreview,
+  driveFolder,
   stateLabel,
   accessLabel,
 } from '../../../../lib/roadmap';
 import { url, absoluteUrl } from '../../../../lib/url';
 
 export function getStaticPaths() {
-  return chapters.map((chapter) => ({
-    params: { id: roadmap.course, chapter: chapter.code },
-    props: { chapter },
-  }));
+  return allTracks
+    .filter((t) => t.hasChapters)
+    .flatMap((track) => track.chapters.map((chapter) => ({
+      params: { id: track.id, chapter: chapter.code },
+      props: { track, chapter },
+    })));
 }
 
-const { chapter } = Astro.props;
-const index = chapters.findIndex((c) => c.code === chapter.code);
-const { prev, next } = prevNext(chapter.code);
+const { track, chapter } = Astro.props;
+const totals = trackTotals(track);
+const { prev, next } = prevNext(track, chapter.code);
 const openTopics = chapter.topics.filter((t) => t.status === 'open');
 const lockedTopics = chapter.topics.filter((t) => t.status === 'locked');
 const buildingTopics = chapter.topics.filter((t) => t.status === 'building');
@@ -35,7 +37,7 @@ const message =
     ? `Hello Ahmed, I am working through the free Course Guide of Access 360 and I have a question.`
     : `Hello Ahmed, I would like access to Access 360 — chapter ${chapter.code}, ${chapter.title}.`;
 
-const pageUrl = absoluteUrl(chapterPath(chapter.code), Astro.site);
+const pageUrl = absoluteUrl(chapterPath(track.id, chapter.code), Astro.site);
 const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -44,8 +46,8 @@ const jsonLd = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: absoluteUrl('/', Astro.site) },
         { '@type': 'ListItem', position: 2, name: 'Courses', item: absoluteUrl('/courses/', Astro.site) },
-        { '@type': 'ListItem', position: 3, name: 'Access 360°', item: absoluteUrl('/courses/access-360/', Astro.site) },
-        { '@type': 'ListItem', position: 4, name: 'Roadmap', item: absoluteUrl(roadmapPath(), Astro.site) },
+        { '@type': 'ListItem', position: 3, name: track.title, item: absoluteUrl(`/courses/${track.id}/`, Astro.site) },
+        { '@type': 'ListItem', position: 4, name: 'Roadmap', item: absoluteUrl(roadmapPath(track.id), Astro.site) },
         { '@type': 'ListItem', position: 5, name: `Chapter ${chapter.code}`, item: pageUrl },
       ],
     },
@@ -53,20 +55,20 @@ const jsonLd = {
 };
 ---
 <BaseLayout
-  title={`Chapter ${chapter.code} — ${chapter.title} | Access 360°`}
-  description={chapter.intro?.covers ?? `Chapter ${chapter.code} of Access 360°: ${chapter.title}.`}
-  path={chapterPath(chapter.code)}
+  title={`Chapter ${chapter.code} — ${chapter.title} | ${track.title}`}
+  description={chapter.intro?.covers ?? `Chapter ${chapter.code} of ${track.title}: ${chapter.title}.`}
+  path={chapterPath(track.id, chapter.code)}
   jsonLd={jsonLd}
 >
   <section class="page-head">
     <div class="container">
       <Breadcrumbs items={[
         { label: 'Courses', href: '/courses/' },
-        { label: 'Access 360°', href: '/courses/access-360/' },
-        { label: 'Roadmap', href: roadmapPath() },
+        { label: track.title, href: `/courses/${track.id}/` },
+        { label: 'Roadmap', href: roadmapPath(track.id) },
         { label: `Chapter ${chapter.code}` },
       ]} />
-      <p class="eyebrow">Chapter {chapter.code} of {String(chapters.length - 1).padStart(2, '0')} · Access 360°</p>
+      <p class="eyebrow">Chapter {chapter.code} of {String(totals.chapters - 1).padStart(2, '0')} · {track.title}</p>
       <h1>{chapter.title}</h1>
       <div class="page-head__badges">
         <span class="badge">{chapter.topics.length} topics</span>
@@ -75,7 +77,7 @@ const jsonLd = {
         <span class="badge">{stateLabel(chapter)}</span>
       </div>
       <div class="btn-row" style="margin-top:1.3rem">
-        <a class="btn btn--outline-light" href={url(roadmapPath())}>Back to the roadmap</a>
+        <a class="btn btn--outline-light" href={url(roadmapPath(track.id))}>Back to the roadmap</a>
         {openTopics.length > 0 && (
           <a class="btn btn--light" href="#topics">Jump to the open topics</a>
         )}
@@ -126,6 +128,16 @@ const jsonLd = {
                       ></iframe>
                     </div>
                   ))}
+                  {t.videos.length === 0 && t.files && t.files.length > 0 && t.files[0].kind !== 'folder' && (
+                    <div class="ch-video">
+                      <iframe
+                        src={drivePreview(t.files[0].id)}
+                        title={`${t.code} ${t.title}`}
+                        loading="lazy"
+                        referrerpolicy="no-referrer"
+                      ></iframe>
+                    </div>
+                  )}
                   {t.videos.length === 0 && t.deck && (
                     <p class="ch-fallback">The recording for this topic is not published yet. The slides are open below.</p>
                   )}
@@ -133,6 +145,11 @@ const jsonLd = {
                     {t.videos.map((v, i) => (
                       <a href={driveView(v.id)} target="_blank" rel="noopener noreferrer">
                         {t.videos.length > 1 ? `Watch part ${i + 1} on Drive` : 'Watch on Drive'} <span aria-hidden="true">→</span>
+                      </a>
+                    ))}
+                    {t.files && t.files.map((f) => (
+                      <a href={f.kind === 'folder' ? driveFolder(f.id) : driveView(f.id)} target="_blank" rel="noopener noreferrer">
+                        {f.label} <span aria-hidden="true">→</span>
                       </a>
                     ))}
                     {t.deck && (
@@ -165,20 +182,20 @@ const jsonLd = {
           </p>
           <div class="btn-row">
             <WhatsAppButton message={message} label="Ask about access" class="btn btn--primary" />
-            <a class="btn btn--ghost" href={url(roadmapPath())}>See the whole roadmap</a>
+            <a class="btn btn--ghost" href={url(roadmapPath(track.id))}>See the whole roadmap</a>
           </div>
         </div>
       )}
 
       <nav class="ch-nav" aria-label="Chapters">
         {prev ? (
-          <a class="ch-nav__item" href={url(chapterPath(prev.code))}>
+          <a class="ch-nav__item" href={url(chapterPath(track.id, prev.code))}>
             <span class="ch-nav__label">Previous</span>
             <span class="ch-nav__title">{prev.code} · {prev.title}</span>
           </a>
         ) : <span></span>}
         {next ? (
-          <a class="ch-nav__item ch-nav__item--next" href={url(chapterPath(next.code))}>
+          <a class="ch-nav__item ch-nav__item--next" href={url(chapterPath(track.id, next.code))}>
             <span class="ch-nav__label">Next</span>
             <span class="ch-nav__title">{next.code} · {next.title}</span>
           </a>

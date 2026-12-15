@@ -1,0 +1,4277 @@
+{
+ "tracks": [
+  {
+   "id": "access-360",
+   "title": "Access 360°",
+   "hasChapters": true,
+   "note": null,
+   "measuredAt": "15 December 2026",
+   "stages": [
+    {
+     "kicker": "00 · Start here",
+     "label": "Free on-ramp",
+     "desc": "What the course is, who it is for, how it runs",
+     "codes": [
+      "00"
+     ]
+    },
+    {
+     "kicker": "Module 1",
+     "label": "Access network system overview",
+     "desc": "Where access networks came from and what they carry",
+     "codes": [
+      "01"
+     ]
+    },
+    {
+     "kicker": "Module 2",
+     "label": "Basic network knowledge",
+     "desc": "The networking the access chapters stand on",
+     "codes": [
+      "02",
+      "03",
+      "04"
+     ]
+    },
+    {
+     "kicker": "Module 3",
+     "label": "xPON principles and applications",
+     "desc": "PON, GPON, XG(S)-PON, xDSL, vectoring",
+     "codes": [
+      "05",
+      "06",
+      "07",
+      "08",
+      "09"
+     ]
+    },
+    {
+     "kicker": "Module 4",
+     "label": "Data service configuration",
+     "desc": "From protocol to a working service on the equipment",
+     "codes": [
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16"
+     ]
+    },
+    {
+     "kicker": "Module 5",
+     "label": "ODN maintenance and NMS",
+     "desc": "Keeping the plant and the network visible",
+     "codes": [
+      "17",
+      "18"
+     ]
+    },
+    {
+     "kicker": "Design track",
+     "label": "FTTH design and field work",
+     "desc": "Design, quantities, and the outside plant build",
+     "codes": [
+      "19",
+      "20",
+      "21"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "code": "00",
+     "title": "Course Guide",
+     "state": "ready",
+     "access": "free",
+     "intro": {
+      "covers": "The guide to the track: why access networks are growing, what the job asks of an engineer in planning, deployment and maintenance, what the certification covers, what the course sets out to teach, and how the chapters are ordered.",
+      "why": "Starting with the destination saves weeks. You can see which chapters serve the field work, which ones the certification leans on, and in what order the material is meant to be studied.",
+      "can": [
+       "Describe what an access network engineer is expected to do in planning, deployment and maintenance",
+       "Place every chapter of the track in its module and say what it prepares you for",
+       "Explain what the certification covers and how the track sits relative to it"
+      ],
+      "buildsOn": "Nothing. This is where the track starts.",
+      "leadsTo": "Chapter 01, where the technical work begins with how access networks evolved."
+     },
+     "topics": [
+      {
+       "code": "00.1",
+       "title": "Course Introduction",
+       "status": "open",
+       "videos": [
+        {
+         "id": "18tasLpXQxIEdusgWVjKv8E-IrkjFYyN8",
+         "name": "Access-360-00.1-Course-Introduction-EN.mp4",
+         "mb": 8.6
+        }
+       ],
+       "deck": {
+        "id": "1SIx3TZzPaomjwTL6kxXDU7eY2YJGa1OI",
+        "name": "Access-360-Chapter-00-Topic-00.1-Course-Introduction-EN.pdf"
+       },
+       "quiz": false
+      },
+      {
+       "code": "00.10",
+       "title": "Career Opportunities and Certification",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1j1Qr7_5YC8dZT3j9_TNtBwm7CipOyutb",
+         "name": "Access-360-00.10-Career-Opportunities-and-Certification-EN.mp4",
+         "mb": 12.7
+        }
+       ],
+       "deck": {
+        "id": "1ZCENgWlx4Fn3g37ucMGndqcOYHb8s3A2",
+        "name": "Access-360-Chapter-00-Topic-00.10-Career-Opportunities-and-Certification-EN.pdf"
+       },
+       "quiz": false
+      },
+      {
+       "code": "00.2",
+       "title": "Engineer Requirements",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1ySFXG9AjR3VWdOzzy0DQCmbTjpp30BY4",
+         "name": "Access-360-Chapter-00-Topic-00.2-Engineer-Requirements-EN.mp4",
+         "mb": 10.5
+        }
+       ],
+       "deck": {
+        "id": "1xZ6AeTpscIXdEXN4w63bdDWIKZWTe4hs",
+        "name": "Access-360-00.2-Engineer-Requirements-EN.pdf"
+       },
+       "quiz": false
+      },
+      {
+       "code": "00.3",
+       "title": "Access Certification",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1zP6C3jEEDV71dp197qw8q0CU5QAFSg4A",
+         "name": "Access-360-00.3-Access-Certification-EN.mp4",
+         "mb": 14.8
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "00.4",
+       "title": "Course Objectives",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1R-xXW51FJaDfndvXT4VDjduEdk0esiO6",
+         "name": "Access-360-00.4-Course-Objectives-EN.mp4",
+         "mb": 15.6
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "00.5",
+       "title": "What You Will Learn",
+       "status": "open",
+       "videos": [
+        {
+         "id": "15nB1cVC2FJyNfVpkfktCNy5sHj6gPZFU",
+         "name": "Access-360-00.5-What-You-Will-Learn-EN.mp4",
+         "mb": 10.1
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "00.6",
+       "title": "Course Logical Structure",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1AVzFZ5Uyu4wYNBvV0PSHlCDYjrg0QWeC",
+         "name": "Access-360-00.6-Course-Logical-Structure-EN.mp4",
+         "mb": 11.4
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "00.7",
+       "title": "Learning Approaches",
+       "status": "open",
+       "videos": [
+        {
+         "id": "18yC87K64WWER3bP8kVAuya8h0BX2UASP",
+         "name": "Access-360-00.7-Learning-Approaches-EN.mp4",
+         "mb": 10.5
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "00.8",
+       "title": "The Design Toolset",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1xP9i4mQt78mklDDALwqTIaIfi0cHNzI2",
+         "name": "Access-360-00.8-The-Design-Toolset-EN.mp4",
+         "mb": 19.2
+        }
+       ],
+       "deck": {
+        "id": "1b0DrW5vRJK2VIj5SWunwm3VAkd9xVcjh",
+        "name": "Access-360-Chapter-00-Topic-00.8-The-Design-Toolset-EN.pdf"
+       },
+       "quiz": false
+      },
+      {
+       "code": "00.9",
+       "title": "OSP Practical Work",
+       "status": "open",
+       "videos": [
+        {
+         "id": "16SypHprY50WnY-oYFHbzPgpsipjafp9D",
+         "name": "Access-360-00.9-OSP-Practical-Work-EN.mp4",
+         "mb": 20.4
+        }
+       ],
+       "deck": {
+        "id": "1BzfkXiBm6tR6a735TFmmtXDZ9Nn4y6y8",
+        "name": "Access-360-Chapter-00-Topic-00.9-OSP-Practical-Work-EN.pdf"
+       },
+       "quiz": false
+      }
+     ],
+     "openCount": 10,
+     "lockedCount": 0,
+     "buildingCount": 0,
+     "videosCount": 10
+    },
+    {
+     "code": "01",
+     "title": "Access Network Evolution and Application",
+     "state": "ready",
+     "access": "paid",
+     "intro": {
+      "covers": "How access networks reached their current form: the wired media in use, the access technologies that competed along the way, why PON became the default in the access segment, and how an Ethernet frame is encapsulated and decapsulated as it crosses a PON.",
+      "why": "Every design argument starts here: copper or fibre, point-to-point or point-to-multipoint, and where the encapsulation boundary sits. Without it, a design is a copy of the last one.",
+      "can": [
+       "Explain the move from copper access to PON and the trade-off at each step",
+       "Describe a typical PON application and where the split sits in the network",
+       "Trace an Ethernet frame from encapsulation on the way down to decapsulation on the way up"
+      ],
+      "buildsOn": "Chapter 00, which sets the professional frame for the track.",
+      "leadsTo": "Chapter 02, the networking basics the rest of the technical chapters assume."
+     },
+     "topics": [
+      {
+       "code": "01.0",
+       "title": "Introduction to this Chapter",
+       "status": "open",
+       "videos": [
+        {
+         "id": "11O8Vb9qXPYbJ6L2t2wIzG9nQRKU_xenG",
+         "name": "Access-360-01.0-Introduction-to-this-Chapter-EN.mp4",
+         "mb": 18.8
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "01.1",
+       "title": "Overview and Evolution of Access Network",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1JNOmfgoqnd3k15SghCqECk6tu19qPPJl",
+         "name": "Course-01.1-Final-Output-EN-12m28.mp4",
+         "mb": 8.0
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "01.2",
+       "title": "PON Technology Features and Typical Application",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "01.3",
+       "title": "Data Encapsulation Process for PON Network",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "01.4",
+       "title": "Quiz",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": true
+      }
+     ],
+     "openCount": 2,
+     "lockedCount": 3,
+     "buildingCount": 0,
+     "videosCount": 5
+    },
+    {
+     "code": "02",
+     "title": "Network Communication Basics",
+     "state": "ready",
+     "access": "paid",
+     "intro": {
+      "covers": "The networking foundation the access chapters rely on: how data communication works, the structure of the TCP/IP model, how a packet is built as it moves down the stack, and how IP addressing and routing decide where it goes.",
+      "why": "Access faults rarely stay in the access layer. Reading a subscriber's problem means following a packet from the ONU to the uplink, and this chapter is the map for that.",
+      "can": [
+       "Name what each layer of the TCP/IP model does and what it adds to a packet",
+       "Read an IP address and a route and say where the traffic will go",
+       "Explain encapsulation well enough to follow a frame across the access network"
+      ],
+      "buildsOn": "Chapter 01's encapsulation discussion.",
+      "leadsTo": "Chapter 03, where VLANs start shaping that traffic per subscriber."
+     },
+     "topics": [
+      {
+       "code": "02.0",
+       "title": "Introduction to this Chapter",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1-uhv65-GN5rMWM1OAB8Dkm1A25Nb-i6I",
+         "name": "Access-360-02.0-Introduction-to-this-Chapter-EN-Part1-of-2.mp4",
+         "mb": 22.5
+        },
+        {
+         "id": "1dWnuGmb5PhCfHv3rZhNs-urtyiup0zR1",
+         "name": "Access-360-02.0-Introduction-to-this-Chapter-EN-Part2-of-2.mp4",
+         "mb": 21.4
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "02.1",
+       "title": "Overview of Data Communication",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1JSpDBYi-Z2FndBc6lHko-wXzFW5jUx7h",
+         "name": "Access-360-02.1-Overview-of-Data-Communication-EN.mp4",
+         "mb": 7.4
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "02.2",
+       "title": "Ethernet Overview",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "02.3",
+       "title": "TCP/IP Protocol Stack",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "02.4",
+       "title": "Quiz",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": true
+      }
+     ],
+     "openCount": 2,
+     "lockedCount": 3,
+     "buildingCount": 0,
+     "videosCount": 6
+    },
+    {
+     "code": "03",
+     "title": "VLAN Technology Principles",
+     "state": "ready",
+     "access": "paid",
+     "intro": {
+      "covers": "Why VLANs exist, how a network is divided into them, the link types that carry them, how frames are forwarded between ports, how traffic moves between VLANs, and what VLANs do specifically in an access network.",
+      "why": "In access work the VLAN is the unit of service. A subscriber, a service, a cabinet and an uplink are each identified by tags, and a mistake in the VLAN model is inherited by everything configured above it.",
+      "can": [
+       "Explain what a flat network costs and how VLANs divide it",
+       "Read access, trunk and hybrid link types and predict how a frame is forwarded",
+       "Configure routing between VLANs and describe how VLANs are used on access equipment"
+      ],
+      "buildsOn": "Chapter 02's Ethernet and IP basics.",
+      "leadsTo": "Chapter 04, which takes the routing side further."
+     },
+     "topics": [
+      {
+       "code": "03.0",
+       "title": "Introduction to this Chapter",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1u-tS43jPzaek8jtq2-1Ia5ODiXRs6icH",
+         "name": "Access-Network-Engineer-Chapter-03-Topic-03.0-Introduction-to-this-Chapter-Full-Part1-of-2.mp4",
+         "mb": 18.6
+        },
+        {
+         "id": "1MftJiGwyEtPJQTYgOxYePUbO_jdjU9Ng",
+         "name": "Access-Network-Engineer-Chapter-03-Topic-03.0-Introduction-to-this-Chapter-Full-Part2-of-2.mp4",
+         "mb": 17.2
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "03.1",
+       "title": "VLAN Overview",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1pHH-9CKL7m45kK2euZw7eN7ZzctoopM_",
+         "name": "Access-360-03.1-VLAN-Overview-EN.mp4",
+         "mb": 1.9
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "03.2",
+       "title": "VLAN Configuration and Implementation",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "03.3",
+       "title": "VLAN Routing",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "03.4",
+       "title": "Features of VLAN in the Access Network",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "03.5",
+       "title": "Quiz",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": true
+      }
+     ],
+     "openCount": 2,
+     "lockedCount": 4,
+     "buildingCount": 0,
+     "videosCount": 7
+    },
+    {
+     "code": "04",
+     "title": "Routing Basics",
+     "state": "ready",
+     "access": "paid",
+     "intro": {
+      "covers": "How a device decides where to send a packet: the structure of the IP routing table, how routes are classified, how a static route is written and when it is the right tool, and how traffic is routed between VLANs.",
+      "why": "An access node has to reach the aggregation network and the management network. Most no-internet tickets that survive the PON layer end in a missing or wrong route.",
+      "can": [
+       "Read a routing table and explain which entry wins and why",
+       "Add a static route for a management or uplink path and know its limits",
+       "Explain how inter-VLAN traffic is routed on access equipment"
+      ],
+      "buildsOn": "Chapter 03's VLAN model.",
+      "leadsTo": "Chapter 05, which turns from general networking to the PON itself."
+     },
+     "topics": [
+      {
+       "code": "04.0",
+       "title": "Introduction to this Chapter",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1XFDyh9w3_TeKxdHK5np-xJAx0Gsbg7au",
+         "name": "Access-Network-Engineer-Chapter-04-Full-Part1-of-2.mp4",
+         "mb": 16.9
+        },
+        {
+         "id": "1H3IsVdj-VFSe_u093Dd0GCITj6uV8L96",
+         "name": "Access-Network-Engineer-Chapter-04-Full-Part2-of-2.mp4",
+         "mb": 15.9
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "04.1",
+       "title": "Routing Protocols Basics",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1gc0OMB2fgbp0iWgcU6ANuaGtjmf2jbQI",
+         "name": "Access-360-04.1-Routing-Protocols-Basics-EN.mp4",
+         "mb": 13.4
+        }
+       ],
+       "deck": {
+        "id": "1dtRLrCoZEONm2xAqxG54Kq3zNGrtBow9",
+        "name": "Access-360-04.1-Routing-Protocols-Basics-EN.pdf"
+       },
+       "quiz": false
+      },
+      {
+       "code": "04.2",
+       "title": "Static Route Introduction",
+       "status": "locked",
+       "videos": [],
+       "deck": {
+        "id": "1e6fLhMz89IBu0aK9yv5ymxTERMUinNBN",
+        "name": "Access-360-04.2-Static-Route-Introduction-EN.pdf"
+       },
+       "quiz": false
+      },
+      {
+       "code": "04.3",
+       "title": "VLAN Routing",
+       "status": "locked",
+       "videos": [],
+       "deck": {
+        "id": "1IPcfs8qL4KDJFoD-N-BwPO5Ns1PKHG3S",
+        "name": "Access-360-04.3-VLAN-Routing-EN.pdf"
+       },
+       "quiz": false
+      },
+      {
+       "code": "04.4",
+       "title": "Quiz",
+       "status": "locked",
+       "videos": [],
+       "deck": {
+        "id": "1gLXKjB36IbmTLaD4nsbzdzs52uV-VSsV",
+        "name": "Access-360-04.4-Quiz-EN.pdf"
+       },
+       "quiz": true
+      }
+     ],
+     "openCount": 2,
+     "lockedCount": 3,
+     "buildingCount": 0,
+     "videosCount": 6
+    },
+    {
+     "code": "05",
+     "title": "PON Network Overview",
+     "state": "ready",
+     "access": "paid",
+     "intro": {
+      "covers": "The shape of a passive optical network: the OLT at the exchange, the passive split and the optical distribution network, the ONU at the customer end, and how the parts connect with no powered device in between.",
+      "why": "This is the picture you draw on a whiteboard for a customer, a contractor or a new colleague. Everything after it, from GPON frames to ODN testing, hangs on this architecture.",
+      "can": [
+       "Draw a PON from OLT to ONU and name each element on the path",
+       "Explain what the OLT and the ONU each do",
+       "Place a site in the PON hierarchy: which OLT, which port, which splitter"
+      ],
+      "buildsOn": "Chapter 01's PON application and Chapter 02's network basics.",
+      "leadsTo": "Chapter 06, the GPON principles behind that picture."
+     },
+     "topics": [
+      {
+       "code": "05.0",
+       "title": "Introduction to this Chapter",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1TmAq417nqLjbXxrvnD2lsB-EUyahXVEc",
+         "name": "Access-360-Chapter-05-Part1-of-2.mp4",
+         "mb": 20.2
+        },
+        {
+         "id": "1z516p0jIoEGjmEhzmwGbob8fag_BcZiY",
+         "name": "Access-360-Chapter-05-Part2-of-2.mp4",
+         "mb": 18.2
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "05.1",
+       "title": "PON Network Overview",
+       "status": "open",
+       "videos": [
+        {
+         "id": "10j4X_YOIvbwxDxGDqun9rXsj0ZoTxCoG",
+         "name": "Access-360-05.1-EN.mp4",
+         "mb": 9.3
+        }
+       ],
+       "deck": {
+        "id": "14PWgssj4FitDZP-8eeF0dv1LrLE-VHE5",
+        "name": "Access-360-05.1-PON-Network-Overview-EN.pdf"
+       },
+       "quiz": false
+      },
+      {
+       "code": "05.2",
+       "title": "Introduction to PON Devices",
+       "status": "locked",
+       "videos": [],
+       "deck": {
+        "id": "1zxSVg1uABSwbfTECu5V1byQzhl1mP8Ml",
+        "name": "Access-360-05.2-Introduction-to-PON-Devices-EN.pdf"
+       },
+       "quiz": false
+      },
+      {
+       "code": "05.3",
+       "title": "QUIZ",
+       "status": "locked",
+       "videos": [],
+       "deck": {
+        "id": "1sJlo8JjvXyCfvMcwM7SzuOsS9Sr72ze0",
+        "name": "Access-360-05.3-Quiz-EN.pdf"
+       },
+       "quiz": true
+      }
+     ],
+     "openCount": 2,
+     "lockedCount": 2,
+     "buildingCount": 0,
+     "videosCount": 5
+    },
+    {
+     "code": "06",
+     "title": "GPON Principles",
+     "state": "ready",
+     "access": "paid",
+     "intro": {
+      "covers": "How GPON works: the network architecture, the framing and protocol, the technologies that let many subscribers share one fibre, the management and provisioning modes, and the protection options.",
+      "why": "When an ONT will not come online, or a customer's upstream collapses under load, the cause sits in ranging, in a traffic container or in a profile, not in the fibre. This chapter is what lets you look in the right place.",
+      "can": [
+       "Explain how upstream and downstream capacity is shared across a PON",
+       "Describe the frame structure and the fields that carry a subscriber's traffic",
+       "Choose a protection scheme and a provisioning mode for a given site"
+      ],
+      "buildsOn": "Chapter 05's overview.",
+      "leadsTo": "Chapter 07, where the same principles move to 10-gigabit rates."
+     },
+     "topics": [
+      {
+       "code": "06.0",
+       "title": "Introduction to this Chapter",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1vGDaAd88YI-GReiDnO1U7CTS1D7dB8Yr",
+         "name": "Access-360-Chapter-06-Part1-of-2.mp4",
+         "mb": 21.7
+        },
+        {
+         "id": "1xzSiQv0mYVl2A9jyTTlxLXPrXUJxz48r",
+         "name": "Access-360-Chapter-06-Part2-of-2.mp4",
+         "mb": 22.4
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "06.1",
+       "title": "GPON Network Architecture",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1Ld0xMNQw-GwGqH4lAmkVkaKC0AEn-6Nn",
+         "name": "Access-360-06.1-GPON-Network-Architecture-EN.mp4",
+         "mb": 11.4
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "06.2",
+       "title": "GPON Protocol Analysis",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "06.3",
+       "title": "Key GPON Technologies",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "06.4",
+       "title": "Management and Service Provisioning Modes of the GPON System",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "06.5",
+       "title": "GPON Networking Protection",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "06.6",
+       "title": "Quiz",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": true
+      }
+     ],
+     "openCount": 2,
+     "lockedCount": 5,
+     "buildingCount": 0,
+     "videosCount": 8
+    },
+    {
+     "code": "07",
+     "title": "XG(S)-PON Principles",
+     "state": "ready",
+     "access": "paid",
+     "intro": {
+      "covers": "The 10-gigabit generation of PON: the system overview, the wavelengths and line rates that change, the key technologies, the typical networking arrangements, and the migration path from an existing GPON.",
+      "why": "A capacity upgrade is a design decision, not a purchase. Which customers can move, what stays on GPON, and how the two generations coexist on one ODN are questions this chapter answers.",
+      "can": [
+       "Compare GPON and XG(S)-PON on rate, wavelength, split ratio and budget",
+       "Say what has to change on the ODN for the upgrade and what does not",
+       "Plan a coexistence or migration scenario for a live network"
+      ],
+      "buildsOn": "Chapter 06's GPON principles.",
+      "leadsTo": "Chapter 08, which returns to copper access."
+     },
+     "topics": [
+      {
+       "code": "07.0",
+       "title": "Introduction to this Chapter",
+       "status": "open",
+       "videos": [
+        {
+         "id": "113Ftf_E3C4Wc-dLD83m3x64bcL3fiuDA",
+         "name": "Access-360-Chapter-07-Part1-of-2.mp4",
+         "mb": 24.5
+        },
+        {
+         "id": "1mfmn-CXUILZ4xTR34UDg6d8MEy22tDOR",
+         "name": "Access-360-Chapter-07-Part2-of-2.mp4",
+         "mb": 24.7
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "07.1",
+       "title": "System Overview",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1Y8344BdQWzGdqF82x3l4i5bcxXMu7Y9i",
+         "name": "Access-360-07.1-System-Overview-EN.mp4",
+         "mb": 8.9
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "07.2",
+       "title": "XG(S)-PON Technical Principles",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "07.3",
+       "title": "XG(S)-PON Typical Networking",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "07.4",
+       "title": "Evolution from GPON to XG(S)-PON",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "07.5",
+       "title": "Quiz",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": true
+      }
+     ],
+     "openCount": 2,
+     "lockedCount": 4,
+     "buildingCount": 0,
+     "videosCount": 7
+    },
+    {
+     "code": "08",
+     "title": "xDSL Principles and Applications",
+     "state": "ready",
+     "access": "paid",
+     "intro": {
+      "covers": "The copper access technologies that still carry a large share of subscribers: the xDSL family, the principles behind ADSL/ADSL2+ and VDSL/VDSL2, and how a copper port is configured for high-speed internet service on a multi-service access unit.",
+      "why": "Fibre does not reach every building yet. Where copper remains, the engineer who can read a line rate and configure the port is the one who closes the ticket.",
+      "can": [
+       "Explain what limits a copper line and how the xDSL variants trade rate for distance",
+       "Compare ADSL2+ and VDSL2 and pick the profile a site needs",
+       "Configure a copper port for high-speed internet service and confirm the subscriber comes up"
+      ],
+      "buildsOn": "Chapter 01's comparison of access technologies.",
+      "leadsTo": "Chapter 09, which pushes copper further with vectoring and G.fast."
+     },
+     "topics": [
+      {
+       "code": "08.0",
+       "title": "Introduction to this Chapter",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1KeSErGCYoshN2a8ubIPgW1yGOkCVeICv",
+         "name": "Access-360-Chapter-08-Part1-of-3.mp4",
+         "mb": 17.3
+        },
+        {
+         "id": "1dNvr42TUoNp66PXpUGQLTPaOO_dYAl3r",
+         "name": "Access-360-Chapter-08-Part2-of-3.mp4",
+         "mb": 16.6
+        },
+        {
+         "id": "1LMLoStON5pSPepaXsUP6qTDkRVP9zhOE",
+         "name": "Access-360-Chapter-08-Part3-of-3.mp4",
+         "mb": 15.8
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "08.1",
+       "title": "xDSL Technology Overview",
+       "status": "open",
+       "videos": [
+        {
+         "id": "16tZUnUcwJupJ3t3f-US_ApRgD5xysbDB",
+         "name": "Access-360-08.1-xDSL-Technology-Overview-EN.mp4",
+         "mb": 11.4
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "08.2",
+       "title": "ADSL/ADSL2+ Technical Principles",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "08.3",
+       "title": "Introduction to the VDSL/VDSL2 Technology",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "08.4",
+       "title": "GPON MxU HSI Service Configuration",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "08.5",
+       "title": "Quiz",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": true
+      }
+     ],
+     "openCount": 2,
+     "lockedCount": 4,
+     "buildingCount": 0,
+     "videosCount": 8
+    },
+    {
+     "code": "09",
+     "title": "Vectoring and G.fast Principles",
+     "state": "ready",
+     "access": "paid",
+     "intro": {
+      "covers": "The two techniques that keep copper competitive: vectoring, which cancels the crosstalk that limits a bundle of lines, and G.fast, which trades reach for rate; how each is deployed and how the service is configured for both.",
+      "why": "In a dense copper area the difference between a 40 Mbit and a 100 Mbit service is often crosstalk, not distance. Vectoring and G.fast are the levers, and they change how the cabinet is built.",
+      "can": [
+       "Explain crosstalk and how vectoring cancels it",
+       "Say when G.fast is the right answer and how far it reaches",
+       "Configure vectoring and G.fast service on an access node"
+      ],
+      "buildsOn": "Chapter 08's xDSL principles.",
+      "leadsTo": "Chapter 10, the session protocols that carry the subscriber's connection."
+     },
+     "topics": [
+      {
+       "code": "09.0",
+       "title": "Introduction to This Chapter",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1H-dzsXnPyPVxkP9sUaUWmQsqTN1G8P85",
+         "name": "Access-360-09.0-Introduction-to-this-Chapter-EN.mp4",
+         "mb": 4.3
+        }
+       ],
+       "deck": {
+        "id": "1BD6I3yF7wEnenxzFIGH9Gg7rAmX08d8j",
+        "name": "Access-360-09.0-Introduction-to-this-Chapter-EN.pdf"
+       },
+       "quiz": false
+      },
+      {
+       "code": "09.1",
+       "title": "xDSL Development",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1X4d_A8kgdyN8vM2ZAi1QpWe6BiPyj_qc",
+         "name": "Access-360-09.1-xDSL-Development-EN.mp4",
+         "mb": 6.4
+        }
+       ],
+       "deck": {
+        "id": "1gXXfnEbWCMHsbH4ZKzg4ww_SMWL-qKFz",
+        "name": "Access-360-09.1-xDSL-Development-EN.pdf"
+       },
+       "quiz": false
+      },
+      {
+       "code": "09.2",
+       "title": "Vectoring Principle and Application",
+       "status": "locked",
+       "videos": [],
+       "deck": {
+        "id": "1LbI4bAUrvzWE-Fvfn6uBkuCzw7Zl37Ge",
+        "name": "Access-360-09.2-Vectoring-Principle-and-Application-EN.pdf"
+       },
+       "quiz": false
+      },
+      {
+       "code": "09.3",
+       "title": "G.fast Principle and Application",
+       "status": "locked",
+       "videos": [],
+       "deck": {
+        "id": "1hBcuQfqBrrxgh-V3vWsEmpsUq538UBwD",
+        "name": "Access-360-09.3-G.fast-Principle-and-Application-EN.pdf"
+       },
+       "quiz": false
+      },
+      {
+       "code": "09.4",
+       "title": "Vectoring and G.fast Service Configuration",
+       "status": "locked",
+       "videos": [],
+       "deck": {
+        "id": "12hTM9XvcrsPwY8QBm7hh7uETX1w7mgJk",
+        "name": "Access-360-09.4-Vectoring-and-G.fast-Service-Configuration-EN.pdf"
+       },
+       "quiz": false
+      },
+      {
+       "code": "09.5",
+       "title": "Quiz",
+       "status": "locked",
+       "videos": [],
+       "deck": {
+        "id": "1Sm0mUqWpVkrQW_r_GiyqPszCzNes9OSq",
+        "name": "Access-360-09.5-Quiz-EN.pdf"
+       },
+       "quiz": true
+      }
+     ],
+     "openCount": 2,
+     "lockedCount": 4,
+     "buildingCount": 0,
+     "videosCount": 6
+    },
+    {
+     "code": "10",
+     "title": "PPP and PPPoE",
+     "state": "ready",
+     "access": "paid",
+     "intro": {
+      "covers": "The session most subscribers still authenticate with: how PPP sets up, negotiates and closes a link, and how PPPoE carries that session over Ethernet between the subscriber's router and the broadband network gateway.",
+      "why": "A router that will not connect, a session that drops at the same time every night, an authentication failure: the PPPoE exchange tells you which of the three it is before you touch anything.",
+      "can": [
+       "Describe the PPP phases and what is negotiated in each",
+       "Explain how a PPPoE session is established and where it terminates",
+       "Read a failing connection attempt and name the phase that broke"
+      ],
+      "buildsOn": "Chapter 02's protocol stack and Chapter 03's VLANs.",
+      "leadsTo": "Chapter 11, the other way subscribers get an address."
+     },
+     "topics": [
+      {
+       "code": "10.0",
+       "title": "Introduction to this Chapter",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1AQ3vC1zOjG7lAeCHoPthv4E9bvg5Ng2F",
+         "name": "Access-360-10.0-Introduction-to-this-Chapter-EN.mp4",
+         "mb": 5.5
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "10.1",
+       "title": "PPP Protocol",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1LnCAYyaZLYwo-8LD_sd417sds6ukMq99",
+         "name": "Access-360-10.1-PPP-Protocol-EN.mp4",
+         "mb": 15.2
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "10.2",
+       "title": "PPPoE Protocol",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "10.3",
+       "title": "Quiz",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": true
+      }
+     ],
+     "openCount": 2,
+     "lockedCount": 2,
+     "buildingCount": 0,
+     "videosCount": 4
+    },
+    {
+     "code": "11",
+     "title": "DHCP Principles",
+     "state": "ready",
+     "access": "paid",
+     "intro": {
+      "covers": "How subscribers get an address without typing one: the DHCP exchange, why a relay is needed once the server sits on another segment, and how DHCP is laid out across a real access network.",
+      "why": "Address assignment is where an access design meets the IP plan. A missing relay or a wrong option leaves the customer with a link and no service.",
+      "can": [
+       "Follow the DHCP exchange message by message",
+       "Explain why a relay is required and what it puts in the request",
+       "Design the DHCP path for a multi-node access network"
+      ],
+      "buildsOn": "Chapter 02's IP addressing and Chapter 10's session setup.",
+      "leadsTo": "Chapter 12, which moves to the interfaces on the customer's device."
+     },
+     "topics": [
+      {
+       "code": "11.0",
+       "title": "Introduction to this Chapter",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1NpDJ4ksa1y7qCmL86iOdQ51MJYWI681I",
+         "name": "Access-360-11.0-Introduction-to-this-Chapter-EN.mp4",
+         "mb": 11.4
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "11.1",
+       "title": "Basic DHCP Principles",
+       "status": "open",
+       "videos": [
+        {
+         "id": "174_HC1cO4ZaF4-62VDl3VLBfUu62ZeNM",
+         "name": "Access-360-11.1-Basic-DHCP-Principles-EN.mp4",
+         "mb": 8.4
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "11.2",
+       "title": "DHCP Relay Principles",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "11.3",
+       "title": "DHCP Networking Application",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "11.4",
+       "title": "Quiz",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": true
+      }
+     ],
+     "openCount": 2,
+     "lockedCount": 3,
+     "buildingCount": 0,
+     "videosCount": 5
+    },
+    {
+     "code": "12",
+     "title": "ONU Service Interface",
+     "state": "ready",
+     "access": "paid",
+     "intro": {
+      "covers": "The customer end of the network: the scenarios an ONU is deployed in, the interface types it offers, and what each interface is for.",
+      "why": "Half the arguments at handover are about which port does what: where the service is tagged, where the voice port sits, which port feeds the customer's router. Reading the device correctly settles them.",
+      "can": [
+       "Match an ONU model and interface set to a deployment scenario",
+       "Describe each interface type and the service it carries",
+       "Identify the port a subscriber's service should be delivered on"
+      ],
+      "buildsOn": "Chapter 05's OLT and ONU roles.",
+      "leadsTo": "Chapter 13, where those interfaces get VLANs and service flows."
+     },
+     "topics": [
+      {
+       "code": "12.0",
+       "title": "Introduction to this Chapter",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1W8NWRtdKhclmkomRev3dZl-EcvYpUeFp",
+         "name": "Access-360-12.0-Introduction-to-this-Chapter-EN.mp4",
+         "mb": 9.9
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "12.1",
+       "title": "Overview of ONU Deployment Scenarios and Interface Types",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1iHsAFiCVMwiQbLnE21B1EL4ATMJdqqrc",
+         "name": "Access-360-12.1-Overview-of-ONU-Deployment-Scenarios-and-Interface-Types-EN.mp4",
+         "mb": 13.0
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "12.2",
+       "title": "ONU Interface Description",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "12.3",
+       "title": "Quiz",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": true
+      }
+     ],
+     "openCount": 2,
+     "lockedCount": 2,
+     "buildingCount": 0,
+     "videosCount": 4
+    },
+    {
+     "code": "13",
+     "title": "VLAN and Service Flow on the Access Network",
+     "state": "ready",
+     "access": "paid",
+     "intro": {
+      "covers": "How VLANs are actually used on access equipment: the VLAN types an operator runs, the attributes that stack and translate tags, how a VLAN plan is written and configured, how a service flow is built from ONU port to uplink, and how layer 2 interoperation works between nodes.",
+      "why": "This is the chapter that turns a service order into configuration. A service flow is a chain of mappings, and every fault in that chain looks the same from the customer's side.",
+      "can": [
+       "Choose the VLAN type and attribute a service needs",
+       "Build a service flow from the ONU port through the PON to the uplink VLAN",
+       "Find the link in the chain that a dead service broke"
+      ],
+      "buildsOn": "Chapter 03's VLAN principles and Chapter 12's interfaces.",
+      "leadsTo": "Chapter 14, where you log into the OLT and configure it."
+     },
+     "topics": [
+      {
+       "code": "13.0",
+       "title": "Introduction to this Chapter",
+       "status": "open",
+       "videos": [
+        {
+         "id": "106msnol2quvaUcd1KtAhNnEflapYqsXp",
+         "name": "Access-360-13.0-Introduction-to-this-Chapter-EN.mp4",
+         "mb": 2.8
+        }
+       ],
+       "deck": {
+        "id": "1f8F3eOkE_3D8l6iaBMRsSTnS1J35xfXp",
+        "name": "Access-360-13.0-Introduction-to-this-Chapter-EN.pdf"
+       },
+       "quiz": false
+      },
+      {
+       "code": "13.1",
+       "title": "Access Network VLAN",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1gMSC3cLLpRP3M9fXkjyJfk7Vkoq7UtD8",
+         "name": "Access-360-13.1-Access-Network-VLAN-EN.mp4",
+         "mb": 7.6
+        }
+       ],
+       "deck": {
+        "id": "198IkW7xLXjV5tIQbf-HAnYtWZsjR1nRb",
+        "name": "Access-360-13.1-Access-Network-VLAN-EN.pdf"
+       },
+       "quiz": false
+      },
+      {
+       "code": "13.2",
+       "title": "Service Flow",
+       "status": "locked",
+       "videos": [],
+       "deck": {
+        "id": "1R6BxytwzFowLO4zepfpWJMvnFf3gR8Yt",
+        "name": "Access-360-13.2-Service-Flow-EN.pdf"
+       },
+       "quiz": false
+      },
+      {
+       "code": "13.3",
+       "title": "Layer 2 Interoperation",
+       "status": "locked",
+       "videos": [],
+       "deck": {
+        "id": "1BjaLeTXX75IjqC0-S8yvhjaN2eVto1L7",
+        "name": "Access-360-13.3-Layer-2-Interoperation-EN.pdf"
+       },
+       "quiz": false
+      },
+      {
+       "code": "13.4",
+       "title": "Quiz",
+       "status": "locked",
+       "videos": [],
+       "deck": {
+        "id": "18Chcvtd4BSjczqrMLfmkKT-9I2v7F3XC",
+        "name": "Access-360-13.4-Quiz-and-Chapter-Recap-EN.pdf"
+       },
+       "quiz": true
+      }
+     ],
+     "openCount": 2,
+     "lockedCount": 3,
+     "buildingCount": 0,
+     "videosCount": 5
+    },
+    {
+     "code": "14",
+     "title": "GPON OLT Basic Operation",
+     "state": "ready",
+     "access": "paid",
+     "intro": {
+      "covers": "Getting onto the OLT and staying in control of it: connecting to the device, the command line and its modes, managing operation users, basic system and hardware operations, and configuring the management environment.",
+      "why": "Every later configuration chapter assumes you can reach the node, find your way around the command line and know what you changed. Careless work on a live OLT is how outages start.",
+      "can": [
+       "Connect to an OLT and move between command modes safely",
+       "Manage operation users and keep a record of what changed",
+       "Configure the management environment so the node is reachable and monitored"
+      ],
+      "buildsOn": "Chapter 05's device roles.",
+      "leadsTo": "Chapter 15, where ONUs are added and brought into service."
+     },
+     "topics": [
+      {
+       "code": "14.0",
+       "title": "Introduction to this Chapter",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1EQOpm4_4JxAfdO3i5qjz5i7B70soIYgh",
+         "name": "Access-360-14.0-Introduction-to-this-Chapter-EN.mp4",
+         "mb": 8.9
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "14.1",
+       "title": "Device Connection",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1RvVmFS0lgO8jktpkv73xAUMHwdySB8Qm",
+         "name": "Access-360-14.1-Device-Connection-EN.mp4",
+         "mb": 8.8
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "14.2",
+       "title": "Introduction to Command Line Features",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "14.3",
+       "title": "Basic System Operation",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "14.4",
+       "title": "Management Environment Configuration",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "14.5",
+       "title": "Quiz",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": true
+      }
+     ],
+     "openCount": 2,
+     "lockedCount": 4,
+     "buildingCount": 0,
+     "videosCount": 6
+    },
+    {
+     "code": "15",
+     "title": "GPON ONU Basic Operations",
+     "state": "ready",
+     "access": "paid",
+     "intro": {
+      "covers": "Bringing a subscriber's ONU into service: the profile types that define how an ONU behaves, the steps to add one, worked deployment examples in both management modes with matching labs, and the queries that report an ONU's state.",
+      "why": "Adding an ONU is the most repeated task in access operations. Done in the right order with the right profiles it takes minutes; done from memory it leaves half-configured devices in the network.",
+      "can": [
+       "Choose the right profile set for an ONU before adding it",
+       "Add an ONU and deploy a service on it in OMCI mode and in SNMP mode",
+       "Query an ONU's registration, optical level and service state"
+      ],
+      "buildsOn": "Chapter 14's access to the OLT.",
+      "leadsTo": "Chapter 16, the data service configuration in full."
+     },
+     "topics": [
+      {
+       "code": "15.0",
+       "title": "Introduction to this Chapter",
+       "status": "open",
+       "videos": [
+        {
+         "id": "10WzmnW9eLiF1K2uuf2RbyChdM6SZPhyh",
+         "name": "Access-360-15.0-Introduction-to-this-Chapter-EN.mp4",
+         "mb": 4.2
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "15.1",
+       "title": "ONU Profile Types",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1hYOWiqW1BfdzIyDgdZUse-4318SNf7Oz",
+         "name": "Access-360-15.1-ONU-Profile-Types-EN.mp4",
+         "mb": 8.5
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "15.2",
+       "title": "Process of adding an ONU",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "15.3",
+       "title": "ONU Service Deployment Example",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "15.4",
+       "title": "ONU Maintenance  and Query",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "15.5",
+       "title": "Quiz",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": true
+      }
+     ],
+     "openCount": 2,
+     "lockedCount": 4,
+     "buildingCount": 0,
+     "videosCount": 6
+    },
+    {
+     "code": "16",
+     "title": "GPON Data Service Configuration",
+     "state": "ready",
+     "access": "paid",
+     "intro": {
+      "covers": "The data service end to end: the concepts behind it, how traffic is forwarded, how a data plan is written, the typical scenarios configured in each management mode, and the maintenance checks that keep the service up.",
+      "why": "This is the configuration a customer pays for. Here the pieces from VLANs, PPPoE, DHCP and interfaces come together into one working service.",
+      "can": [
+       "Write a data plan for a site: VLANs, profiles and service ports",
+       "Configure a data service on ONU and OLT in either management mode",
+       "Run the maintenance checks that catch a service drifting out of spec"
+      ],
+      "buildsOn": "Chapters 10, 11, 13 and 15.",
+      "leadsTo": "Chapter 17, which moves out of the equipment room into the ODN."
+     },
+     "topics": [
+      {
+       "code": "16.0",
+       "title": "Introduction to this Chapter",
+       "status": "open",
+       "videos": [
+        {
+         "id": "17w11iaFTNm57XOJPt6GWmVd8pynRRwvn",
+         "name": "Access-360-16.0-Introduction-to-this-Chapter-EN.mp4",
+         "mb": 3.5
+        }
+       ],
+       "deck": {
+        "id": "10s4qwswpqXsoGMyWNEbTjWpI1pdbnJor",
+        "name": "Access-360-16.0-Introduction-to-this-Chapter-EN.pdf"
+       },
+       "quiz": false
+      },
+      {
+       "code": "16.1",
+       "title": "Introduction to Data Services",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1JBBHpUMKCZqSQH0iQ62pNBGLAjIG70vw",
+         "name": "Access-360-16.1-Introduction-to-Data-Services-EN.mp4",
+         "mb": 9.0
+        }
+       ],
+       "deck": {
+        "id": "1dXEQUo7JLlfea3LPEfOhIEsBbGWqBdW5",
+        "name": "Access-360-16.1-Introduction-to-Data-Services-EN.pdf"
+       },
+       "quiz": false
+      },
+      {
+       "code": "16.2",
+       "title": "Typical Scenarios and Configurations of Data Services",
+       "status": "locked",
+       "videos": [],
+       "deck": {
+        "id": "1AZ2lhJ7fQBGOrkQ-czTaUTjAEZv2ACWJ",
+        "name": "Access-360-16.2-Typical-Scenarios-and-Configurations-EN.pdf"
+       },
+       "quiz": false
+      },
+      {
+       "code": "16.3",
+       "title": "Data Service Maintenance",
+       "status": "locked",
+       "videos": [],
+       "deck": {
+        "id": "1zWF_8IwcmDRT1QDqetht2q_3njO9h6S2",
+        "name": "Access-360-16.3-Data-Service-Maintenance-EN.pdf"
+       },
+       "quiz": false
+      },
+      {
+       "code": "16.4",
+       "title": "Quiz",
+       "status": "locked",
+       "videos": [],
+       "deck": {
+        "id": "1LFz5JziSKiRCBXfXODRtgjj6NAFHfoAS",
+        "name": "Access-360-16.4-Quiz-and-Chapter-Recap-EN.pdf"
+       },
+       "quiz": true
+      }
+     ],
+     "openCount": 2,
+     "lockedCount": 3,
+     "buildingCount": 0,
+     "videosCount": 5
+    },
+    {
+     "code": "17",
+     "title": "ODN Engineering and Maintenance",
+     "state": "ready",
+     "access": "paid",
+     "intro": {
+      "covers": "The passive half of the network: the components that make up the optical distribution network, how ODN work is implemented on site, how it is tested and accepted, and how it is maintained afterwards.",
+      "why": "Most PON faults are in the ODN, and the ODN is where the money goes. Knowing the components, the loss budget and the acceptance tests is what keeps a build from being rejected at handover.",
+      "can": [
+       "List the ODN components and the loss each contributes",
+       "Follow ODN implementation from design to installed network",
+       "Test an ODN against its loss budget and run an acceptance that will stand"
+      ],
+      "buildsOn": "Chapter 05's PON picture and Chapter 13's service flows.",
+      "leadsTo": "Chapter 18, the management systems that watch the whole network."
+     },
+     "topics": [
+      {
+       "code": "17.0",
+       "title": "Introduction to this Chapter",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1XTi-YcT4S2ETnr0RGXBLxxzuWAWOfq3R",
+         "name": "Access-360-17.0-Introduction-to-this-Chapter-EN.mp4",
+         "mb": 9.9
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "17.1",
+       "title": "ODN Components",
+       "status": "open",
+       "videos": [
+        {
+         "id": "13u0Qhq1PGWOpYAa9lL-mv3U05u5EWjBP",
+         "name": "Access-360-17.1-ODN-Components-EN.mp4",
+         "mb": 10.5
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "17.2",
+       "title": "ODN Engineering Implementation",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "17.3",
+       "title": "ODN Test and Acceptance",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "17.4",
+       "title": "ODN Operation and Maintenance",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "17.5",
+       "title": "Quiz",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": true
+      }
+     ],
+     "openCount": 2,
+     "lockedCount": 4,
+     "buildingCount": 0,
+     "videosCount": 6
+    },
+    {
+     "code": "18",
+     "title": "NMS Basics",
+     "state": "ready",
+     "access": "paid",
+     "intro": {
+      "covers": "How a network of access nodes is managed: the architecture of a network management system, the SNMP protocol underneath it, and the management platforms an operator uses, with what each one is for.",
+      "why": "Nobody configures a thousand ONUs one command line at a time. The engineer who can use the management system works at network scale, and alarm and performance data is where faults are found before customers call.",
+      "can": [
+       "Describe how a management system collects, stores and presents network state",
+       "Explain SNMP and what an agent and a manager exchange",
+       "Choose the management platform and workflow for a given network size"
+      ],
+      "buildsOn": "Chapter 14's management environment.",
+      "leadsTo": "Chapter 19, where the track turns to design."
+     },
+     "topics": [
+      {
+       "code": "18.0",
+       "title": "Introduction to this Chapter",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1h45sdlbQh4z4YqkDpo9N-kZAV-zrbhtY",
+         "name": "Access-360-18.0-Introduction-to-this-Chapter-EN.mp4",
+         "mb": 5.9
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "18.1",
+       "title": "NMS Architecture",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1fnHPkQ-h4zF-4aR_plsq5AFl_jIsSgXS",
+         "name": "Access-360-18.1-NMS-Architecture-EN.mp4",
+         "mb": 7.7
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "18.2",
+       "title": "SNMP",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "18.3",
+       "title": "Overview of the Access Network Management System",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "18.4",
+       "title": "eSight",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "18.5",
+       "title": "iManager U2000",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "18.6",
+       "title": "iMaster NCE-FAN",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "18.7",
+       "title": "Quiz",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": true
+      }
+     ],
+     "openCount": 2,
+     "lockedCount": 6,
+     "buildingCount": 0,
+     "videosCount": 8
+    },
+    {
+     "code": "19",
+     "title": "FTTH Network Design",
+     "state": "ready",
+     "access": "paid",
+     "intro": {
+      "covers": "Designing a fibre access network: what a design has to deliver, the inputs and rules behind it, the tools used as one chain from spatial design to route checking to the drawing sheet, and the review that releases it to the build team.",
+      "why": "A build team can only construct what the design shows. A design missing a rule or a route becomes a change order, a delay and an argument on site.",
+      "can": [
+       "Turn a survey and a customer plan into a design brief",
+       "Produce the spatial and drawing outputs a build team can work from",
+       "Run a design review and release a package that will not come back"
+      ],
+      "buildsOn": "Chapter 17's ODN components and Chapter 05's PON architecture.",
+      "leadsTo": "Chapter 20, which turns that design into quantities and a bill of quantities."
+     },
+     "topics": [
+      {
+       "code": "19.0",
+       "title": "Introduction to this Chapter",
+       "status": "open",
+       "videos": [
+        {
+         "id": "153iJFm_4mmbiCHy-_MTpw3pRIMM7K4Tu",
+         "name": "Access-360-19.0-Introduction-to-this-Chapter-EN.mp4",
+         "mb": 5.6
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "19.1",
+       "title": "What a Design Must Deliver",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1kNKftah7kn9fvFO4muSJKrvgcHv-jwj-",
+         "name": "Access-360-19.1-What-a-Design-Must-Deliver-EN.mp4",
+         "mb": 5.1
+        }
+       ],
+       "deck": {
+        "id": "1c2tn87zbJV3MX86j7SL4YGJzvMBgTuXb",
+        "name": "Access-360-Practical-Design-19.1-The-Design-Engineer-EN.pdf"
+       },
+       "quiz": false
+      },
+      {
+       "code": "19.2",
+       "title": "Design Inputs and Rules",
+       "status": "locked",
+       "videos": [],
+       "deck": {
+        "id": "1FnvsoAb5pjYegu271oaSw3-SYFAfyvpy",
+        "name": "Access-360-Practical-Design-Chapter-19-Topic-19.2-QGIS-EN.pdf"
+       },
+       "quiz": false
+      },
+      {
+       "code": "19.3",
+       "title": "The Toolset as One Chain",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "19.4",
+       "title": "QGIS: Spatial Design",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "19.5",
+       "title": "Google Earth: Checking the Route",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "19.6",
+       "title": "AutoCAD: The Design Sheet",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "19.7",
+       "title": "Design Review and Release to Build",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "19.8",
+       "title": "Quiz",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": true
+      }
+     ],
+     "openCount": 2,
+     "lockedCount": 7,
+     "buildingCount": 0,
+     "videosCount": 9
+    },
+    {
+     "code": "20",
+     "title": "Quantity Calculation and BOQ",
+     "state": "ready",
+     "access": "paid",
+     "intro": {
+      "covers": "Turning a drawing into a priced bill of quantities: how quantities are taken off a design, how a BOQ is structured, how a spreadsheet is used to build and price it, how the numbers are checked, and how the BOQ is used in the project.",
+      "why": "A BOQ is where a design becomes a budget. One missing item is a cost the project absorbs, and one inflated item is a tender that loses.",
+      "can": [
+       "Take quantities off a drawing and justify each line",
+       "Build and price a BOQ that survives review",
+       "Check a BOQ against the design and the site before it goes out"
+      ],
+      "buildsOn": "Chapter 19's design outputs.",
+      "leadsTo": "Chapter 21, the field work that delivers what the BOQ priced."
+     },
+     "topics": [
+      {
+       "code": "20.0",
+       "title": "Introduction to this Chapter",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1od6WT4BERYCr5JsxOiufEPVk9cY2D8Xd",
+         "name": "Access-360-20.0-EN.mp4",
+         "mb": 9.7
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "20.1",
+       "title": "From Drawing to Quantities",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1NRjinZ4mjBKoI8hi7Egwof_laP8A41Q0",
+         "name": "Access-360-20.1-EN.mp4",
+         "mb": 8.6
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "20.2",
+       "title": "The BOQ Sheet",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "20.3",
+       "title": "Excel for the BOQ",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "20.4",
+       "title": "Pricing the BOQ",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "20.5",
+       "title": "Checking the Numbers",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "20.6",
+       "title": "The BOQ in the Project",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "20.7",
+       "title": "Quiz",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": true
+      }
+     ],
+     "openCount": 2,
+     "lockedCount": 6,
+     "buildingCount": 0,
+     "videosCount": 8
+    },
+    {
+     "code": "21",
+     "title": "Practical OSP Work",
+     "state": "ready",
+     "access": "paid",
+     "intro": {
+      "covers": "What happens outside the exchange: the route survey, ducts and microduct, manholes and handholes, pulling and blowing cable, splicing and closures, optical testing, and the as-built and handover that close the job.",
+      "why": "The network is built by crews. The engineer who can walk a route, read a test trace and refuse a bad splice is the one the build is judged by.",
+      "can": [
+       "Survey a route and record what the build will meet",
+       "Follow a cable from duct to splice to closure and test it",
+       "Read a test trace and sign off, or reject, a handover"
+      ],
+      "buildsOn": "Chapter 19's design and Chapter 20's quantities.",
+      "leadsTo": "Nothing further: this chapter closes the loop from design to a working network."
+     },
+     "topics": [
+      {
+       "code": "21.0",
+       "title": "Introduction to this Chapter",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1-2Fr_uSdmmuM_RhsrajN2YJLEGNcfzyE",
+         "name": "Access-360-21.0-Introduction-to-this-Chapter-EN.mp4",
+         "mb": 3.7
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "21.1",
+       "title": "Route Survey",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1jqwxMF-GFXtEqeJ7nyYBUVUpoWrVBNr7",
+         "name": "Access-360-21.1-Route-Survey-EN.mp4",
+         "mb": 2.3
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "21.2",
+       "title": "Duct and Microduct",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "21.3",
+       "title": "Manholes and Handholes",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "21.4",
+       "title": "Pulling and Blowing Cable",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "21.5",
+       "title": "Splicing and Closures",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "21.6",
+       "title": "OTDR Testing and Handover",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "21.7",
+       "title": "As-built and Handover",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "21.8",
+       "title": "Quiz",
+       "status": "locked",
+       "videos": [],
+       "deck": null,
+       "quiz": true
+      }
+     ],
+     "openCount": 2,
+     "lockedCount": 7,
+     "buildingCount": 0,
+     "videosCount": 9
+    }
+   ],
+   "modules": []
+  },
+  {
+   "id": "core-360",
+   "title": "Core 360°",
+   "hasChapters": true,
+   "note": "The written packages for Core 360 exist; no topic has been recorded yet, so every chapter is in production.",
+   "measuredAt": "16 December 2026",
+   "stages": [
+    {
+     "kicker": "00 · Start here",
+     "label": "Course guide",
+     "desc": "What the track is and how it runs",
+     "codes": [
+      "00"
+     ]
+    },
+    {
+     "kicker": "Module 1",
+     "label": "Transmission foundations",
+     "desc": "Networks, SDH principles, and the products that carry them",
+     "codes": [
+      "01",
+      "02",
+      "03"
+     ]
+    },
+    {
+     "kicker": "Module 2",
+     "label": "Management and Ethernet",
+     "desc": "Running the network and the services it carries",
+     "codes": [
+      "04",
+      "05"
+     ]
+    },
+    {
+     "kicker": "Module 3",
+     "label": "WDM and OTN",
+     "desc": "Dense wavelength systems and the OTN layer",
+     "codes": [
+      "06",
+      "07",
+      "08"
+     ]
+    },
+    {
+     "kicker": "Module 4",
+     "label": "Protection and practice",
+     "desc": "Keeping traffic alive, and the field work that proves it",
+     "codes": [
+      "09",
+      "10"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "code": "00",
+     "title": "Course Guide",
+     "state": "production",
+     "access": "paid",
+     "intro": null,
+     "topics": [
+      {
+       "code": "00.1",
+       "title": "Welcome and Course Introduction",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "00.2",
+       "title": "Who This Course Is For",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "00.3",
+       "title": "Learning Outcomes",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "00.4",
+       "title": "Course Structure and Study Path",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "00.5",
+       "title": "Tools, Equipment and Lab",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "00.6",
+       "title": "Roles and Career Path",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "00.7",
+       "title": "Full Course Syllabus",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "00.8",
+       "title": "Exam Preparation and Practice Bank",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      }
+     ],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 8,
+     "videosCount": 0
+    },
+    {
+     "code": "01",
+     "title": "Transmission Network Overview",
+     "state": "production",
+     "access": "paid",
+     "intro": null,
+     "topics": [
+      {
+       "code": "01.1",
+       "title": "Basic Concepts of Transmission Networks",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "01.2",
+       "title": "Transmission Network Technologies",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "01.3",
+       "title": "Transmission Network Solutions",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      }
+     ],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 3,
+     "videosCount": 0
+    },
+    {
+     "code": "02",
+     "title": "SDH Principles",
+     "state": "production",
+     "access": "paid",
+     "intro": null,
+     "topics": [
+      {
+       "code": "02.1",
+       "title": "SDH Overview",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "02.2",
+       "title": "SDH Frame Structure and Multiplexing Procedure",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "02.4",
+       "title": "Logical Functional Modules",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "02.5",
+       "title": "Application of SDH Trail Layers and Overheads",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "02.6",
+       "title": "PCM Technology",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      }
+     ],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 5,
+     "videosCount": 0
+    },
+    {
+     "code": "03",
+     "title": "Transmission Network Products",
+     "state": "production",
+     "access": "paid",
+     "intro": null,
+     "topics": [
+      {
+       "code": "03.0",
+       "title": "Introduction to this Chapter",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "03.1",
+       "title": "Product Overview",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "03.10",
+       "title": "Common NE Types and Device Functions",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "03.11",
+       "title": "The Rack, From Zero",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "03.2",
+       "title": "Cabinets and Subracks",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "03.4",
+       "title": "MSTP Product Series and Positioning",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "03.5",
+       "title": "Cabinets, Subracks and Chassis",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "03.6",
+       "title": "SDH Unit",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "03.7",
+       "title": "PDH and EOS Unit",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "03.8",
+       "title": "SCC, Cross-Connect and Timing Unit",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "03.9",
+       "title": "Auxiliary Unit",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      }
+     ],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 11,
+     "videosCount": 0
+    },
+    {
+     "code": "04",
+     "title": "Introduction to the Network Management System (NCE-T)",
+     "state": "production",
+     "access": "paid",
+     "intro": null,
+     "topics": [
+      {
+       "code": "04.1",
+       "title": "System Architecture",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "04.2",
+       "title": "Basic Functions",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "04.3",
+       "title": "Key Features",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "04.4",
+       "title": "U2000 System Overview",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "04.5",
+       "title": "U2000 Commissioning and Maintenance Operations",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      }
+     ],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 5,
+     "videosCount": 0
+    },
+    {
+     "code": "05",
+     "title": "Introduction to Ethernet Principles",
+     "state": "production",
+     "access": "paid",
+     "intro": null,
+     "topics": [
+      {
+       "code": "05.1",
+       "title": "Ethernet Principles",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "05.2",
+       "title": "Ethernet Services",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "05.3",
+       "title": "Ethernet Service Parameters",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      }
+     ],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 3,
+     "videosCount": 0
+    },
+    {
+     "code": "06",
+     "title": "WDM Principles",
+     "state": "production",
+     "access": "paid",
+     "intro": null,
+     "topics": [
+      {
+       "code": "06.1",
+       "title": "System Overview",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "06.2",
+       "title": "WDM Transmission Media",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "06.3",
+       "title": "Key Technologies of WDM",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "06.4",
+       "title": "WDM Technical Specifications",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      }
+     ],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 4,
+     "videosCount": 0
+    },
+    {
+     "code": "07",
+     "title": "Next-Generation WDM Equipment Networking",
+     "state": "production",
+     "access": "paid",
+     "intro": null,
+     "topics": [
+      {
+       "code": "07.1",
+       "title": "Network Layers and System Architecture",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "07.2",
+       "title": "Site Types",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "07.3",
+       "title": "Basic Networking Elements",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      }
+     ],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 3,
+     "videosCount": 0
+    },
+    {
+     "code": "08",
+     "title": "OTN Protocol",
+     "state": "production",
+     "access": "paid",
+     "intro": null,
+     "topics": [
+      {
+       "code": "08.1",
+       "title": "OTN Overview",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "08.2",
+       "title": "OTN Interface Structures and Multiplexing and Mapping Principles",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "08.3",
+       "title": "OTN Frame Structure",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "08.4",
+       "title": "Frame Structure and Meaning of OTN Electrical-Layer Overheads",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "08.5",
+       "title": "Evolution to Liquid OTN",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "08.6",
+       "title": "OTN Trail Layers and Maintenance Signals",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "08.7",
+       "title": "OTN Alarms and Performance Events",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "08.8",
+       "title": "Application of OTN Overheads",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      }
+     ],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 8,
+     "videosCount": 0
+    },
+    {
+     "code": "09",
+     "title": "Transmission Network Protection Principles",
+     "state": "production",
+     "access": "paid",
+     "intro": null,
+     "topics": [
+      {
+       "code": "09.1",
+       "title": "Basic Concepts",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "09.2",
+       "title": "Device-Level Protection",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "09.3",
+       "title": "Network-Level Protection",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      }
+     ],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 3,
+     "videosCount": 0
+    },
+    {
+     "code": "10",
+     "title": "Practical Track: Field Practice",
+     "state": "production",
+     "access": "paid",
+     "intro": null,
+     "topics": [
+      {
+       "code": "10.1",
+       "title": "CO-to-CO Connectivity",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "10.2",
+       "title": "Primavera P6 Project Controls for a CO-to-CO Build",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      }
+     ],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 2,
+     "videosCount": 0
+    }
+   ],
+   "modules": []
+  },
+  {
+   "id": "qgis-fiberq",
+   "title": "QGIS and FiberQ",
+   "hasChapters": true,
+   "measuredAt": "16 December 2026",
+   "note": "A chapter is ready when its full written pack exists in English and Arabic. These courses are written, not recorded, so there is no video to count.",
+   "stages": [
+    {
+     "kicker": "00 · Start here",
+     "label": "Project setup",
+     "desc": "The project and the data the course runs on",
+     "codes": [
+      "00"
+     ]
+    },
+    {
+     "kicker": "Module 1",
+     "label": "Routes and manholes",
+     "desc": "Drawing the route and the chambers that break it",
+     "codes": [
+      "01",
+      "02"
+     ]
+    },
+    {
+     "kicker": "Gap",
+     "label": "Chapters 03 to 05",
+     "desc": "Numbered and not built yet, so they are shown as empty rather than hidden",
+     "codes": [
+      "03",
+      "04",
+      "05"
+     ]
+    },
+    {
+     "kicker": "Module 2",
+     "label": "Outputs and the full project",
+     "desc": "Turning the map into quantities and a finished project",
+     "codes": [
+      "06",
+      "07"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "code": "00",
+     "title": "Course Introduction and Project Setup",
+     "state": "ready",
+     "access": "free",
+     "intro": null,
+     "topics": [
+      {
+       "code": "00.1",
+       "title": "Step by step",
+       "status": "open",
+       "videos": [],
+       "files": [
+        {
+         "id": "1Q4ZtcuweeaQXlhMrxERVYcdCOPOwltM2",
+         "name": "1Q4ZtcuweeaQXlhMrxERVYcdCOPOwltM2",
+         "label": "Open the English step-by-step guide",
+         "kind": "file"
+        },
+        {
+         "id": "1C9uE2kOv5zu_N7-CwdCkUV1odJld_iHZ",
+         "name": "1C9uE2kOv5zu_N7-CwdCkUV1odJld_iHZ",
+         "label": "Open the Arabic step-by-step guide",
+         "kind": "file"
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "00.2",
+       "title": "One-page summary",
+       "status": "open",
+       "videos": [],
+       "files": [
+        {
+         "id": "1IlAhRPwcYuSILoH0L23fUoru_6KnkRmA",
+         "name": "1IlAhRPwcYuSILoH0L23fUoru_6KnkRmA",
+         "label": "Open the English one-page summary",
+         "kind": "file"
+        },
+        {
+         "id": "1-Pqb8CdG4vSIbN8hJKh6HQX7wmkrp91d",
+         "name": "1-Pqb8CdG4vSIbN8hJKh6HQX7wmkrp91d",
+         "label": "Open the Arabic one-page summary",
+         "kind": "file"
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "00.3",
+       "title": "Exercise workbook",
+       "status": "open",
+       "videos": [],
+       "files": [
+        {
+         "id": "1DFv7eAtIuwQhedWrKKIS8fVgWq9Y--91",
+         "name": "1DFv7eAtIuwQhedWrKKIS8fVgWq9Y--91",
+         "label": "Open the English exercise workbook",
+         "kind": "file"
+        },
+        {
+         "id": "1SQam--0xII4eufy9Os0Oep_ge1sliptS",
+         "name": "1SQam--0xII4eufy9Os0Oep_ge1sliptS",
+         "label": "Open the Arabic exercise workbook",
+         "kind": "file"
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "00.4",
+       "title": "Social posts",
+       "status": "open",
+       "videos": [],
+       "files": [
+        {
+         "id": "1ITf4ITZb88QM-XFHq3JL08BO0Xz0_XrI",
+         "name": "1ITf4ITZb88QM-XFHq3JL08BO0Xz0_XrI",
+         "label": "Open the English social posts",
+         "kind": "file"
+        },
+        {
+         "id": "145daoQXi535gKd-vnPL2lCH1jbAws8RB",
+         "name": "145daoQXi535gKd-vnPL2lCH1jbAws8RB",
+         "label": "Open the Arabic social posts",
+         "kind": "file"
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      }
+     ],
+     "openCount": 4,
+     "lockedCount": 0,
+     "buildingCount": 0,
+     "videosCount": 0
+    },
+    {
+     "code": "01",
+     "title": "Routes",
+     "state": "ready",
+     "access": "paid",
+     "intro": null,
+     "topics": [
+      {
+       "code": "01.1",
+       "title": "Step by step",
+       "status": "open",
+       "videos": [],
+       "files": [
+        {
+         "id": "1N7w_RVSPvYV6Y6o3gBF2Gv527-CuDxjo",
+         "name": "1N7w_RVSPvYV6Y6o3gBF2Gv527-CuDxjo",
+         "label": "Open the English step-by-step guide",
+         "kind": "file"
+        },
+        {
+         "id": "1jL_lxj3JaBBnDgr_9Da_CgChdDIJ5hS6",
+         "name": "1jL_lxj3JaBBnDgr_9Da_CgChdDIJ5hS6",
+         "label": "Open the Arabic step-by-step guide",
+         "kind": "file"
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "01.2",
+       "title": "One-page summary",
+       "status": "locked",
+       "videos": [],
+       "files": [
+        {
+         "id": "1TOdtYoL1Zql3E7H7B_rVnv6vdGKuXtOb",
+         "name": "1TOdtYoL1Zql3E7H7B_rVnv6vdGKuXtOb",
+         "label": "Open the English one-page summary",
+         "kind": "file"
+        },
+        {
+         "id": "1csIHTQ3FSWLQhsdD4G6FjDxuqH0XZyEq",
+         "name": "1csIHTQ3FSWLQhsdD4G6FjDxuqH0XZyEq",
+         "label": "Open the Arabic one-page summary",
+         "kind": "file"
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "01.3",
+       "title": "Exercise workbook",
+       "status": "locked",
+       "videos": [],
+       "files": [
+        {
+         "id": "1v_I8j7Tb6x5FNHQOcvYJIwAXpo6k1SbZ",
+         "name": "1v_I8j7Tb6x5FNHQOcvYJIwAXpo6k1SbZ",
+         "label": "Open the English exercise workbook",
+         "kind": "file"
+        },
+        {
+         "id": "1RMmY5-b6gccbiWW3o9_hRurNsQTSm5c8",
+         "name": "1RMmY5-b6gccbiWW3o9_hRurNsQTSm5c8",
+         "label": "Open the Arabic exercise workbook",
+         "kind": "file"
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "01.4",
+       "title": "Social posts",
+       "status": "locked",
+       "videos": [],
+       "files": [
+        {
+         "id": "1QJhpXOf3EzAHbGozeeT18I8wh7cS6sPW",
+         "name": "1QJhpXOf3EzAHbGozeeT18I8wh7cS6sPW",
+         "label": "Open the English social posts",
+         "kind": "file"
+        },
+        {
+         "id": "1BKaifDdqFzUjSCcT39v3JAB9-c_Wz1pQ",
+         "name": "1BKaifDdqFzUjSCcT39v3JAB9-c_Wz1pQ",
+         "label": "Open the Arabic social posts",
+         "kind": "file"
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      }
+     ],
+     "openCount": 1,
+     "lockedCount": 3,
+     "buildingCount": 0,
+     "videosCount": 0
+    },
+    {
+     "code": "02",
+     "title": "Manholes",
+     "state": "ready",
+     "access": "paid",
+     "intro": null,
+     "topics": [
+      {
+       "code": "02.1",
+       "title": "Step by step",
+       "status": "open",
+       "videos": [],
+       "files": [
+        {
+         "id": "16oOeNXJEVNp1ArrS7oST3cqEbXMf15mK",
+         "name": "16oOeNXJEVNp1ArrS7oST3cqEbXMf15mK",
+         "label": "Open the English step-by-step guide",
+         "kind": "file"
+        },
+        {
+         "id": "1koGRQ3KSeyPuZFb9entLfA6xLI3Spb7I",
+         "name": "1koGRQ3KSeyPuZFb9entLfA6xLI3Spb7I",
+         "label": "Open the Arabic step-by-step guide",
+         "kind": "file"
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "02.2",
+       "title": "One-page summary",
+       "status": "locked",
+       "videos": [],
+       "files": [
+        {
+         "id": "1JC8BS5IgfjvNSpBK7eoSUExwPnbK7c3k",
+         "name": "1JC8BS5IgfjvNSpBK7eoSUExwPnbK7c3k",
+         "label": "Open the English one-page summary",
+         "kind": "file"
+        },
+        {
+         "id": "1hFX4FSjCzzx7vRd--DCWxIkk7SLxZivs",
+         "name": "1hFX4FSjCzzx7vRd--DCWxIkk7SLxZivs",
+         "label": "Open the Arabic one-page summary",
+         "kind": "file"
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "02.3",
+       "title": "Exercise workbook",
+       "status": "locked",
+       "videos": [],
+       "files": [
+        {
+         "id": "1hJYvWYkLlj_p5lPsTE4kGPdCRpmwdXNX",
+         "name": "1hJYvWYkLlj_p5lPsTE4kGPdCRpmwdXNX",
+         "label": "Open the English exercise workbook",
+         "kind": "file"
+        },
+        {
+         "id": "1daYAo2W2Glh9GrokIpqb_vtreC-HEcQw",
+         "name": "1daYAo2W2Glh9GrokIpqb_vtreC-HEcQw",
+         "label": "Open the Arabic exercise workbook",
+         "kind": "file"
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "02.4",
+       "title": "Social posts",
+       "status": "locked",
+       "videos": [],
+       "files": [
+        {
+         "id": "1LXV0V80ALWXQAVNa0gIdcmpvXPEv4Fv8",
+         "name": "1LXV0V80ALWXQAVNa0gIdcmpvXPEv4Fv8",
+         "label": "Open the English social posts",
+         "kind": "file"
+        },
+        {
+         "id": "1AJ5KcX6_nARZtufZ26-OuOKfLx-uzNBt",
+         "name": "1AJ5KcX6_nARZtufZ26-OuOKfLx-uzNBt",
+         "label": "Open the Arabic social posts",
+         "kind": "file"
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      }
+     ],
+     "openCount": 1,
+     "lockedCount": 3,
+     "buildingCount": 0,
+     "videosCount": 0
+    },
+    {
+     "code": "03",
+     "title": "Not built yet",
+     "state": "production",
+     "access": "paid",
+     "intro": null,
+     "topics": [
+      {
+       "code": "03.1",
+       "title": "Chapter not built yet",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      }
+     ],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 1,
+     "videosCount": 0
+    },
+    {
+     "code": "04",
+     "title": "Not built yet",
+     "state": "production",
+     "access": "paid",
+     "intro": null,
+     "topics": [
+      {
+       "code": "04.1",
+       "title": "Chapter not built yet",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      }
+     ],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 1,
+     "videosCount": 0
+    },
+    {
+     "code": "05",
+     "title": "Not built yet",
+     "state": "production",
+     "access": "paid",
+     "intro": null,
+     "topics": [
+      {
+       "code": "05.1",
+       "title": "Chapter not built yet",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      }
+     ],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 1,
+     "videosCount": 0
+    },
+    {
+     "code": "06",
+     "title": "Outputs (OSV and BOM)",
+     "state": "ready",
+     "access": "paid",
+     "intro": null,
+     "topics": [
+      {
+       "code": "06.1",
+       "title": "Step by step",
+       "status": "open",
+       "videos": [],
+       "files": [
+        {
+         "id": "19fh-bAVfZF9Wi7bxJnHHTO34bmdUzOQn",
+         "name": "19fh-bAVfZF9Wi7bxJnHHTO34bmdUzOQn",
+         "label": "Open the English step-by-step guide",
+         "kind": "file"
+        },
+        {
+         "id": "1NJs9kUPL1Va1SATXPpJXzFnvTSRutwja",
+         "name": "1NJs9kUPL1Va1SATXPpJXzFnvTSRutwja",
+         "label": "Open the Arabic step-by-step guide",
+         "kind": "file"
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "06.2",
+       "title": "One-page summary",
+       "status": "locked",
+       "videos": [],
+       "files": [
+        {
+         "id": "1Zg-s9NwVYWAvUEUkDrTYul1X0uIzlZ92",
+         "name": "1Zg-s9NwVYWAvUEUkDrTYul1X0uIzlZ92",
+         "label": "Open the English one-page summary",
+         "kind": "file"
+        },
+        {
+         "id": "1_hdzZ39V40stpZqThObw_RfprIkJ0p7D",
+         "name": "1_hdzZ39V40stpZqThObw_RfprIkJ0p7D",
+         "label": "Open the Arabic one-page summary",
+         "kind": "file"
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "06.3",
+       "title": "Exercise workbook",
+       "status": "locked",
+       "videos": [],
+       "files": [
+        {
+         "id": "18OsYNIwR7FlqAAc4_uJvOPyt6w3VK6Vp",
+         "name": "18OsYNIwR7FlqAAc4_uJvOPyt6w3VK6Vp",
+         "label": "Open the English exercise workbook",
+         "kind": "file"
+        },
+        {
+         "id": "1o5Z0mlKZFkRWDShjZ-uQ5yGMuBnuzj4t",
+         "name": "1o5Z0mlKZFkRWDShjZ-uQ5yGMuBnuzj4t",
+         "label": "Open the Arabic exercise workbook",
+         "kind": "file"
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "06.4",
+       "title": "Social posts",
+       "status": "locked",
+       "videos": [],
+       "files": [
+        {
+         "id": "1Pd0GN2uL62R4rEwe_CWZgswfsl1xgJrT",
+         "name": "1Pd0GN2uL62R4rEwe_CWZgswfsl1xgJrT",
+         "label": "Open the English social posts",
+         "kind": "file"
+        },
+        {
+         "id": "18RCIG9VJe80MZY0MujIyr08Go_I9o0u0",
+         "name": "18RCIG9VJe80MZY0MujIyr08Go_I9o0u0",
+         "label": "Open the Arabic social posts",
+         "kind": "file"
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      }
+     ],
+     "openCount": 1,
+     "lockedCount": 3,
+     "buildingCount": 0,
+     "videosCount": 0
+    },
+    {
+     "code": "07",
+     "title": "End-to-End GPON Project",
+     "state": "ready",
+     "access": "paid",
+     "intro": null,
+     "topics": [
+      {
+       "code": "07.1",
+       "title": "Step by step",
+       "status": "open",
+       "videos": [],
+       "files": [
+        {
+         "id": "1euNDdnDYSrj7rRrfyPm69J3kcaAucFbE",
+         "name": "1euNDdnDYSrj7rRrfyPm69J3kcaAucFbE",
+         "label": "Open the English step-by-step guide",
+         "kind": "file"
+        },
+        {
+         "id": "1oJvjePXesT9zYpkZJiPCAMjvrHdnSQjB",
+         "name": "1oJvjePXesT9zYpkZJiPCAMjvrHdnSQjB",
+         "label": "Open the Arabic step-by-step guide",
+         "kind": "file"
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "07.2",
+       "title": "One-page summary",
+       "status": "locked",
+       "videos": [],
+       "files": [
+        {
+         "id": "1xY5CP3-cZ34K-agu9AirfcT-lDV9CteY",
+         "name": "1xY5CP3-cZ34K-agu9AirfcT-lDV9CteY",
+         "label": "Open the English one-page summary",
+         "kind": "file"
+        },
+        {
+         "id": "1x3W18C0KQdX_FnwD0drd8bGA9jjfFn5s",
+         "name": "1x3W18C0KQdX_FnwD0drd8bGA9jjfFn5s",
+         "label": "Open the Arabic one-page summary",
+         "kind": "file"
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "07.3",
+       "title": "Exercise workbook",
+       "status": "locked",
+       "videos": [],
+       "files": [
+        {
+         "id": "1hNle8TLd8NEkVtcPUyha-Nvs0T9sri7h",
+         "name": "1hNle8TLd8NEkVtcPUyha-Nvs0T9sri7h",
+         "label": "Open the English exercise workbook",
+         "kind": "file"
+        },
+        {
+         "id": "1_bZws_K3h1K9HljLwGRJ-j8ATljgzHL-",
+         "name": "1_bZws_K3h1K9HljLwGRJ-j8ATljgzHL-",
+         "label": "Open the Arabic exercise workbook",
+         "kind": "file"
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "07.4",
+       "title": "Social posts",
+       "status": "locked",
+       "videos": [],
+       "files": [
+        {
+         "id": "1pGtHHi9v5JYUK6GOB-PdVI0LFhxs6a8d",
+         "name": "1pGtHHi9v5JYUK6GOB-PdVI0LFhxs6a8d",
+         "label": "Open the English social posts",
+         "kind": "file"
+        },
+        {
+         "id": "1SH1IC-U0Cu1f7PlYATvBwB-xqmU8GXRn",
+         "name": "1SH1IC-U0Cu1f7PlYATvBwB-xqmU8GXRn",
+         "label": "Open the Arabic social posts",
+         "kind": "file"
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      }
+     ],
+     "openCount": 1,
+     "lockedCount": 3,
+     "buildingCount": 0,
+     "videosCount": 0
+    }
+   ],
+   "modules": []
+  },
+  {
+   "id": "autocad",
+   "title": "AutoCAD 360",
+   "hasChapters": true,
+   "measuredAt": "16 December 2026",
+   "note": "Chapter 01 is complete with its English narration and Arabic script; chapters 02 to 09 have their folders and their topic lists and nothing inside them yet. DRAW THE NETWORK, the Arabic practical companion build, runs alongside and is not counted here.",
+   "stages": [
+    {
+     "kicker": "00 · Start here",
+     "label": "Course guide and the drawing environment",
+     "desc": "What the course is, then the file you open every time",
+     "codes": [
+      "00",
+      "01"
+     ]
+    },
+    {
+     "kicker": "Module 1",
+     "label": "Drawing fundamentals",
+     "desc": "Geometry, layers and the standards that make a sheet readable",
+     "codes": [
+      "02",
+      "03",
+      "04"
+     ]
+    },
+    {
+     "kicker": "Module 2",
+     "label": "Sheets and details",
+     "desc": "Annotation, the duct layout, and the equipment details",
+     "codes": [
+      "05",
+      "06",
+      "07"
+     ]
+    },
+    {
+     "kicker": "Module 3",
+     "label": "Delivery",
+     "desc": "Splices, schedules, plotting and the build pack",
+     "codes": [
+      "08",
+      "09"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "code": "00",
+     "title": "Course Guide",
+     "state": "ready",
+     "access": "free",
+     "intro": null,
+     "topics": [
+      {
+       "code": "00.0",
+       "title": "Course syllabus",
+       "status": "open",
+       "videos": [],
+       "files": [
+        {
+         "id": "1DvutHYxk1HWM1ga3c_gj4CSujjkyGjU0",
+         "name": "AutoCAD-360-Course-Syllabus-EN.pdf",
+         "label": "Open the course syllabus",
+         "kind": "file"
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      }
+     ],
+     "openCount": 1,
+     "lockedCount": 0,
+     "buildingCount": 0,
+     "videosCount": 0
+    },
+    {
+     "code": "01",
+     "title": "The Drawing Environment",
+     "state": "ready",
+     "access": "paid",
+     "intro": null,
+     "topics": [
+      {
+       "code": "01.0",
+       "title": "01.0 Introduction to this Chapter",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1HVG2eC07ciTzMY7uZVBNxeVOpd7CUbEE",
+         "name": "AutoCAD-360-01.0-Introduction-to-this-Chapter-EN.mp4",
+         "mb": 4.0
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "01.1",
+       "title": "01.1 What a Drawing Must Carry",
+       "status": "open",
+       "videos": [
+        {
+         "id": "1wN_UvZZ98oF6DDL9QZUDHTv15Lmsu9_v",
+         "name": "AutoCAD-360-01.1-What-a-Drawing-Must-Carry-EN.mp4",
+         "mb": 5.7
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "01.2",
+       "title": "01.2 The Interface and the Drawing Space",
+       "status": "locked",
+       "videos": [
+        {
+         "id": "19DrYMMkTQi9dsfv61sDYXfD6paSzmJzG",
+         "name": "AutoCAD-360-01.2-The-Interface-and-the-Drawing-Space-EN.mp4",
+         "mb": 4.6
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "01.3",
+       "title": "01.3 Units, Coordinates and Scale",
+       "status": "locked",
+       "videos": [
+        {
+         "id": "1pqJtDwQLxFEDhSDDWXkZzjS_W1-ggw1-",
+         "name": "AutoCAD-360-01.3-Units-Coordinates-and-Scale-EN.mp4",
+         "mb": 4.4
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "01.4",
+       "title": "01.4 Quiz",
+       "status": "locked",
+       "videos": [
+        {
+         "id": "1VwUmZCeaJxeELfvJnIPHi--UZ2Ed65KZ",
+         "name": "AutoCAD-360-01.4-Quiz-EN.mp4",
+         "mb": 2.9
+        }
+       ],
+       "deck": null,
+       "quiz": true
+      }
+     ],
+     "openCount": 2,
+     "lockedCount": 3,
+     "buildingCount": 0,
+     "videosCount": 5
+    },
+    {
+     "code": "02",
+     "title": "Drawing and Editing Geometry",
+     "state": "production",
+     "access": "paid",
+     "intro": null,
+     "topics": [
+      {
+       "code": "02.0",
+       "title": "02.0 Introduction to this Chapter",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "02.1",
+       "title": "02.1 Lines, Polylines and Precise Input",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "02.2",
+       "title": "02.2 Snaps, Grips and Editing Commands",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "02.3",
+       "title": "02.3 Offset, Array and Repeat Work",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "02.4",
+       "title": "02.4 Quiz",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": true
+      }
+     ],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 5,
+     "videosCount": 0
+    },
+    {
+     "code": "03",
+     "title": "Layers and Drawing Standards",
+     "state": "production",
+     "access": "paid",
+     "intro": null,
+     "topics": [
+      {
+       "code": "03.0",
+       "title": "03.0 Introduction to this Chapter",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "03.1",
+       "title": "03.1 The Layer Model for a Telecom Sheet",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "03.2",
+       "title": "03.2 Linetypes, Lineweights and Plot Styles",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "03.3",
+       "title": "03.3 Templates and Drawing Standards",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "03.4",
+       "title": "03.4 Quiz",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": true
+      }
+     ],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 5,
+     "videosCount": 0
+    },
+    {
+     "code": "04",
+     "title": "Blocks and Symbols",
+     "state": "production",
+     "access": "paid",
+     "intro": null,
+     "topics": [
+      {
+       "code": "04.0",
+       "title": "04.0 Introduction to this Chapter",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "04.1",
+       "title": "04.1 Blocks, Attributes and Symbol Libraries",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "04.2",
+       "title": "04.2 Dynamic Blocks for Cabinets and Manholes",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "04.3",
+       "title": "04.3 Legends, Counts and Symbol Control",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "04.4",
+       "title": "04.4 Quiz",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": true
+      }
+     ],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 5,
+     "videosCount": 0
+    },
+    {
+     "code": "05",
+     "title": "Annotation and Dimensioning",
+     "state": "production",
+     "access": "paid",
+     "intro": null,
+     "topics": [
+      {
+       "code": "05.0",
+       "title": "05.0 Introduction to this Chapter",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "05.1",
+       "title": "05.1 Text, Mtext and Text Styles",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "05.2",
+       "title": "05.2 Dimensions, Datums and Tolerances",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "05.3",
+       "title": "05.3 Leaders, Tables and Callouts",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "05.4",
+       "title": "05.4 Quiz",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": true
+      }
+     ],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 5,
+     "videosCount": 0
+    },
+    {
+     "code": "06",
+     "title": "The Civil and Duct Layout Sheet",
+     "state": "production",
+     "access": "paid",
+     "intro": null,
+     "topics": [
+      {
+       "code": "06.0",
+       "title": "06.0 Introduction to this Chapter",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "06.1",
+       "title": "06.1 Route Plan Sheets and Sheet Splits",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "06.2",
+       "title": "06.2 Trench and Duct Cross-Sections",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "06.3",
+       "title": "06.3 Manhole Schedules and Chamber Details",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "06.4",
+       "title": "06.4 Quiz",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": true
+      }
+     ],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 5,
+     "videosCount": 0
+    },
+    {
+     "code": "07",
+     "title": "Cabinet, ODF and Rack Details",
+     "state": "production",
+     "access": "paid",
+     "intro": null,
+     "topics": [
+      {
+       "code": "07.0",
+       "title": "07.0 Introduction to this Chapter",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "07.1",
+       "title": "07.1 Cabinet Elevations and Internal Layout",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "07.2",
+       "title": "07.2 ODF, Patch Panel and Tray Details",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "07.3",
+       "title": "07.3 Station Room and Rack Layouts",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "07.4",
+       "title": "07.4 Quiz",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": true
+      }
+     ],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 5,
+     "videosCount": 0
+    },
+    {
+     "code": "08",
+     "title": "Splice Diagrams and Cable Schedules",
+     "state": "production",
+     "access": "paid",
+     "intro": null,
+     "topics": [
+      {
+       "code": "08.0",
+       "title": "08.0 Introduction to this Chapter",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "08.1",
+       "title": "08.1 Splice Schematics and Fibre Assignment",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "08.2",
+       "title": "08.2 Cable Schedules and Duct Occupancy",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "08.3",
+       "title": "08.3 Drawing-to-BOQ Checks",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "08.4",
+       "title": "08.4 Quiz",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": true
+      }
+     ],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 5,
+     "videosCount": 0
+    },
+    {
+     "code": "09",
+     "title": "Sheet Sets, Plotting and Handover",
+     "state": "production",
+     "access": "paid",
+     "intro": null,
+     "topics": [
+      {
+       "code": "09.0",
+       "title": "09.0 Introduction to this Chapter",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "09.1",
+       "title": "09.1 Layouts, Viewports and Title Blocks",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "09.2",
+       "title": "09.2 Plot Styles, PDF and Revision Control",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "09.3",
+       "title": "09.3 Issuing the Build Pack",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "09.4",
+       "title": "09.4 Quiz",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": true
+      }
+     ],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 5,
+     "videosCount": 0
+    }
+   ],
+   "modules": []
+  },
+  {
+   "id": "excel-network-engineers",
+   "title": "Excel for Network Engineers",
+   "hasChapters": true,
+   "measuredAt": "16 December 2026",
+   "note": "A chapter is ready when its teaching pack exists in English and Arabic with its workbooks. Chapter 01 is not built yet.",
+   "stages": [
+    {
+     "kicker": "Module 1",
+     "label": "The span list",
+     "desc": "The workbook that starts every quantity job",
+     "codes": [
+      "01",
+      "02"
+     ]
+    },
+    {
+     "kicker": "Module 2",
+     "label": "Formulas and tables",
+     "desc": "The two skills the rest of the course leans on",
+     "codes": [
+      "03",
+      "04"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "code": "01",
+     "title": "Not built yet",
+     "state": "production",
+     "access": "paid",
+     "intro": null,
+     "topics": [
+      {
+       "code": "01.1",
+       "title": "Chapter not built yet",
+       "status": "building",
+       "videos": [],
+       "deck": null,
+       "quiz": false
+      }
+     ],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 1,
+     "videosCount": 0
+    },
+    {
+     "code": "02",
+     "title": "Span List",
+     "state": "ready",
+     "access": "paid",
+     "intro": null,
+     "topics": [
+      {
+       "code": "02.1",
+       "title": "Teaching pack",
+       "status": "open",
+       "videos": [],
+       "files": [
+        {
+         "id": "1x633NTIQG0MDvWhVc6oXFUa0BHnrqM5P",
+         "name": "1x633NTIQG0MDvWhVc6oXFUa0BHnrqM5P",
+         "label": "Open the English teaching pack",
+         "kind": "file"
+        },
+        {
+         "id": "1PA75Wkp_H-epG42IwKpQgwE5M-n7fxEU",
+         "name": "1PA75Wkp_H-epG42IwKpQgwE5M-n7fxEU",
+         "label": "Open the Arabic teaching pack",
+         "kind": "file"
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "02.2",
+       "title": "Start workbook",
+       "status": "locked",
+       "videos": [],
+       "files": [
+        {
+         "id": "1eSH9ucA50Lp9euNH97_4ehecbHsVDHVL",
+         "name": "start workbook",
+         "label": "Open the start workbook",
+         "kind": "file"
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "02.3",
+       "title": "Finished workbook",
+       "status": "locked",
+       "videos": [],
+       "files": [
+        {
+         "id": "14eblVGRx0JAV8f1IsZvVIm9Kmc2vsXXM",
+         "name": "finished workbook",
+         "label": "Open the finished workbook",
+         "kind": "file"
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "02.4",
+       "title": "Screenshots",
+       "status": "locked",
+       "videos": [],
+       "files": [
+        {
+         "id": "1bz9yiqGo3KHEZsZtZ2hZmk8dWgyWs7FW",
+         "name": "screenshots folder",
+         "label": "Open the screenshots folder",
+         "kind": "folder"
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      }
+     ],
+     "openCount": 1,
+     "lockedCount": 3,
+     "buildingCount": 0,
+     "videosCount": 0
+    },
+    {
+     "code": "03",
+     "title": "Formulas",
+     "state": "ready",
+     "access": "paid",
+     "intro": null,
+     "topics": [
+      {
+       "code": "03.1",
+       "title": "Teaching pack",
+       "status": "open",
+       "videos": [],
+       "files": [
+        {
+         "id": "1VqS2ApQR8i8C5X4jwlyammk6lBBBWccf",
+         "name": "1VqS2ApQR8i8C5X4jwlyammk6lBBBWccf",
+         "label": "Open the English teaching pack",
+         "kind": "file"
+        },
+        {
+         "id": "1kwrUyQFDr4_K5D3Shr6l1Un88y94xV51",
+         "name": "1kwrUyQFDr4_K5D3Shr6l1Un88y94xV51",
+         "label": "Open the Arabic teaching pack",
+         "kind": "file"
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "03.2",
+       "title": "Finished workbook",
+       "status": "locked",
+       "videos": [],
+       "files": [
+        {
+         "id": "1GuDyrxeMe-a7X3B6ImZw4ifurQyo0fAt",
+         "name": "finished workbook",
+         "label": "Open the finished workbook",
+         "kind": "file"
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "03.3",
+       "title": "Screenshots",
+       "status": "locked",
+       "videos": [],
+       "files": [
+        {
+         "id": "11Y3wezABAfY8pnN7vgc-pC6rClP3V13Z",
+         "name": "screenshots folder",
+         "label": "Open the screenshots folder",
+         "kind": "folder"
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      }
+     ],
+     "openCount": 1,
+     "lockedCount": 2,
+     "buildingCount": 0,
+     "videosCount": 0
+    },
+    {
+     "code": "04",
+     "title": "Tables",
+     "state": "ready",
+     "access": "paid",
+     "intro": null,
+     "topics": [
+      {
+       "code": "04.1",
+       "title": "Teaching pack",
+       "status": "open",
+       "videos": [],
+       "files": [
+        {
+         "id": "1-OGF2k5W3xx8GGfXjY9_OhLSswIOHcTI",
+         "name": "1-OGF2k5W3xx8GGfXjY9_OhLSswIOHcTI",
+         "label": "Open the English teaching pack",
+         "kind": "file"
+        },
+        {
+         "id": "1MbAbRHFEC36JO3P4P1G3Ulh64zp1kOdK",
+         "name": "1MbAbRHFEC36JO3P4P1G3Ulh64zp1kOdK",
+         "label": "Open the Arabic teaching pack",
+         "kind": "file"
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "04.2",
+       "title": "Finished workbook",
+       "status": "locked",
+       "videos": [],
+       "files": [
+        {
+         "id": "16Mi6JjclRFzFPPK2NEPA-1A1SFTw4d3o",
+         "name": "finished workbook",
+         "label": "Open the finished workbook",
+         "kind": "file"
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "04.3",
+       "title": "Screenshots",
+       "status": "locked",
+       "videos": [],
+       "files": [
+        {
+         "id": "1sSZvGNJWRfskwrxn6B9I1AXKv8cADUrc",
+         "name": "screenshots folder",
+         "label": "Open the screenshots folder",
+         "kind": "folder"
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      }
+     ],
+     "openCount": 1,
+     "lockedCount": 2,
+     "buildingCount": 0,
+     "videosCount": 0
+    }
+   ],
+   "modules": []
+  },
+  {
+   "id": "data-analysis",
+   "title": "Data Analysis",
+   "hasChapters": false,
+   "measuredAt": null,
+   "stages": [],
+   "chapters": [],
+   "modules": [
+    "Excel",
+    "Power Query",
+    "Power Pivot",
+    "SQL",
+    "Python for Data Analysis",
+    "Power BI",
+    "Data Visualisation"
+   ],
+   "note": "The chapter list for this track is not set yet. What exists today is the module outline below; there are no chapter pages to open."
+  },
+  {
+   "id": "design-engineering-tools",
+   "title": "Design & Engineering Tools",
+   "hasChapters": false,
+   "measuredAt": null,
+   "stages": [],
+   "chapters": [],
+   "modules": [
+    "QGIS / GIS",
+    "AutoCAD",
+    "Google Earth",
+    "Engineering Design",
+    "Telecom Network Planning Tools"
+   ],
+   "note": "The chapter list for this track is not set yet. What exists today is the module outline below; there are no chapter pages to open."
+  },
+  {
+   "id": "project-management",
+   "title": "Project Management",
+   "hasChapters": false,
+   "measuredAt": null,
+   "stages": [],
+   "chapters": [],
+   "modules": [
+    "Project Management Fundamentals",
+    "PMP",
+    "Primavera P6",
+    "Planning & Scheduling",
+    "Project Controls",
+    "Project Management Information Systems (PMIS)"
+   ],
+   "note": "The chapter list for this track is not set yet. What exists today is the module outline below; there are no chapter pages to open."
+  }
+ ]
+}

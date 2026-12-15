@@ -30,7 +30,7 @@ const isActive = (href: string) => href === '/' ? path === '/' : path.startsWith
           {courses.map((c) => (
             <a href={url(`/courses/${c.id}/`)}>{c.title}<span class="nav__menu-sub">{c.subtitle}</span></a>
           ))}
-          <a href={url('/courses/access-360/roadmap/')}>Access 360° roadmap<span class="nav__menu-sub">The whole path on one page</span></a>
+          <a href={url('/roadmaps/')}>Roadmaps<span class="nav__menu-sub">Every track's path on one page</span></a>
         </div>
       </div>
 

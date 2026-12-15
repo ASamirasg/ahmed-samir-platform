@@ -9,14 +9,14 @@ const totalTopics = courses.reduce((s, c) => s + curriculumStats(c).nodes, 0);
 ---
 <BaseLayout
   title="Courses — learning tracks"
-  description="Five professional learning tracks: Access 360°, Core 360°, Data Analysis, Project Management, and Design & Engineering Tools. Full curricula, learning resources and enquiry."
+  description="The professional learning tracks: Access 360°, Core 360°, QGIS and FiberQ, AutoCAD 360, Excel for Network Engineers, Data Analysis, Project Management, and Design & Engineering Tools. Full curricula, learning resources and enquiry."
   path="/courses/"
 >
   <section class="page-head">
     <div class="container">
       <Breadcrumbs items={[{ label: 'Courses' }]} />
       <h1>Learning tracks</h1>
-      <p>Five tracks under one architecture. Each has a full course page: overview, audience, outcomes, prerequisites, curriculum, resources and an enquiry route.</p>
+      <p>Every track runs on one architecture. Each has a full course page: overview, audience, outcomes, prerequisites, curriculum, resources and an enquiry route.</p>
       <div class="page-head__badges">
         <span class="badge">{courses.length} tracks</span>
         <span class="badge">{totalChapters} chapters in Access 360°</span>

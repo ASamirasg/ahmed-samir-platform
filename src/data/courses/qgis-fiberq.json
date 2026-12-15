@@ -1,0 +1,198 @@
+{
+ "id": "qgis-fiberq",
+ "title": "QGIS and FiberQ",
+ "tagline": "Professional Learning Track",
+ "subtitle": "Map the network, from route to issued outputs",
+ "status": "published",
+ "order": 6,
+ "icon": "globe",
+ "curriculumStatus": "published",
+ "curriculumNote": "Chapters 00, 01, 02, 06 and 07 are built, each with its step-by-step guide, one-page summary, exercise workbook and social posts in English and Arabic. Chapters 03, 04 and 05 are not built yet; their numbers are held and they are listed as not built rather than hidden.",
+ "summary": "Fiber network mapping in QGIS with FiberQ: routes, manholes, outputs, quantities and an end-to-end GPON project, taught step by step with screenshots and a workbook for every chapter.",
+ "overview": [
+  "This track takes the map from the field to the drawing. It starts with the project setup and the data the course runs on, draws the route and the manholes that break it, then turns the map into outputs: quantities, a bill of materials and a finished end-to-end GPON project.",
+  "Every built chapter is a pack, not a slide deck: a step-by-step guide you follow with the screenshots open, a one-page summary to keep beside you, an exercise workbook to do the work in, and the social posts that go with it. English and Arabic, the same content."
+ ],
+ "audience": [
+  "Access and FTTH engineers who have to map a route and issue quantities",
+  "Designers moving from CAD-only work into GIS",
+  "Field engineers who want the map to match what is in the street"
+ ],
+ "outcomes": [
+  "Set up a QGIS project and load the data a fiber design needs",
+  "Draw a route and place manholes with the right attributes",
+  "Produce outputs a build team can work from: quantities and a bill of materials",
+  "Carry a GPON project end to end on the map"
+ ],
+ "prerequisites": [
+  "Comfort with a computer",
+  "No GIS experience required"
+ ],
+ "careers": [
+  "FTTH design engineer",
+  "GIS technician for telecom networks",
+  "Access network planner"
+ ],
+ "certifications": [],
+ "modules": [],
+ "resources": [],
+ "relatedArticles": [],
+ "curriculum": {
+  "code": "",
+  "title": "QGIS and FiberQ",
+  "children": [
+   {
+    "code": "00",
+    "title": "Course Introduction and Project Setup",
+    "children": [
+     {
+      "code": "00.1",
+      "title": "Step by step"
+     },
+     {
+      "code": "00.2",
+      "title": "One-page summary"
+     },
+     {
+      "code": "00.3",
+      "title": "Exercise workbook"
+     },
+     {
+      "code": "00.4",
+      "title": "Social posts"
+     }
+    ]
+   },
+   {
+    "code": "01",
+    "title": "Routes",
+    "children": [
+     {
+      "code": "01.1",
+      "title": "Step by step"
+     },
+     {
+      "code": "01.2",
+      "title": "One-page summary"
+     },
+     {
+      "code": "01.3",
+      "title": "Exercise workbook"
+     },
+     {
+      "code": "01.4",
+      "title": "Social posts"
+     }
+    ]
+   },
+   {
+    "code": "02",
+    "title": "Manholes",
+    "children": [
+     {
+      "code": "02.1",
+      "title": "Step by step"
+     },
+     {
+      "code": "02.2",
+      "title": "One-page summary"
+     },
+     {
+      "code": "02.3",
+      "title": "Exercise workbook"
+     },
+     {
+      "code": "02.4",
+      "title": "Social posts"
+     }
+    ]
+   },
+   {
+    "code": "03",
+    "title": "Not built yet",
+    "children": [
+     {
+      "code": "03.1",
+      "title": "Not built"
+     }
+    ]
+   },
+   {
+    "code": "04",
+    "title": "Not built yet",
+    "children": [
+     {
+      "code": "04.1",
+      "title": "Not built"
+     }
+    ]
+   },
+   {
+    "code": "05",
+    "title": "Not built yet",
+    "children": [
+     {
+      "code": "05.1",
+      "title": "Not built"
+     }
+    ]
+   },
+   {
+    "code": "06",
+    "title": "Outputs (OSV and BOM)",
+    "children": [
+     {
+      "code": "06.1",
+      "title": "Step by step"
+     },
+     {
+      "code": "06.2",
+      "title": "One-page summary"
+     },
+     {
+      "code": "06.3",
+      "title": "Exercise workbook"
+     },
+     {
+      "code": "06.4",
+      "title": "Social posts"
+     }
+    ]
+   },
+   {
+    "code": "07",
+    "title": "End-to-End GPON Project",
+    "children": [
+     {
+      "code": "07.1",
+      "title": "Step by step"
+     },
+     {
+      "code": "07.2",
+      "title": "One-page summary"
+     },
+     {
+      "code": "07.3",
+      "title": "Exercise workbook"
+     },
+     {
+      "code": "07.4",
+      "title": "Social posts"
+     }
+    ]
+   }
+  ]
+ },
+ "delivery": {
+  "confirmed": false,
+  "duration": "",
+  "language": "Arabic and English",
+  "method": "Delivered on Google Drive: the written pack for each chapter in English and Arabic.",
+  "practical": "",
+  "support": "",
+  "prerequisitesNote": "No previous experience is required. The course starts from the beginning.",
+  "audienceNote": "",
+  "notes": "Teaching language and delivery method are listed above. Duration and student support are available on request.",
+  "channel": "Google Drive package"
+ }
+}

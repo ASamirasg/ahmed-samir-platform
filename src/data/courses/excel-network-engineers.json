@@ -1,0 +1,133 @@
+{
+ "id": "excel-network-engineers",
+ "title": "Excel for Network Engineers",
+ "tagline": "Professional Learning Track",
+ "subtitle": "The workbook that carries the quantities",
+ "status": "published",
+ "order": 8,
+ "icon": "data",
+ "curriculumStatus": "published",
+ "curriculumNote": "Chapters 02, 03 and 04 are built: each has its teaching pack in English and Arabic, a start workbook, a finished workbook and the screenshots. Chapter 01 is not built yet and is listed as not built rather than hidden.",
+ "summary": "Excel built around access network work: the span list, the formulas that survive a real BOQ, and the tables that turn a drawing into quantities, with a workbook for every chapter.",
+ "overview": [
+  "This is Excel taught on the work an access engineer actually does. The span list first, because every quantity job starts there, then the formulas that have to keep working when the design changes, then the tables that hold a bill of quantities together.",
+  "Each built chapter is a pack: a teaching pack in English and Arabic, a start workbook, the finished workbook and the screenshots of each step."
+ ],
+ "audience": [
+  "Access and FTTx engineers who build quantities and BOQs",
+  "Planning engineers who inherit someone else's spreadsheet",
+  "Engineers who want a workbook they can defend line by line"
+ ],
+ "outcomes": [
+  "Build a span list that a design team can read and check",
+  "Write formulas that hold when rows and zones change",
+  "Structure tables so quantities and prices stay tied to the drawing"
+ ],
+ "prerequisites": [
+  "Comfort with a computer",
+  "No Excel experience required"
+ ],
+ "careers": [
+  "Access network planning engineer",
+  "BOQ and quantity engineer",
+  "Project controls engineer"
+ ],
+ "certifications": [],
+ "modules": [],
+ "resources": [],
+ "relatedArticles": [],
+ "curriculum": {
+  "code": "",
+  "title": "Excel for Network Engineers",
+  "children": [
+   {
+    "code": "01",
+    "title": "Not built yet",
+    "children": [
+     {
+      "code": "01.1",
+      "title": "Not built"
+     }
+    ]
+   },
+   {
+    "code": "02",
+    "title": "Span List",
+    "children": [
+     {
+      "code": "02.1",
+      "title": "Teaching pack"
+     },
+     {
+      "code": "02.2",
+      "title": "Start workbook"
+     },
+     {
+      "code": "02.3",
+      "title": "Finished workbook"
+     },
+     {
+      "code": "02.4",
+      "title": "Screenshots"
+     }
+    ]
+   },
+   {
+    "code": "03",
+    "title": "Formulas",
+    "children": [
+     {
+      "code": "03.1",
+      "title": "Teaching pack"
+     },
+     {
+      "code": "03.2",
+      "title": "Start workbook"
+     },
+     {
+      "code": "03.3",
+      "title": "Finished workbook"
+     },
+     {
+      "code": "03.4",
+      "title": "Screenshots"
+     }
+    ]
+   },
+   {
+    "code": "04",
+    "title": "Tables",
+    "children": [
+     {
+      "code": "04.1",
+      "title": "Teaching pack"
+     },
+     {
+      "code": "04.2",
+      "title": "Start workbook"
+     },
+     {
+      "code": "04.3",
+      "title": "Finished workbook"
+     },
+     {
+      "code": "04.4",
+      "title": "Screenshots"
+     }
+    ]
+   }
+  ]
+ },
+ "delivery": {
+  "confirmed": false,
+  "duration": "",
+  "language": "Arabic and English",
+  "method": "Delivered on Google Drive: the written pack for each chapter in English and Arabic.",
+  "practical": "",
+  "support": "",
+  "prerequisitesNote": "No previous experience is required. The course starts from the beginning.",
+  "audienceNote": "",
+  "notes": "Teaching language and delivery method are listed above. Duration and student support are available on request.",
+  "channel": "Google Drive package"
+ }
+}

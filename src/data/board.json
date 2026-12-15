@@ -20,11 +20,179 @@
    "withVideo": 135,
    "chapters": [
     {
+     "num": "00",
+     "name": "Course Guide",
+     "topics": [
+      {
+       "name": "00.1 Course Introduction",
+       "parts": 1
+      },
+      {
+       "name": "00.10 Career Opportunities and Certification",
+       "parts": 1
+      },
+      {
+       "name": "00.2 Engineer Requirements",
+       "parts": 1
+      },
+      {
+       "name": "00.3 Access Certification",
+       "parts": 1
+      },
+      {
+       "name": "00.4 Course Objectives",
+       "parts": 1
+      },
+      {
+       "name": "00.5 What You Will Learn",
+       "parts": 1
+      },
+      {
+       "name": "00.6 Course Logical Structure",
+       "parts": 1
+      },
+      {
+       "name": "00.7 Learning Approaches",
+       "parts": 1
+      },
+      {
+       "name": "00.8 The Design Toolset",
+       "parts": 1
+      },
+      {
+       "name": "00.9 OSP Practical Work",
+       "parts": 1
+      }
+     ],
+     "total": 10,
+     "withVideo": 10
+    },
+    {
+     "num": "01",
+     "name": "Access Network Evolution and Application",
+     "topics": [
+      {
+       "name": "01.0 Introduction to this Chapter",
+       "parts": 1
+      },
+      {
+       "name": "01.1 Overview and Evolution of Access Network",
+       "parts": 1
+      },
+      {
+       "name": "01.2 PON Technology Features and Typical Application",
+       "parts": 1
+      },
+      {
+       "name": "01.3 Data Encapsulation Process for PON Network",
+       "parts": 1
+      },
+      {
+       "name": "01.4 Quiz",
+       "parts": 1
+      }
+     ],
+     "total": 5,
+     "withVideo": 5
+    },
+    {
+     "num": "02",
+     "name": "Network Communication Basics",
+     "topics": [
+      {
+       "name": "02.0 Introduction to this Chapter",
+       "parts": 2
+      },
+      {
+       "name": "02.1 Overview of Data Communication",
+       "parts": 1
+      },
+      {
+       "name": "02.2 Ethernet Overview",
+       "parts": 1
+      },
+      {
+       "name": "02.3 TCP/IP Protocol Stack",
+       "parts": 1
+      },
+      {
+       "name": "02.4 Quiz",
+       "parts": 1
+      }
+     ],
+     "total": 5,
+     "withVideo": 5
+    },
+    {
+     "num": "03",
+     "name": "VLAN Technology Principles",
+     "topics": [
+      {
+       "name": "03.0 Introduction to this Chapter",
+       "parts": 2
+      },
+      {
+       "name": "03.1 VLAN Overview",
+       "parts": 1
+      },
+      {
+       "name": "03.2 VLAN Configuration and Implementation",
+       "parts": 1
+      },
+      {
+       "name": "03.3 VLAN Routing",
+       "parts": 1
+      },
+      {
+       "name": "03.4 Features of VLAN in the Access Network",
+       "parts": 1
+      },
+      {
+       "name": "03.5 Quiz",
+       "parts": 1
+      }
+     ],
+     "total": 6,
+     "withVideo": 6
+    },
+    {
+     "num": "04",
+     "name": "Routing Basics",
+     "topics": [
+      {
+       "name": "04.0 Introduction to this Chapter",
+       "parts": 2
+      },
+      {
+       "name": "04.1 Routing Protocols Basics",
+       "parts": 1
+      },
+      {
+       "name": "04.2 Static Route Introduction",
+       "parts": 1
+      },
+      {
+       "name": "04.3 VLAN Routing",
+       "parts": 1
+      },
+      {
+       "name": "04.4 Quiz",
+       "parts": 1
+      }
+     ],
+     "total": 5,
+     "withVideo": 5
+    },
+    {
      "num": "05",
      "name": "PON Network Overview",
      "topics": [
       {
-       "name": "05.3 QUIZ",
+       "name": "05.0 Introduction to this Chapter",
+       "parts": 2
+      },
+      {
+       "name": "05.1 PON Network Overview",
        "parts": 1
       },
       {
@@ -32,439 +200,75 @@
        "parts": 1
       },
       {
-       "name": "05.1 PON Network Overview",
+       "name": "05.3 QUIZ",
        "parts": 1
-      },
+      }
+     ],
+     "total": 4,
+     "withVideo": 4
+    },
+    {
+     "num": "06",
+     "name": "GPON Principles",
+     "topics": [
       {
-       "name": "05.0 Introduction to this Chapter",
+       "name": "06.0 Introduction to this Chapter",
        "parts": 2
-      }
-     ],
-     "total": 4,
-     "withVideo": 4
-    },
-    {
-     "num": "13",
-     "name": "VLAN and Service Flow of the Access Network",
-     "topics": [
+      },
       {
-       "name": "13.4 Quiz",
+       "name": "06.1 GPON Network Architecture",
        "parts": 1
       },
       {
-       "name": "13.2 Service Flow",
+       "name": "06.2 GPON Protocol Analysis",
        "parts": 1
       },
       {
-       "name": "13.3 Layer 2 Interoperation",
+       "name": "06.3 Key GPON Technologies",
        "parts": 1
       },
       {
-       "name": "13.1 Access Network VLAN",
+       "name": "06.4 Management and Service Provisioning Modes of the GPON System",
        "parts": 1
       },
       {
-       "name": "13.0 Introduction to this Chapter",
+       "name": "06.5 GPON Networking Protection",
+       "parts": 1
+      },
+      {
+       "name": "06.6 Quiz",
        "parts": 1
       }
      ],
-     "total": 5,
-     "withVideo": 5
+     "total": 7,
+     "withVideo": 7
     },
     {
-     "num": "21",
-     "name": "Practical OSP Work",
+     "num": "07",
+     "name": "XG(S)-PON Principles",
      "topics": [
       {
-       "name": "21.8 Quiz",
-       "parts": 1
-      },
-      {
-       "name": "21.7 As-built and Handover",
-       "parts": 1
-      },
-      {
-       "name": "21.6 OTDR Testing and Handover",
-       "parts": 1
-      },
-      {
-       "name": "21.5 Splicing and Closures",
-       "parts": 1
-      },
-      {
-       "name": "21.4 Pulling and Blowing Cable",
-       "parts": 1
-      },
-      {
-       "name": "21.3 Manholes and Handholes",
-       "parts": 1
-      },
-      {
-       "name": "21.2 Duct and Microduct",
-       "parts": 1
-      },
-      {
-       "name": "21.1 Route Survey",
-       "parts": 1
-      },
-      {
-       "name": "21.0 Introduction to this Chapter",
-       "parts": 1
-      }
-     ],
-     "total": 9,
-     "withVideo": 9
-    },
-    {
-     "num": "20",
-     "name": "Quantity Calculation and BOQ",
-     "topics": [
-      {
-       "name": "20.7 Quiz",
-       "parts": 1
-      },
-      {
-       "name": "20.6 The BOQ in the Project",
-       "parts": 1
-      },
-      {
-       "name": "20.5 Checking the Numbers",
-       "parts": 1
-      },
-      {
-       "name": "20.4 Pricing the BOQ",
-       "parts": 1
-      },
-      {
-       "name": "20.3 Excel for the BOQ",
-       "parts": 1
-      },
-      {
-       "name": "20.2 The BOQ Sheet",
-       "parts": 1
-      },
-      {
-       "name": "20.1 From Drawing to Quantities",
-       "parts": 1
-      },
-      {
-       "name": "20.0 Introduction to this Chapter",
-       "parts": 1
-      }
-     ],
-     "total": 8,
-     "withVideo": 8
-    },
-    {
-     "num": "19",
-     "name": "FTTH Network Design",
-     "topics": [
-      {
-       "name": "19.8 Quiz",
-       "parts": 1
-      },
-      {
-       "name": "19.7 Design Review and Release to Build",
-       "parts": 1
-      },
-      {
-       "name": "19.6 AutoCAD: The Design Sheet",
-       "parts": 1
-      },
-      {
-       "name": "19.5 Google Earth: Checking the Route",
-       "parts": 1
-      },
-      {
-       "name": "19.4 QGIS: Spatial Design",
-       "parts": 1
-      },
-      {
-       "name": "19.3 The Toolset as One Chain",
-       "parts": 1
-      },
-      {
-       "name": "19.2 Design Inputs and Rules",
-       "parts": 1
-      },
-      {
-       "name": "19.1 What a Design Must Deliver",
-       "parts": 1
-      },
-      {
-       "name": "19.0 Introduction to this Chapter",
-       "parts": 1
-      }
-     ],
-     "total": 9,
-     "withVideo": 9
-    },
-    {
-     "num": "18",
-     "name": "NMS Basics",
-     "topics": [
-      {
-       "name": "18.6 Cloud-Based Access Management Platform",
-       "parts": 1
-      },
-      {
-       "name": "18.5 Element Management System",
-       "parts": 1
-      },
-      {
-       "name": "18.4 Integrated Access Management Platform",
-       "parts": 1
-      },
-      {
-       "name": "18.3 Overview of the Access Network Management System",
-       "parts": 1
-      },
-      {
-       "name": "18.7 Quiz",
-       "parts": 1
-      },
-      {
-       "name": "18.2 SNMP",
-       "parts": 1
-      },
-      {
-       "name": "18.1 NMS Architecture",
-       "parts": 1
-      },
-      {
-       "name": "18.0 Introduction to this Chapter",
-       "parts": 1
-      }
-     ],
-     "total": 8,
-     "withVideo": 8
-    },
-    {
-     "num": "17",
-     "name": "ODN Engineering and Maintenance",
-     "topics": [
-      {
-       "name": "17.5 Quiz",
-       "parts": 1
-      },
-      {
-       "name": "17.4 ODN Operation and Maintenance",
-       "parts": 1
-      },
-      {
-       "name": "17.3 ODN Test and Acceptance",
-       "parts": 1
-      },
-      {
-       "name": "17.2 ODN Engineering Implementation",
-       "parts": 1
-      },
-      {
-       "name": "17.1 ODN Components",
-       "parts": 1
-      },
-      {
-       "name": "17.0 Introduction to this Chapter",
-       "parts": 1
-      }
-     ],
-     "total": 6,
-     "withVideo": 6
-    },
-    {
-     "num": "16",
-     "name": "GPON Data Service Configuration",
-     "topics": [
-      {
-       "name": "16.4 Quiz",
-       "parts": 1
-      },
-      {
-       "name": "16.3 Data Service Maintenance",
-       "parts": 1
-      },
-      {
-       "name": "16.2 Typical Scenarios and Configurations of Data Services",
-       "parts": 1
-      },
-      {
-       "name": "16.1 Introduction to Data Services",
-       "parts": 1
-      },
-      {
-       "name": "16.0 Introduction to this Chapter",
-       "parts": 1
-      }
-     ],
-     "total": 5,
-     "withVideo": 5
-    },
-    {
-     "num": "15",
-     "name": "GPON ONU Basic Operations",
-     "topics": [
-      {
-       "name": "15.4 ONU Maintenance and Query",
-       "parts": 1
-      },
-      {
-       "name": "15.5 Quiz",
-       "parts": 1
-      },
-      {
-       "name": "15.3 ONU Service Deployment Example",
-       "parts": 1
-      },
-      {
-       "name": "15.2 Process of adding an ONU",
-       "parts": 1
-      },
-      {
-       "name": "15.1 ONU Profile Types",
-       "parts": 1
-      },
-      {
-       "name": "15.0 Introduction to this Chapter",
-       "parts": 1
-      }
-     ],
-     "total": 6,
-     "withVideo": 6
-    },
-    {
-     "num": "14",
-     "name": "GPON OLT Basic Operation",
-     "topics": [
-      {
-       "name": "14.5 Quiz",
-       "parts": 1
-      },
-      {
-       "name": "14.4 Management Environment Configuration",
-       "parts": 1
-      },
-      {
-       "name": "14.3 Basic System Operation",
-       "parts": 1
-      },
-      {
-       "name": "14.1 Device Connection",
-       "parts": 1
-      },
-      {
-       "name": "14.2 Introduction to Command Line Features",
-       "parts": 1
-      },
-      {
-       "name": "14.0 Introduction to this Chapter",
-       "parts": 1
-      }
-     ],
-     "total": 6,
-     "withVideo": 6
-    },
-    {
-     "num": "12",
-     "name": "ONU Service Interface",
-     "topics": [
-      {
-       "name": "12.3 Quiz",
-       "parts": 1
-      },
-      {
-       "name": "12.2 ONU Interface Description",
-       "parts": 1
-      },
-      {
-       "name": "12.1 Overview of ONU Deployment Scenarios and Interface Types",
-       "parts": 1
-      },
-      {
-       "name": "12.0 Introduction to this Chapter",
-       "parts": 1
-      }
-     ],
-     "total": 4,
-     "withVideo": 4
-    },
-    {
-     "num": "11",
-     "name": "DHCP Principles",
-     "topics": [
-      {
-       "name": "11.4 Quiz",
-       "parts": 1
-      },
-      {
-       "name": "11.2 DHCP Relay Principles",
-       "parts": 1
-      },
-      {
-       "name": "11.3 DHCP Networking Application",
-       "parts": 1
-      },
-      {
-       "name": "11.1 Basic DHCP Principles",
-       "parts": 1
-      },
-      {
-       "name": "11.0 Introduction to this Chapter",
-       "parts": 1
-      }
-     ],
-     "total": 5,
-     "withVideo": 5
-    },
-    {
-     "num": "10",
-     "name": "PPP and PPPoE",
-     "topics": [
-      {
-       "name": "10.3 Quiz",
-       "parts": 1
-      },
-      {
-       "name": "10.2 PPPoE Protocol",
-       "parts": 1
-      },
-      {
-       "name": "10.1 PPP Protocol",
-       "parts": 1
-      },
-      {
-       "name": "10.0 Introduction to this Chapter",
-       "parts": 1
-      }
-     ],
-     "total": 4,
-     "withVideo": 4
-    },
-    {
-     "num": "09",
-     "name": "Vectoring and G.fast Principles",
-     "topics": [
-      {
-       "name": "09.5 Quiz",
-       "parts": 1
+       "name": "07.0 Introduction to this Chapter",
+       "parts": 2
       },
       {
-       "name": "09.4 Vectoring and G.fast Service Configuration",
+       "name": "07.1 System Overview",
        "parts": 1
       },
       {
-       "name": "09.3 G.fast Principle and Application",
+       "name": "07.2 XG(S)-PON Technical Principles",
        "parts": 1
       },
       {
-       "name": "09.2 Vectoring Principle and Application",
+       "name": "07.3 XG(S)-PON Typical Networking",
        "parts": 1
       },
       {
-       "name": "09.1 xDSL Development",
+       "name": "07.4 Evolution from GPON to XG(S)-PON",
        "parts": 1
       },
       {
-       "name": "09.0 Introduction to This Chapter",
+       "name": "07.5 Quiz",
        "parts": 1
       }
      ],
@@ -476,15 +280,11 @@
      "name": "xDSL Principles and Applications",
      "topics": [
       {
-       "name": "08.5 Quiz",
-       "parts": 1
+       "name": "08.0 Introduction to this Chapter",
+       "parts": 3
       },
       {
-       "name": "08.4 GPON MxU HSI Service Configuration",
-       "parts": 1
-      },
-      {
-       "name": "08.3 Introduction to the VDSL/VDSL2 Technology",
+       "name": "08.1 xDSL Technology Overview",
        "parts": 1
       },
       {
@@ -492,248 +292,448 @@
        "parts": 1
       },
       {
-       "name": "08.1 xDSL Technology Overview",
+       "name": "08.3 Introduction to the VDSL/VDSL2 Technology",
        "parts": 1
       },
       {
-       "name": "08.0 Introduction to this Chapter",
-       "parts": 3
+       "name": "08.4 GPON MxU HSI Service Configuration",
+       "parts": 1
+      },
+      {
+       "name": "08.5 Quiz",
+       "parts": 1
       }
      ],
      "total": 6,
      "withVideo": 6
     },
     {
-     "num": "00",
-     "name": "Course Guide",
+     "num": "09",
+     "name": "Vectoring and G.fast Principles",
      "topics": [
       {
-       "name": "00.3 Access Certification",
+       "name": "09.0 Introduction to This Chapter",
        "parts": 1
       },
       {
-       "name": "00.10 Career Opportunities and Certification",
+       "name": "09.1 xDSL Development",
        "parts": 1
       },
       {
-       "name": "00.9 OSP Practical Work",
+       "name": "09.2 Vectoring Principle and Application",
        "parts": 1
       },
       {
-       "name": "00.8 The Design Toolset",
+       "name": "09.3 G.fast Principle and Application",
        "parts": 1
       },
       {
-       "name": "00.2 Engineer Requirements",
+       "name": "09.4 Vectoring and G.fast Service Configuration",
        "parts": 1
       },
       {
-       "name": "00.7 Learning Approaches",
+       "name": "09.5 Quiz",
        "parts": 1
-      },
-      {
-       "name": "00.6 Course Logical Structure",
-       "parts": 1
-      },
-      {
-       "name": "00.5 What You Will Learn",
-       "parts": 1
-      },
-      {
-       "name": "00.4 Course Objectives",
-       "parts": 1
-      },
-      {
-       "name": "00.1 Course Introduction",
-       "parts": 1
-      }
-     ],
-     "total": 10,
-     "withVideo": 10
-    },
-    {
-     "num": "07",
-     "name": "XG(S)-PON Principles",
-     "topics": [
-      {
-       "name": "07.5 Quiz",
-       "parts": 1
-      },
-      {
-       "name": "07.4 Evolution from GPON to XG(S)-PON",
-       "parts": 1
-      },
-      {
-       "name": "07.3 XG(S)-PON Typical Networking",
-       "parts": 1
-      },
-      {
-       "name": "07.2 XG(S)-PON Technical Principles",
-       "parts": 1
-      },
-      {
-       "name": "07.1 System Overview",
-       "parts": 1
-      },
-      {
-       "name": "07.0 Introduction to this Chapter",
-       "parts": 2
       }
      ],
      "total": 6,
      "withVideo": 6
     },
     {
-     "num": "06",
-     "name": "GPON Principles",
+     "num": "10",
+     "name": "PPP and PPPoE",
      "topics": [
       {
-       "name": "06.6 Quiz",
+       "name": "10.0 Introduction to this Chapter",
        "parts": 1
       },
       {
-       "name": "06.5 GPON Networking Protection",
+       "name": "10.1 PPP Protocol",
        "parts": 1
       },
       {
-       "name": "06.4 Management and Service Provisioning Modes of the GPON System",
+       "name": "10.2 PPPoE Protocol",
        "parts": 1
       },
       {
-       "name": "06.3 Key GPON Technologies",
+       "name": "10.3 Quiz",
        "parts": 1
-      },
-      {
-       "name": "06.2 GPON Protocol Analysis",
-       "parts": 1
-      },
-      {
-       "name": "06.1 GPON Network Architecture",
-       "parts": 1
-      },
-      {
-       "name": "06.0 Introduction to this Chapter",
-       "parts": 2
       }
      ],
-     "total": 7,
-     "withVideo": 7
+     "total": 4,
+     "withVideo": 4
     },
     {
-     "num": "04",
-     "name": "Routing Basics",
+     "num": "11",
+     "name": "DHCP Principles",
      "topics": [
       {
-       "name": "04.4 Quiz",
+       "name": "11.0 Introduction to this Chapter",
        "parts": 1
       },
       {
-       "name": "04.3 VLAN Routing",
+       "name": "11.1 Basic DHCP Principles",
        "parts": 1
       },
       {
-       "name": "04.2 Static Route Introduction",
+       "name": "11.2 DHCP Relay Principles",
        "parts": 1
       },
       {
-       "name": "04.1 Routing Protocols Basics",
+       "name": "11.3 DHCP Networking Application",
        "parts": 1
       },
       {
-       "name": "04.0 Introduction to this Chapter",
-       "parts": 2
+       "name": "11.4 Quiz",
+       "parts": 1
       }
      ],
      "total": 5,
      "withVideo": 5
     },
     {
-     "num": "03",
-     "name": "VLAN Technology Principles",
+     "num": "12",
+     "name": "ONU Service Interface",
      "topics": [
       {
-       "name": "03.4 Features of VLAN in the Access Network",
+       "name": "12.0 Introduction to this Chapter",
        "parts": 1
       },
       {
-       "name": "03.2 VLAN Configuration and Implementation",
+       "name": "12.1 Overview of ONU Deployment Scenarios and Interface Types",
        "parts": 1
       },
       {
-       "name": "03.5 Quiz",
+       "name": "12.2 ONU Interface Description",
        "parts": 1
       },
       {
-       "name": "03.3 VLAN Routing",
+       "name": "12.3 Quiz",
+       "parts": 1
+      }
+     ],
+     "total": 4,
+     "withVideo": 4
+    },
+    {
+     "num": "13",
+     "name": "VLAN and Service Flow of the Access Network",
+     "topics": [
+      {
+       "name": "13.0 Introduction to this Chapter",
        "parts": 1
       },
       {
-       "name": "03.1 VLAN Overview",
+       "name": "13.1 Access Network VLAN",
        "parts": 1
       },
       {
-       "name": "03.0 Introduction to this Chapter",
-       "parts": 2
+       "name": "13.2 Service Flow",
+       "parts": 1
+      },
+      {
+       "name": "13.3 Layer 2 Interoperation",
+       "parts": 1
+      },
+      {
+       "name": "13.4 Quiz",
+       "parts": 1
+      }
+     ],
+     "total": 5,
+     "withVideo": 5
+    },
+    {
+     "num": "14",
+     "name": "GPON OLT Basic Operation",
+     "topics": [
+      {
+       "name": "14.0 Introduction to this Chapter",
+       "parts": 1
+      },
+      {
+       "name": "14.1 Device Connection",
+       "parts": 1
+      },
+      {
+       "name": "14.2 Introduction to Command Line Features",
+       "parts": 1
+      },
+      {
+       "name": "14.3 Basic System Operation",
+       "parts": 1
+      },
+      {
+       "name": "14.4 Management Environment Configuration",
+       "parts": 1
+      },
+      {
+       "name": "14.5 Quiz",
+       "parts": 1
       }
      ],
      "total": 6,
      "withVideo": 6
     },
     {
-     "num": "02",
-     "name": "Network Communication Basics",
+     "num": "15",
+     "name": "GPON ONU Basic Operations",
      "topics": [
       {
-       "name": "02.2 Ethernet Overview",
+       "name": "15.0 Introduction to this Chapter",
        "parts": 1
       },
       {
-       "name": "02.4 Quiz",
+       "name": "15.1 ONU Profile Types",
        "parts": 1
       },
       {
-       "name": "02.3 TCP/IP Protocol Stack",
+       "name": "15.2 Process of adding an ONU",
        "parts": 1
       },
       {
-       "name": "02.1 Overview of Data Communication",
+       "name": "15.3 ONU Service Deployment Example",
        "parts": 1
       },
       {
-       "name": "02.0 Introduction to this Chapter",
-       "parts": 2
+       "name": "15.4 ONU Maintenance and Query",
+       "parts": 1
+      },
+      {
+       "name": "15.5 Quiz",
+       "parts": 1
+      }
+     ],
+     "total": 6,
+     "withVideo": 6
+    },
+    {
+     "num": "16",
+     "name": "GPON Data Service Configuration",
+     "topics": [
+      {
+       "name": "16.0 Introduction to this Chapter",
+       "parts": 1
+      },
+      {
+       "name": "16.1 Introduction to Data Services",
+       "parts": 1
+      },
+      {
+       "name": "16.2 Typical Scenarios and Configurations of Data Services",
+       "parts": 1
+      },
+      {
+       "name": "16.3 Data Service Maintenance",
+       "parts": 1
+      },
+      {
+       "name": "16.4 Quiz",
+       "parts": 1
       }
      ],
      "total": 5,
      "withVideo": 5
     },
     {
-     "num": "01",
-     "name": "Access Network Evolution and Application",
+     "num": "17",
+     "name": "ODN Engineering and Maintenance",
      "topics": [
       {
-       "name": "01.4 Quiz",
+       "name": "17.0 Introduction to this Chapter",
        "parts": 1
       },
       {
-       "name": "01.0 Introduction to this Chapter",
+       "name": "17.1 ODN Components",
        "parts": 1
       },
       {
-       "name": "01.3 Data Encapsulation Process for PON Network",
+       "name": "17.2 ODN Engineering Implementation",
        "parts": 1
       },
       {
-       "name": "01.2 PON Technology Features and Typical Application",
+       "name": "17.3 ODN Test and Acceptance",
        "parts": 1
       },
       {
-       "name": "01.1 Overview and Evolution of Access Network",
+       "name": "17.4 ODN Operation and Maintenance",
+       "parts": 1
+      },
+      {
+       "name": "17.5 Quiz",
        "parts": 1
       }
      ],
-     "total": 5,
-     "withVideo": 5
+     "total": 6,
+     "withVideo": 6
+    },
+    {
+     "num": "18",
+     "name": "NMS Basics",
+     "topics": [
+      {
+       "name": "18.0 Introduction to this Chapter",
+       "parts": 1
+      },
+      {
+       "name": "18.1 NMS Architecture",
+       "parts": 1
+      },
+      {
+       "name": "18.2 SNMP",
+       "parts": 1
+      },
+      {
+       "name": "18.3 Overview of the Access Network Management System",
+       "parts": 1
+      },
+      {
+       "name": "18.4 Integrated Access Management Platform",
+       "parts": 1
+      },
+      {
+       "name": "18.5 Element Management System",
+       "parts": 1
+      },
+      {
+       "name": "18.6 Cloud-Based Access Management Platform",
+       "parts": 1
+      },
+      {
+       "name": "18.7 Quiz",
+       "parts": 1
+      }
+     ],
+     "total": 8,
+     "withVideo": 8
+    },
+    {
+     "num": "19",
+     "name": "FTTH Network Design",
+     "topics": [
+      {
+       "name": "19.0 Introduction to this Chapter",
+       "parts": 1
+      },
+      {
+       "name": "19.1 What a Design Must Deliver",
+       "parts": 1
+      },
+      {
+       "name": "19.2 Design Inputs and Rules",
+       "parts": 1
+      },
+      {
+       "name": "19.3 The Toolset as One Chain",
+       "parts": 1
+      },
+      {
+       "name": "19.4 QGIS: Spatial Design",
+       "parts": 1
+      },
+      {
+       "name": "19.5 Google Earth: Checking the Route",
+       "parts": 1
+      },
+      {
+       "name": "19.6 AutoCAD: The Design Sheet",
+       "parts": 1
+      },
+      {
+       "name": "19.7 Design Review and Release to Build",
+       "parts": 1
+      },
+      {
+       "name": "19.8 Quiz",
+       "parts": 1
+      }
+     ],
+     "total": 9,
+     "withVideo": 9
+    },
+    {
+     "num": "20",
+     "name": "Quantity Calculation and BOQ",
+     "topics": [
+      {
+       "name": "20.0 Introduction to this Chapter",
+       "parts": 1
+      },
+      {
+       "name": "20.1 From Drawing to Quantities",
+       "parts": 1
+      },
+      {
+       "name": "20.2 The BOQ Sheet",
+       "parts": 1
+      },
+      {
+       "name": "20.3 Excel for the BOQ",
+       "parts": 1
+      },
+      {
+       "name": "20.4 Pricing the BOQ",
+       "parts": 1
+      },
+      {
+       "name": "20.5 Checking the Numbers",
+       "parts": 1
+      },
+      {
+       "name": "20.6 The BOQ in the Project",
+       "parts": 1
+      },
+      {
+       "name": "20.7 Quiz",
+       "parts": 1
+      }
+     ],
+     "total": 8,
+     "withVideo": 8
+    },
+    {
+     "num": "21",
+     "name": "Practical OSP Work",
+     "topics": [
+      {
+       "name": "21.0 Introduction to this Chapter",
+       "parts": 1
+      },
+      {
+       "name": "21.1 Route Survey",
+       "parts": 1
+      },
+      {
+       "name": "21.2 Duct and Microduct",
+       "parts": 1
+      },
+      {
+       "name": "21.3 Manholes and Handholes",
+       "parts": 1
+      },
+      {
+       "name": "21.4 Pulling and Blowing Cable",
+       "parts": 1
+      },
+      {
+       "name": "21.5 Splicing and Closures",
+       "parts": 1
+      },
+      {
+       "name": "21.6 OTDR Testing and Handover",
+       "parts": 1
+      },
+      {
+       "name": "21.7 As-built and Handover",
+       "parts": 1
+      },
+      {
+       "name": "21.8 Quiz",
+       "parts": 1
+      }
+     ],
+     "total": 9,
+     "withVideo": 9
     }
    ]
   },
@@ -745,293 +745,9 @@
    "withVideo": 0,
    "chapters": [
     {
-     "num": "10",
-     "name": "Practical Track: Field Practice",
-     "topics": [
-      {
-       "name": "10.2 Primavera P6 Project Controls for a CO-to-CO Build",
-       "parts": 0
-      },
-      {
-       "name": "10.1 CO-to-CO Connectivity",
-       "parts": 0
-      }
-     ],
-     "total": 2,
-     "withVideo": 0
-    },
-    {
-     "num": "07",
-     "name": "Next-Generation WDM Equipment Networking",
-     "topics": [
-      {
-       "name": "07.3 Basic Networking Elements",
-       "parts": 0
-      },
-      {
-       "name": "07.2 Site Types",
-       "parts": 0
-      },
-      {
-       "name": "07.1 Network Layers and System Architecture",
-       "parts": 0
-      }
-     ],
-     "total": 3,
-     "withVideo": 0
-    },
-    {
-     "num": "08",
-     "name": "OTN Protocol",
-     "topics": [
-      {
-       "name": "08.8 Application of OTN Overheads",
-       "parts": 0
-      },
-      {
-       "name": "08.7 OTN Alarms and Performance Events",
-       "parts": 0
-      },
-      {
-       "name": "08.6 OTN Trail Layers and Maintenance Signals",
-       "parts": 0
-      },
-      {
-       "name": "08.5 Evolution to Liquid OTN",
-       "parts": 0
-      },
-      {
-       "name": "08.4 Frame Structure and Meaning of OTN Electrical-Layer Overheads",
-       "parts": 0
-      },
-      {
-       "name": "08.3 OTN Frame Structure",
-       "parts": 0
-      },
-      {
-       "name": "08.1 OTN Overview",
-       "parts": 0
-      },
-      {
-       "name": "08.2 OTN Interface Structures and Multiplexing and Mapping Principles",
-       "parts": 0
-      }
-     ],
-     "total": 8,
-     "withVideo": 0
-    },
-    {
-     "num": "05",
-     "name": "Introduction to Ethernet Principles",
-     "topics": [
-      {
-       "name": "05.3 Ethernet Service Parameters",
-       "parts": 0
-      },
-      {
-       "name": "05.2 Ethernet Services",
-       "parts": 0
-      },
-      {
-       "name": "05.1 Ethernet Principles",
-       "parts": 0
-      }
-     ],
-     "total": 3,
-     "withVideo": 0
-    },
-    {
-     "num": "06",
-     "name": "WDM Principles",
-     "topics": [
-      {
-       "name": "06.4 WDM Technical Specifications",
-       "parts": 0
-      },
-      {
-       "name": "06.3 Key Technologies of WDM",
-       "parts": 0
-      },
-      {
-       "name": "06.2 WDM Transmission Media",
-       "parts": 0
-      },
-      {
-       "name": "06.1 System Overview",
-       "parts": 0
-      }
-     ],
-     "total": 4,
-     "withVideo": 0
-    },
-    {
-     "num": "09",
-     "name": "Transmission Network Protection Principles",
-     "topics": [
-      {
-       "name": "09.3 Network-Level Protection",
-       "parts": 0
-      },
-      {
-       "name": "09.1 Basic Concepts",
-       "parts": 0
-      },
-      {
-       "name": "09.2 Device-Level Protection",
-       "parts": 0
-      }
-     ],
-     "total": 3,
-     "withVideo": 0
-    },
-    {
-     "num": "04",
-     "name": "Introduction to the Network Management System (NCE-T)",
-     "topics": [
-      {
-       "name": "04.5 U2000 Commissioning and Maintenance Operations",
-       "parts": 0
-      },
-      {
-       "name": "04.4 U2000 System Overview",
-       "parts": 0
-      },
-      {
-       "name": "04.3 Key Features",
-       "parts": 0
-      },
-      {
-       "name": "04.2 Basic Functions",
-       "parts": 0
-      },
-      {
-       "name": "04.1 System Architecture",
-       "parts": 0
-      }
-     ],
-     "total": 5,
-     "withVideo": 0
-    },
-    {
-     "num": "02",
-     "name": "SDH Principles",
-     "topics": [
-      {
-       "name": "02.6 PCM Technology",
-       "parts": 0
-      },
-      {
-       "name": "02.5 Application of SDH Trail Layers and Overheads",
-       "parts": 0
-      },
-      {
-       "name": "02.4 Logical Functional Modules",
-       "parts": 0
-      },
-      {
-       "name": "02.1 SDH Overview",
-       "parts": 0
-      },
-      {
-       "name": "02.2 SDH Frame Structure and Multiplexing Procedure",
-       "parts": 0
-      }
-     ],
-     "total": 5,
-     "withVideo": 0
-    },
-    {
-     "num": "03",
-     "name": "Transmission Network Products",
-     "topics": [
-      {
-       "name": "03.11 The Rack, From Zero",
-       "parts": 0
-      },
-      {
-       "name": "03.0 Introduction to this Chapter",
-       "parts": 0
-      },
-      {
-       "name": "03.9 Auxiliary Unit",
-       "parts": 0
-      },
-      {
-       "name": "03.8 SCC, Cross-Connect and Timing Unit",
-       "parts": 0
-      },
-      {
-       "name": "03.10 Common NE Types and Device Functions",
-       "parts": 0
-      },
-      {
-       "name": "03.4 MSTP Product Series and Positioning",
-       "parts": 0
-      },
-      {
-       "name": "03.6 SDH Unit",
-       "parts": 0
-      },
-      {
-       "name": "03.5 Cabinets, Subracks and Chassis",
-       "parts": 0
-      },
-      {
-       "name": "03.7 PDH and EOS Unit",
-       "parts": 0
-      },
-      {
-       "name": "03.2 Cabinets and Subracks",
-       "parts": 0
-      },
-      {
-       "name": "03.1 Product Overview",
-       "parts": 0
-      }
-     ],
-     "total": 11,
-     "withVideo": 0
-    },
-    {
-     "num": "01",
-     "name": "Transmission Network Overview",
-     "topics": [
-      {
-       "name": "01.3 Transmission Network Solutions",
-       "parts": 0
-      },
-      {
-       "name": "01.2 Transmission Network Technologies",
-       "parts": 0
-      },
-      {
-       "name": "01.1 Basic Concepts of Transmission Networks",
-       "parts": 0
-      }
-     ],
-     "total": 3,
-     "withVideo": 0
-    },
-    {
      "num": "00",
      "name": "Course Guide",
      "topics": [
-      {
-       "name": "00.8 Exam Preparation and Practice Bank",
-       "parts": 0
-      },
-      {
-       "name": "00.7 Full Course Syllabus",
-       "parts": 0
-      },
-      {
-       "name": "00.6 Roles and Career Path",
-       "parts": 0
-      },
-      {
-       "name": "00.5 Tools, Equipment and Lab",
-       "parts": 0
-      },
       {
        "name": "00.1 Welcome and Course Introduction",
        "parts": 0
@@ -1047,9 +763,293 @@
       {
        "name": "00.4 Course Structure and Study Path",
        "parts": 0
+      },
+      {
+       "name": "00.5 Tools, Equipment and Lab",
+       "parts": 0
+      },
+      {
+       "name": "00.6 Roles and Career Path",
+       "parts": 0
+      },
+      {
+       "name": "00.7 Full Course Syllabus",
+       "parts": 0
+      },
+      {
+       "name": "00.8 Exam Preparation and Practice Bank",
+       "parts": 0
       }
      ],
      "total": 8,
+     "withVideo": 0
+    },
+    {
+     "num": "01",
+     "name": "Transmission Network Overview",
+     "topics": [
+      {
+       "name": "01.1 Basic Concepts of Transmission Networks",
+       "parts": 0
+      },
+      {
+       "name": "01.2 Transmission Network Technologies",
+       "parts": 0
+      },
+      {
+       "name": "01.3 Transmission Network Solutions",
+       "parts": 0
+      }
+     ],
+     "total": 3,
+     "withVideo": 0
+    },
+    {
+     "num": "02",
+     "name": "SDH Principles",
+     "topics": [
+      {
+       "name": "02.1 SDH Overview",
+       "parts": 0
+      },
+      {
+       "name": "02.2 SDH Frame Structure and Multiplexing Procedure",
+       "parts": 0
+      },
+      {
+       "name": "02.4 Logical Functional Modules",
+       "parts": 0
+      },
+      {
+       "name": "02.5 Application of SDH Trail Layers and Overheads",
+       "parts": 0
+      },
+      {
+       "name": "02.6 PCM Technology",
+       "parts": 0
+      }
+     ],
+     "total": 5,
+     "withVideo": 0
+    },
+    {
+     "num": "03",
+     "name": "Transmission Network Products",
+     "topics": [
+      {
+       "name": "03.0 Introduction to this Chapter",
+       "parts": 0
+      },
+      {
+       "name": "03.1 Product Overview",
+       "parts": 0
+      },
+      {
+       "name": "03.10 Common NE Types and Device Functions",
+       "parts": 0
+      },
+      {
+       "name": "03.11 The Rack, From Zero",
+       "parts": 0
+      },
+      {
+       "name": "03.2 Cabinets and Subracks",
+       "parts": 0
+      },
+      {
+       "name": "03.4 MSTP Product Series and Positioning",
+       "parts": 0
+      },
+      {
+       "name": "03.5 Cabinets, Subracks and Chassis",
+       "parts": 0
+      },
+      {
+       "name": "03.6 SDH Unit",
+       "parts": 0
+      },
+      {
+       "name": "03.7 PDH and EOS Unit",
+       "parts": 0
+      },
+      {
+       "name": "03.8 SCC, Cross-Connect and Timing Unit",
+       "parts": 0
+      },
+      {
+       "name": "03.9 Auxiliary Unit",
+       "parts": 0
+      }
+     ],
+     "total": 11,
+     "withVideo": 0
+    },
+    {
+     "num": "04",
+     "name": "Introduction to the Network Management System (NCE-T)",
+     "topics": [
+      {
+       "name": "04.1 System Architecture",
+       "parts": 0
+      },
+      {
+       "name": "04.2 Basic Functions",
+       "parts": 0
+      },
+      {
+       "name": "04.3 Key Features",
+       "parts": 0
+      },
+      {
+       "name": "04.4 U2000 System Overview",
+       "parts": 0
+      },
+      {
+       "name": "04.5 U2000 Commissioning and Maintenance Operations",
+       "parts": 0
+      }
+     ],
+     "total": 5,
+     "withVideo": 0
+    },
+    {
+     "num": "05",
+     "name": "Introduction to Ethernet Principles",
+     "topics": [
+      {
+       "name": "05.1 Ethernet Principles",
+       "parts": 0
+      },
+      {
+       "name": "05.2 Ethernet Services",
+       "parts": 0
+      },
+      {
+       "name": "05.3 Ethernet Service Parameters",
+       "parts": 0
+      }
+     ],
+     "total": 3,
+     "withVideo": 0
+    },
+    {
+     "num": "06",
+     "name": "WDM Principles",
+     "topics": [
+      {
+       "name": "06.1 System Overview",
+       "parts": 0
+      },
+      {
+       "name": "06.2 WDM Transmission Media",
+       "parts": 0
+      },
+      {
+       "name": "06.3 Key Technologies of WDM",
+       "parts": 0
+      },
+      {
+       "name": "06.4 WDM Technical Specifications",
+       "parts": 0
+      }
+     ],
+     "total": 4,
+     "withVideo": 0
+    },
+    {
+     "num": "07",
+     "name": "Next-Generation WDM Equipment Networking",
+     "topics": [
+      {
+       "name": "07.1 Network Layers and System Architecture",
+       "parts": 0
+      },
+      {
+       "name": "07.2 Site Types",
+       "parts": 0
+      },
+      {
+       "name": "07.3 Basic Networking Elements",
+       "parts": 0
+      }
+     ],
+     "total": 3,
+     "withVideo": 0
+    },
+    {
+     "num": "08",
+     "name": "OTN Protocol",
+     "topics": [
+      {
+       "name": "08.1 OTN Overview",
+       "parts": 0
+      },
+      {
+       "name": "08.2 OTN Interface Structures and Multiplexing and Mapping Principles",
+       "parts": 0
+      },
+      {
+       "name": "08.3 OTN Frame Structure",
+       "parts": 0
+      },
+      {
+       "name": "08.4 Frame Structure and Meaning of OTN Electrical-Layer Overheads",
+       "parts": 0
+      },
+      {
+       "name": "08.5 Evolution to Liquid OTN",
+       "parts": 0
+      },
+      {
+       "name": "08.6 OTN Trail Layers and Maintenance Signals",
+       "parts": 0
+      },
+      {
+       "name": "08.7 OTN Alarms and Performance Events",
+       "parts": 0
+      },
+      {
+       "name": "08.8 Application of OTN Overheads",
+       "parts": 0
+      }
+     ],
+     "total": 8,
+     "withVideo": 0
+    },
+    {
+     "num": "09",
+     "name": "Transmission Network Protection Principles",
+     "topics": [
+      {
+       "name": "09.1 Basic Concepts",
+       "parts": 0
+      },
+      {
+       "name": "09.2 Device-Level Protection",
+       "parts": 0
+      },
+      {
+       "name": "09.3 Network-Level Protection",
+       "parts": 0
+      }
+     ],
+     "total": 3,
+     "withVideo": 0
+    },
+    {
+     "num": "10",
+     "name": "Practical Track: Field Practice",
+     "topics": [
+      {
+       "name": "10.1 CO-to-CO Connectivity",
+       "parts": 0
+      },
+      {
+       "name": "10.2 Primavera P6 Project Controls for a CO-to-CO Build",
+       "parts": 0
+      }
+     ],
+     "total": 2,
      "withVideo": 0
     }
    ]

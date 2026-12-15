@@ -21,6 +21,7 @@ export function getStaticPaths() {
 
 const { track } = Astro.props;
 const totals = trackTotals(track);
+const firstReady = track.chapters.find((c) => c.state === 'ready');
 const stages = track.stages.map((s) => ({ ...s, items: stageChapters(track, s) }));
 const message = `Hello Ahmed, I would like access to the ${track.title} material.`;
 
@@ -72,8 +73,8 @@ const jsonLd = {
         )}
       </div>
       <div class="btn-row" style="margin-top:1.3rem">
-        {track.hasChapters && (
-          <a class="btn btn--light" href={url(chapterPath(track.id, track.chapters[0].code))}>Start with chapter {track.chapters[0].code}</a>
+        {firstReady && (
+          <a class="btn btn--light" href={url(chapterPath(track.id, firstReady.code))}>Start with chapter {firstReady.code}</a>
         )}
         <WhatsAppButton message={message} label="Ask about this track" class="btn btn--outline-light" />
       </div>

@@ -38,6 +38,7 @@ const year = new Date().getFullYear();
           {configuredSocial.filter((l) => l.id !== 'whatsapp').map((l) => (
             <li><a href={l.url} rel={l.url.startsWith('http') ? 'noopener noreferrer' : undefined} target={l.url.startsWith('http') ? '_blank' : undefined}>{l.label}</a></li>
           ))}
+          <li><a href={url('/links/')}>All links in one place</a></li>
           <li><a href={url('/contact/')}>Course enquiries</a></li>
           <li><a href={url('/about/')}>About</a></li>
         </ul>

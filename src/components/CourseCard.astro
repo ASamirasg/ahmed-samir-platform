@@ -2,8 +2,8 @@
 import Icon from './Icon.astro';
 import { curriculumStats, type Course } from '../lib/content';
 import { url } from '../lib/url';
-interface Props { course: Course }
-const { course } = Astro.props;
+interface Props { course: Course; showMeta?: boolean }
+const { course, showMeta = true } = Astro.props;
 const stats = curriculumStats(course);
 const meta = course.curriculumStatus === 'published'
   ? `${stats.chapters} chapters · ${stats.nodes} topics`
@@ -16,5 +16,5 @@ const meta = course.curriculumStatus === 'published'
   <span class="card__meta">{course.tagline}</span>
   <h3>{course.title}</h3>
   <p>{course.summary}</p>
-  <span class="card__foot">{meta} <span class="card__arrow" aria-hidden="true">→</span></span>
+  <span class="card__foot">{showMeta ? meta : 'Open the track'} <span class="card__arrow" aria-hidden="true">→</span></span>
 </a>

@@ -5,18 +5,10 @@ import MapVisual from '../components/MapVisual.astro';
 import CourseCard from '../components/CourseCard.astro';
 import ArticleCard from '../components/ArticleCard.astro';
 import CTABand from '../components/CTABand.astro';
-import { courses, site, resources, publishedArticles, curriculumStats, getCourse } from '../lib/content';
+import { courses, site, resources, publishedArticles } from '../lib/content';
 import { url, absoluteUrl } from '../lib/url';
 
 const articles = (await publishedArticles()).slice(0, 3);
-const access = getCourse('access-360');
-const stats = access ? curriculumStats(access) : { chapters: 0, nodes: 0, topics: 0 };
-const trackLine = (id: string, fallback: string) => {
-  const c = courses.find((x) => x.id === id);
-  if (!c) return fallback;
-  const s = curriculumStats(c);
-  return s.chapters > 0 ? `${s.chapters} chapters · ${s.nodes} topics` : `${c.modules?.length ?? 0} modules`;
-};
 const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
@@ -58,20 +50,15 @@ const jsonLd = {
       <div>
         <p class="hero__kicker">Ahmed Samir · Telecommunications engineering</p>
         <h1>Engineering courses built from the field</h1>
-        <p class="hero__sub">Five learning tracks: access networks, core networks, data analysis, project management, and the design tools that hold a build together.</p>
+        <p class="hero__sub">Learning tracks in access networks, core networks, data analysis, project management, and the design tools that hold a build together.</p>
         <p class="hero__intro">{site.intro}</p>
         <div class="btn-row hero__cta">
-          <a class="btn btn--primary" href={url('/courses/')}>Explore the five tracks</a>
+          <a class="btn btn--primary" href={url('/courses/')}>Explore the learning tracks</a>
           <a class="btn btn--outline-light" href={url('/contact/')}>Ask about a course</a>
         </div>
         <p class="hero__link">
-          <a href={url('/courses/access-360/')}>See the Access 360° curriculum — {stats.chapters} chapters, {stats.nodes} topics →</a>
+          <a href={url('/courses/access-360/')}>See the Access 360° curriculum →</a>
         </p>
-        <div class="hero__stats">
-          <div class="hero__stat"><b>{courses.length}</b><span>Learning tracks</span></div>
-          <div class="hero__stat"><b>{stats.chapters}</b><span>Access 360° chapters</span></div>
-          <div class="hero__stat"><b>{stats.nodes}</b><span>Topics &amp; sub-topics</span></div>
-        </div>
       </div>
       <div class="hero__visual"><MapVisual /></div>
     </div>
@@ -80,9 +67,9 @@ const jsonLd = {
   <section class="section section--tight">
     <div class="container">
       <div class="section-head reveal">
-        <p class="eyebrow">The five tracks</p>
+        <p class="eyebrow">The learning tracks</p>
         <h2>Pick the track you are here for</h2>
-        <p>Each track is a full learning pathway with its own curriculum, practical work and enquiry route. Access 360° is the deepest of the five.</p>
+        <p>Each track is a full learning pathway with its own curriculum, practical work and enquiry route. Access 360° is the deepest of them.</p>
       </div>
       <ul class="track-strip">
         {courses.map((c, i) => (
@@ -91,7 +78,6 @@ const jsonLd = {
               <span class="track-strip__num">{String(i + 1).padStart(2, '0')}</span>
               <span class="track-strip__body">
                 <span class="track-strip__title">{c.title}</span>
-                <span class="track-strip__meta">{trackLine(c.id, 'Outline on request')}</span>
                 <span class="track-strip__sub">{c.subtitle}</span>
               </span>
               <span class="track-strip__arrow" aria-hidden="true">→</span>
@@ -134,11 +120,11 @@ const jsonLd = {
     <div class="container">
       <div class="section-head reveal">
         <p class="eyebrow">Learning tracks</p>
-        <h2>Five tracks, one architecture</h2>
+        <h2>One architecture, every track</h2>
         <p>Each track has a full course page: overview, how it runs, audience, outcomes, certification path, sample lesson, labs, projects, assessments and the complete curriculum.</p>
       </div>
       <div class="grid grid--3">
-        {courses.map((course) => <CourseCard course={course} />)}
+        {courses.map((course) => <CourseCard course={course} showMeta={false} />)}
       </div>
       <div class="btn-row" style="margin-top:1.8rem">
         <a class="btn btn--ghost" href={url('/courses/')}>Compare all tracks →</a>

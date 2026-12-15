@@ -26,7 +26,7 @@ const isActive = (href: string) => href === '/' ? path === '/' : path.startsWith
           Courses <span class="nav__caret" aria-hidden="true"></span>
         </button>
         <div class="nav__menu" id="menu-courses">
-          <a href={url('/courses/')}>All learning tracks <span class="nav__menu-sub">Five tracks, one architecture</span></a>
+          <a href={url('/courses/')}>All learning tracks <span class="nav__menu-sub">Every track, one architecture</span></a>
           {courses.map((c) => (
             <a href={url(`/courses/${c.id}/`)}>{c.title}<span class="nav__menu-sub">{c.subtitle}</span></a>
           ))}

@@ -1,44 +1,14 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { url } from '../lib/url';
 import data from '../data/board.json';
 
 const { meta, tracks } = data;
 const t = meta.totals;
-
-type Topic = (typeof tracks)[number]['chapters'][number]['topics'][number];
-
-const order = [
-  'Record the video from the finished script',
-  'Write the English script',
-  'Add the drawing layer',
-  'Fill the empty folders',
-];
-
-const queue = order
-  .map((act) => {
-    const rows = tracks.flatMap((tr) => tr.chapters.flatMap((c) => c.topics)).filter((x: Topic) => x.act === act);
-    const yours = rows.filter((x: Topic) => x.owner === 'Ahmed').length;
-    const ours = rows.filter((x: Topic) => x.owner !== 'Ahmed').length;
-    return { act, n: rows.length, yours, ours };
-  })
-  .filter((r) => r.n > 0);
-
-const ownerLabel = (r: { yours: number; ours: number }) =>
-  r.ours === 0 ? 'yours' : r.yours === 0 ? 'ours' : `${r.yours} yours, ${r.ours} ours`;
-
-const chapterStats = (c: (typeof tracks)[number]['chapters'][number]) => ({
-  topics: c.topics.length,
-  video: c.topics.filter((x: Topic) => x.video === 'video').length,
-  script: c.topics.filter((x: Topic) => x.video === 'script').length,
-  drawn: c.topics.filter((x: Topic) => x.drawing === 'drawn').length,
-  blank: c.topics.filter((x: Topic) => x.nfiles === 0).length,
-});
+const pct = (n: number, d: number) => (d === 0 ? 0 : Math.round((n / d) * 100));
 ---
-
 <BaseLayout
   title="Production board — Access 360 and Core 360"
-  description="Where the Access 360 and Core 360 work actually stands, measured from the course folders in Google Drive."
+  description="Where the Access 360 and Core 360 work stands, counted from the course folders in Google Drive, with the date it was measured."
   path="/board"
   noindex={true}
 >
@@ -47,247 +17,139 @@ const chapterStats = (c: (typeof tracks)[number]['chapters'][number]) => ({
       <p class="eyebrow">Production board · measured {meta.measuredAt}</p>
       <h1>Where the Access and Core work actually stands</h1>
       <p class="pb-lead">
-        Every chapter and topic of Access 360 and Core 360, read from the course folders in Drive. The video column comes
-        first because it is the measure that matters: the English explanation video is how you learn the material, so it
-        is the one thing that counts as taught.
+        Every chapter and topic of Access 360 and Core 360, counted by opening each topic folder in Drive and looking in its
+        recording folder. The video is the measure that matters: the English explanation video is how the material is
+        taught, so a topic counts as taught when its video exists.
       </p>
       <div class="pb-tiles">
-        <div class="pb-tile pb-tile--accent"><b>{t.video}</b><span>finished explanation videos, out of {t.topics} topics</span></div>
-        <div class="pb-tile"><b>{t.script}</b><span>topics with a script and no video</span></div>
-        <div class="pb-tile pb-tile--warn"><b>{t.none}</b><span>topics with no video and no script</span></div>
-        <div class="pb-tile"><b>{t.drawn}</b><span>topics with a drawing layer</span></div>
-        <div class="pb-tile"><b>{t.blank}</b><span>blank topics: folders only, no files</span></div>
+        <div class="pb-tile pb-tile--accent"><b>{t.videos}</b><span>recorded videos</span></div>
+        <div class="pb-tile"><b>{t.withVideo}</b><span>topics with a video, of {t.topics}</span></div>
+        <div class="pb-tile pb-tile--warn"><b>{t.withoutVideo}</b><span>topics with no video yet</span></div>
+        <div class="pb-tile"><b>{t.chaptersComplete}</b><span>chapters complete, of {t.chapters}</span></div>
       </div>
-    </div>
-  </section>
-
-  <section class="pb-section">
-    <div class="container">
-      <h2>Read this first</h2>
-      <div class="card pb-card">
-        <ul class="pb-list">
-          <li>
-            <b>Access 360: {meta.tracks.Access.video} videos across {meta.tracks.Access.topics} topics.</b> They sit in the course
-            guide and the chapter intros: chapters 02 to 08 have one video each (the chapter introduction), chapters 09 to 21
-            have none. {meta.tracks.Access.blank} Access topics hold no files at all: the 81 topics of chapters 09 to 21 have
-            their folders built and nothing inside, and 33 topics in chapters 01 to 08 are still empty.
-          </li>
-          <li>
-            <b>Core 360: no video anywhere.</b> All {meta.tracks.Core.script} of its {meta.tracks.Core.topics} topics have the full
-            written package (deck, PDF, Word, notes, drawings in places) and a finished recording script. Nothing has been
-            recorded.
-          </li>
-          <li>
-            <b>The drawing layer is the thin one.</b> {t.drawn} topics have a .drawio drawing ({meta.tracks.Access.drawn} in Access,
-            {meta.tracks.Core.drawn} in Core). A further 7 Core topics have exported images but no editable drawing file.
-            Everything else is text and slides only.
-          </li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section class="pb-section">
-    <div class="container">
-      <h2>What is next, and who does it</h2>
-      <div class="card pb-card">
-        <ul class="pb-queue">
-          {queue.map((r) => (
-            <li><b>{r.n}</b><span>{r.act}</span><em>{ownerLabel(r)}</em></li>
-          ))}
-        </ul>
-        <p class="pb-note">
-          Counts exclude the {t.blank} blank topics, which need a package built from zero before any of this applies. Owner
-          follows your rule: you edit Access 02–07 yourself, we build the rest.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <section class="pb-section">
-    <div class="container">
-      <h2>Waiting on you</h2>
-      <div class="card pb-card">
-        <ul class="pb-list">
-          <li>
-            <b>Access chapters 02–07 (6 chapters, 33 topics).</b> You said you edit these yourself. Until you do, their rows
-            below show your name as the owner.
-          </li>
-          <li>
-            <b>Three stray folders to keep or delete.</b> "Access chapter scaffold (empty)" still holds topic folders 05.4,
-            05.5 and 04.5 with no item folders inside. They duplicate topics that exist in the real chapters. Tell me which
-            and I will remove them.
-          </li>
-        </ul>
-      </div>
+      <p class="pb-stamp">
+        Measured {meta.measuredAt}. {meta.source} If a number here looks wrong, open the folders and count: that is how
+        this page is made, and the date above says how old it is.
+      </p>
     </div>
   </section>
 
   {tracks.map((track) => (
-    <section class="pb-section">
+    <section class="section pb-section">
       <div class="container">
-        <h2>{track.name} — {track.chapters.length} chapters, {meta.tracks[track.id].topics} topics</h2>
-        {track.chapters.map((c) => {
-          const s = chapterStats(c);
-          return (
-            <details class="pb-ch">
+        <div class="pb-track-head">
+          <div>
+            <p class="eyebrow">{track.id}</p>
+            <h2>{track.name}</h2>
+          </div>
+          <div class="pb-track-stats">
+            <span><b>{track.withVideo}</b> of {track.topics} topics recorded</span>
+            <span><b>{track.videos}</b> video files</span>
+            <span><b>{track.chapters.filter((c) => c.withVideo === c.total).length}</b> of {track.chapters.length} chapters complete</span>
+          </div>
+        </div>
+
+        <div class="pb-bar" aria-hidden="true">
+          <span style={`width:${pct(track.withVideo, track.topics)}%`}></span>
+        </div>
+
+        <div class="pb-chapters">
+          {track.chapters.map((c) => (
+            <details class="pb-chapter" open={c.withVideo < c.total}>
               <summary>
-                <b>{c.name}</b>
-                <span class="pb-ch-meta">{s.topics} topics · {s.video} video · {s.drawn} drawn · {s.blank} blank</span>
-                {s.topics === 0 ? (
-                  <span class="badge">no numbered topics</span>
-                ) : s.blank === s.topics ? (
-                  <span class="badge badge--soon">skeleton: no files</span>
-                ) : s.video ? (
-                  <span class="badge badge--purple">{s.video} video</span>
-                ) : s.script ? (
-                  <span class="badge">{s.script} scripts · no video</span>
-                ) : (
-                  <span class="badge">no video</span>
-                )}
+                <span class="pb-ch-num">{c.num}</span>
+                <span class="pb-ch-name">{c.name}</span>
+                <span class={`pb-ch-count ${c.withVideo === c.total ? 'pb-ch-count--done' : ''}`}>
+                  {c.withVideo} / {c.total}
+                </span>
               </summary>
-              <div class="pb-ch-body">
-                {c.topics.length === 0 ? (
-                  <p class="pb-note">This folder holds chapter-level files only. Nothing to track per topic yet.</p>
-                ) : (
-                  <table class="pb-table">
-                    <thead>
-                      <tr>
-                        <th>Topic</th><th>Video</th><th>Drawing</th><th>Item folders</th><th>Next action</th><th>Owner</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {c.topics.map((x: Topic) => (
-                        <tr>
-                          <td class="pb-topic">{x.name}</td>
-                          <td>
-                            {x.video === 'video' ? <span class="pb-pill pb-pill--ok">Video</span> : x.video === 'script' ? <span class="pb-pill pb-pill--mid">Script only</span> : <span class="pb-pill">Nothing</span>}
-                            {x.video === 'video' && <i>{x.nvideos} file{x.nvideos > 1 ? 's' : ''}</i>}
-                          </td>
-                          <td>
-                            {x.drawing === 'drawn' ? <span class="pb-pill pb-pill--ok">Drawn</span> : x.drawing === 'image-only' ? <span class="pb-pill pb-pill--mid">Images only</span> : <span class="pb-pill">Text only</span>}
-                            {x.drawing === 'drawn' && <i>{x.ndrawio} .drawio</i>}
-                          </td>
-                          <td>
-                            {x.empty.length === 0 ? (
-                              <span class="pb-ok">11/11 hold files</span>
-                            ) : (
-                              <>
-                                <span class="pb-warn">{x.empty.length} empty</span>
-                                <i>{x.empty.slice(0, 3).join(', ')}{x.empty.length > 3 ? ` +${x.empty.length - 3}` : ''}</i>
-                              </>
-                            )}
-                          </td>
-                          <td class="pb-act">{x.act}</td>
-                          <td><span class={x.owner === 'Ahmed' ? 'pb-who pb-who--you' : 'pb-who'}>{x.owner}</span></td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                )}
-              </div>
+              <ul class="pb-topics">
+                {c.topics.map((topic) => (
+                  <li class={topic.parts > 0 ? 'pb-topic' : 'pb-topic pb-topic--none'}>
+                    <span class="pb-topic-name">{topic.name}</span>
+                    <span class="pb-topic-state">
+                      {topic.parts > 0
+                        ? `${topic.parts} ${topic.parts === 1 ? 'video' : 'videos'}`
+                        : 'no video'}
+                    </span>
+                  </li>
+                ))}
+              </ul>
             </details>
-          );
-        })}
+          ))}
+        </div>
       </div>
     </section>
   ))}
-
-  <section class="pb-section">
-    <div class="container">
-      <h2>How this was measured</h2>
-      <div class="card pb-card">
-        <ul class="pb-list">
-          <li>
-            Every folder under both tracks was listed in Drive on {meta.measuredAt}: {meta.folders.toLocaleString('en-GB')} folders.
-            A topic is a numbered topic folder (for example 01.1) inside a chapter; the eleven item folders are the standard
-            package (Mindmap, PPTX, PDF, Interactive HTML, Word, Draw.io, Obsidian Notes, Notepad, Social Media, 99 Material,
-            100 Recording).
-          </li>
-          <li><b>Video</b> means a video file exists anywhere inside the topic's folders. <b>Script only</b> means a recording script exists and no video does. <b>Nothing</b> means neither.</li>
-          <li><b>Drawn</b> means an editable .drawio file exists in the topic. <b>Images only</b> means exported images with no .drawio. <b>Text only</b> means neither.</li>
-          <li><b>Empty</b> counts an item folder with no files at any depth inside it; a folder that does not exist counts as empty too.</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section class="pb-section pb-last">
-    <div class="container">
-      <h2>What this board cannot tell you</h2>
-      <div class="card pb-card">
-        <ul class="pb-list">
-          <li>Whether a video is final or a draft. Several topics hold two or three versions of the same video, and Drive does not say which one you approved.</li>
-          <li>Whether a script has been read, corrected or recorded in your own voice. The Arabic recording folders exist and are empty, but a recording could live outside Drive.</li>
-          <li>How good any of it is. This is a count of what exists, not a review of the teaching.</li>
-          <li>Work in progress outside Drive: a topic being built right now shows as empty until its first file lands.</li>
-        </ul>
-      </div>
-      <p class="pb-note pb-foot">
-        Built from the Access 360 and Core 360 folders in Google Drive, {meta.measuredAt}. Counts are exact for that moment;
-        nothing here is estimated. <a href={url('/courses/')}>All learning tracks</a>
-      </p>
-    </div>
-  </section>
 </BaseLayout>
 
 <style>
-  .pb-head { padding-bottom: 0.5rem; }
-  .pb-lead { max-width: 68ch; color: var(--muted); font-size: 1.02rem; }
-  .pb-tiles { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.75rem; margin: 1.5rem 0 0.5rem; }
-  .pb-tile { background: var(--navy-900); color: #fff; border-radius: var(--radius-sm); padding: 0.9rem 1rem; }
-  .pb-tile b { display: block; font-family: var(--font-display); font-size: 1.85rem; line-height: 1; font-weight: 800; }
-  .pb-tile span { display: block; margin-top: 0.4rem; font-size: 0.74rem; line-height: 1.35; color: #b9c3dd; }
-  .pb-tile--accent b { color: var(--purple-400); }
-  .pb-tile--warn b { color: #ff9f7a; }
-  .pb-section { padding: 1.4rem 0 0.2rem; }
-  .pb-last { padding-bottom: 3rem; }
-  .pb-card { padding: 1.1rem 1.25rem; }
-  .pb-list { margin: 0; padding-left: 1.1rem; }
-  .pb-list li { margin-bottom: 0.6rem; font-size: 0.97rem; }
-  .pb-list li:last-child { margin-bottom: 0; }
-  .pb-queue { list-style: none; margin: 0; padding: 0; }
-  .pb-queue li { display: grid; grid-template-columns: 3.2em 1fr auto; align-items: baseline; gap: 0.75rem; padding: 0.7rem 0; border-bottom: 1px solid var(--line); }
-  .pb-queue li:last-child { border-bottom: 0; }
-  .pb-queue b { font-family: var(--font-display); font-size: 1.3rem; font-weight: 800; color: var(--navy-900); text-align: right; line-height: 1; }
-  .pb-queue span { font-size: 0.97rem; }
-  .pb-queue em { font-style: normal; font-size: 0.76rem; font-weight: 700; color: var(--purple-600); white-space: nowrap; text-transform: lowercase; }
-  .pb-note { font-size: 0.83rem; color: var(--muted); margin: 0.85rem 0 0; }
-  .pb-foot { margin-top: 1rem; }
-  .pb-ch { border: 1px solid var(--line); border-radius: var(--radius-sm); margin: 0 0 0.6rem; background: #fff; overflow: hidden; }
-  .pb-ch summary { cursor: pointer; padding: 0.8rem 1rem; display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; list-style: none; }
-  .pb-ch summary::-webkit-details-marker { display: none; }
-  .pb-ch summary b { font-family: var(--font-display); font-size: 0.98rem; }
-  .pb-ch-meta { font-size: 0.76rem; color: var(--muted); }
-  .pb-ch summary .badge { margin-left: auto; }
-  .pb-ch-body { border-top: 1px solid var(--line); padding: 0.3rem 0.9rem 0.9rem; overflow-x: auto; }
-  .pb-table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
-  .pb-table th { text-align: left; font-size: 0.7rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); padding: 0.5rem 0.5rem; border-bottom: 1px solid var(--line); }
-  .pb-table td { padding: 0.55rem 0.5rem; border-bottom: 1px solid #eef1f7; vertical-align: top; }
-  .pb-table tr:last-child td { border-bottom: 0; }
-  .pb-topic { font-weight: 600; min-width: 12rem; }
-  .pb-table i { display: block; font-style: normal; font-size: 0.72rem; color: var(--muted); margin-top: 0.15rem; }
-  .pb-pill { display: inline-block; font-size: 0.72rem; font-weight: 700; padding: 0.1rem 0.5rem; border-radius: 999px; background: var(--gray-100); color: var(--muted); border: 1px solid var(--gray-200); white-space: nowrap; }
-  .pb-pill--ok { background: #e6f6ee; color: #0f8a5f; border-color: #bfe7d4; }
-  .pb-pill--mid { background: #fdf1dd; color: #9a5b00; border-color: #f3dcb3; }
-  .pb-ok { color: #0f8a5f; font-weight: 600; font-size: 0.78rem; }
-  .pb-warn { color: #c2603a; font-weight: 700; font-size: 0.78rem; }
-  .pb-act { color: #1d3557; }
-  .pb-who { font-size: 0.72rem; font-weight: 700; padding: 0.1rem 0.5rem; border-radius: 999px; background: var(--purple-50); color: var(--purple-700); white-space: nowrap; }
-  .pb-who--you { background: #fff0ea; color: #b5482a; }
-  @media (max-width: 900px) {
-    .pb-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .pb-tile b { font-size: 1.6rem; }
+  .pb-lead { max-width: 70ch; }
+  .pb-tiles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 0.8rem;
+    margin-top: 1.4rem;
   }
-  @media (max-width: 640px) {
-    .pb-queue li { grid-template-columns: 2.8em 1fr; gap: 0.3rem 0.7rem; }
-    .pb-queue em { grid-column: 2; justify-self: start; }
-    .pb-table, .pb-table thead, .pb-table tbody, .pb-table tr, .pb-table td, .pb-table th { display: block; }
-    .pb-table thead { display: none; }
-    .pb-table tr { border-bottom: 1px solid var(--line); padding: 0.6rem 0; }
-    .pb-table td { border: 0; padding: 0.1rem 0; }
-    .pb-topic { font-size: 0.95rem; margin-bottom: 0.25rem; }
-    .pb-act::before { content: "Next: "; color: var(--muted); font-size: 0.72rem; font-weight: 700; }
-    .pb-ch-body { padding: 0.2rem 0.8rem 0.8rem; }
+  .pb-tile {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 12px;
+    padding: 0.8rem 0.9rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
   }
+  .pb-tile b { font-family: var(--font-display); font-size: 1.6rem; line-height: 1.1; color: #fff; }
+  .pb-tile span { font-size: 0.78rem; color: #b9c2dc; }
+  .pb-tile--accent { border-color: rgba(155, 107, 255, 0.55); }
+  .pb-tile--accent b { color: #d9cbff; }
+  .pb-tile--warn { border-color: rgba(255, 196, 92, 0.45); }
+  .pb-tile--warn b { color: #ffd79a; }
+  .pb-stamp { margin-top: 1.2rem; font-size: 0.8rem; color: #9aa6c6; max-width: 78ch; }
+
+  .pb-section { padding-top: 2.2rem; padding-bottom: 1.2rem; }
+  .pb-track-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 0.9rem;
+  }
+  .pb-track-head h2 { margin: 0.1rem 0 0; }
+  .pb-track-stats { display: flex; gap: 1.2rem; flex-wrap: wrap; font-size: 0.85rem; color: var(--muted); }
+  .pb-track-stats b { color: var(--ink); }
+
+  .pb-bar { height: 6px; background: var(--gray-100); border-radius: 4px; overflow: hidden; margin-bottom: 1.2rem; }
+  .pb-bar span { display: block; height: 100%; background: var(--purple-600); }
+
+  .pb-chapters { display: grid; gap: 0.6rem; }
+  .pb-chapter { border: 1px solid var(--line); border-radius: 12px; background: var(--white); }
+  .pb-chapter > summary {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    padding: 0.7rem 0.9rem;
+    cursor: pointer;
+    list-style: none;
+  }
+  .pb-chapter > summary::-webkit-details-marker { display: none; }
+  .pb-ch-num { font-family: var(--font-mono); font-size: 0.75rem; color: var(--purple-600); }
+  .pb-ch-name { font-weight: 600; font-size: 0.94rem; flex: 1 1 auto; }
+  .pb-ch-count { font-family: var(--font-mono); font-size: 0.76rem; color: var(--muted); }
+  .pb-ch-count--done { color: var(--purple-700); }
+
+  .pb-topics { list-style: none; margin: 0; padding: 0 0.9rem 0.8rem; display: grid; gap: 0.25rem; }
+  .pb-topic {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    font-size: 0.82rem;
+    padding: 0.28rem 0;
+    border-top: 1px solid var(--gray-100);
+  }
+  .pb-topic-name { color: var(--ink); }
+  .pb-topic-state { color: var(--purple-700); white-space: nowrap; font-family: var(--font-mono); font-size: 0.72rem; }
+  .pb-topic--none .pb-topic-state { color: #9a5b00; }
 </style>

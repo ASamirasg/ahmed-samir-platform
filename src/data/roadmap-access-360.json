@@ -100,9 +100,9 @@
      "status": "open",
      "videos": [
       {
-       "id": "1_SVemdgK4xL98p8z2NgjQ6KpJZOnVsmv",
+       "id": "18tasLpXQxIEdusgWVjKv8E-IrkjFYyN8",
        "name": "Access-360-00.1-Course-Introduction-EN.mp4",
-       "mb": 9.9
+       "mb": 8.6
       }
      ],
      "deck": {
@@ -179,9 +179,9 @@
      "status": "open",
      "videos": [
       {
-       "id": "18ETO5V20BY_Gb0vI0tTYO2oZj8nJpHX6",
+       "id": "15nB1cVC2FJyNfVpkfktCNy5sHj6gPZFU",
        "name": "Access-360-00.5-What-You-Will-Learn-EN.mp4",
-       "mb": 15.4
+       "mb": 10.1
       }
      ],
      "deck": null,
@@ -193,9 +193,9 @@
      "status": "open",
      "videos": [
       {
-       "id": "1zbSgFX9efJqcHyp5o-3vFgtmyj9J5pJ1",
+       "id": "1AVzFZ5Uyu4wYNBvV0PSHlCDYjrg0QWeC",
        "name": "Access-360-00.6-Course-Logical-Structure-EN.mp4",
-       "mb": 20.4
+       "mb": 11.4
       }
      ],
      "deck": null,
@@ -207,9 +207,9 @@
      "status": "open",
      "videos": [
       {
-       "id": "1a5XHJHFHq4sCGqUbFgZU2dlCJrf5GupK",
+       "id": "18yC87K64WWER3bP8kVAuya8h0BX2UASP",
        "name": "Access-360-00.7-Learning-Approaches-EN.mp4",
-       "mb": 16.0
+       "mb": 10.5
       }
      ],
      "deck": null,
@@ -258,7 +258,7 @@
   {
    "code": "01",
    "title": "Access Network Evolution and Application",
-   "state": "partial",
+   "state": "ready",
    "access": "paid",
    "intro": {
     "covers": "How access networks reached their current form: the wired media in use, the access technologies that competed along the way, why PON became the default in the access segment, and how an Ethernet frame is encapsulated and decapsulated as it crosses a PON.",
@@ -289,22 +289,22 @@
     {
      "code": "01.1",
      "title": "Overview and Evolution of Access Network",
-     "status": "building",
-     "videos": [],
+     "status": "open",
+     "videos": [
+      {
+       "id": "1JNOmfgoqnd3k15SghCqECk6tu19qPPJl",
+       "name": "Course-01.1-Final-Output-EN-12m28.mp4",
+       "mb": 8.0
+      }
+     ],
      "deck": null,
      "quiz": false
     },
     {
      "code": "01.2",
      "title": "PON Technology Features and Typical Application",
-     "status": "open",
-     "videos": [
-      {
-       "id": "1HmwyzE9ExXFkWN60nebNOnqjTu0YHEs1",
-       "name": "Access-360-01.2-PON-Technology-Features-and-Typical-Application-EN.mp4",
-       "mb": 11.8
-      }
-     ],
+     "status": "locked",
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -312,13 +312,7 @@
      "code": "01.3",
      "title": "Data Encapsulation Process for PON Network",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1uRKfFxD7J_900Z9TaLnxn8iEL0NafJp4",
-       "name": "Access-360-01.3-Data-Encapsulation-Process-for-PON-Network-EN.mp4",
-       "mb": 20.0
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -326,21 +320,15 @@
      "code": "01.4",
      "title": "Quiz",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1j-9hWwZUN8wnWe688tCwWFF0zADHbZDq",
-       "name": "Access-360-01.4-Quiz-EN.mp4",
-       "mb": 8.3
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": true
     }
    ],
    "openCount": 2,
-   "lockedCount": 2,
-   "buildingCount": 1,
-   "videosCount": 4
+   "lockedCount": 3,
+   "buildingCount": 0,
+   "videosCount": 5
   },
   {
    "code": "02",
@@ -396,13 +384,7 @@
      "code": "02.2",
      "title": "Ethernet Overview",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1IKX7UNbagh50tA2CdvOwBWeLUaPP2RYi",
-       "name": "Access-360-02.2-Ethernet-Overview-EN.mp4",
-       "mb": 6.5
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -410,13 +392,7 @@
      "code": "02.3",
      "title": "TCP/IP Protocol Stack",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1AmzqchfAOSP5M_LgiWZ8n1RGSMHsW_HA",
-       "name": "Access-360-02.3-TCP-IP-Protocol-Stack-EN.mp4",
-       "mb": 15.4
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -424,13 +400,7 @@
      "code": "02.4",
      "title": "Quiz",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1-5mA8s-X3CPIVPhi2Vy7eWURrQBkDjZo",
-       "name": "Access-360-02.4-Quiz-EN.mp4",
-       "mb": 10.5
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": true
     }
@@ -443,7 +413,7 @@
   {
    "code": "03",
    "title": "VLAN Technology Principles",
-   "state": "partial",
+   "state": "ready",
    "access": "paid",
    "intro": {
     "covers": "Why VLANs exist, how a network is divided into them, the link types that carry them, how frames are forwarded between ports, how traffic moves between VLANs, and what VLANs do specifically in an access network.",
@@ -460,8 +430,19 @@
     {
      "code": "03.0",
      "title": "Introduction to this Chapter",
-     "status": "building",
-     "videos": [],
+     "status": "open",
+     "videos": [
+      {
+       "id": "1u-tS43jPzaek8jtq2-1Ia5ODiXRs6icH",
+       "name": "Access-Network-Engineer-Chapter-03-Topic-03.0-Introduction-to-this-Chapter-Full-Part1-of-2.mp4",
+       "mb": 18.6
+      },
+      {
+       "id": "1MftJiGwyEtPJQTYgOxYePUbO_jdjU9Ng",
+       "name": "Access-Network-Engineer-Chapter-03-Topic-03.0-Introduction-to-this-Chapter-Full-Part2-of-2.mp4",
+       "mb": 17.2
+      }
+     ],
      "deck": null,
      "quiz": false
     },
@@ -483,13 +464,7 @@
      "code": "03.2",
      "title": "VLAN Configuration and Implementation",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1WjmIhtZCwhxKOisZoOo2jM2gVGTCPeaU",
-       "name": "Access-360-03.2-VLAN-Configuration-and-Implementation-EN.mp4",
-       "mb": 1.9
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -497,13 +472,7 @@
      "code": "03.3",
      "title": "VLAN Routing",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1mrkUKVJSYOLIysEVmWKCRQX6KHFsggOj",
-       "name": "Access-360-03.3-VLAN-Routing-EN.mp4",
-       "mb": 1.9
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -511,13 +480,7 @@
      "code": "03.4",
      "title": "Features of VLAN in the Access Network",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1JTiOI5x7BGAqU1SlOMxspNUc0m7LiBB5",
-       "name": "Access-360-03.4-Features-of-VLAN-in-the-Access-Network-EN.mp4",
-       "mb": 1.8
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -525,26 +488,20 @@
      "code": "03.5",
      "title": "Quiz",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1k2fQtki9BxbXw__MXD5si_N4DK1P0Typ",
-       "name": "Access-360-03.5-Quiz-EN.mp4",
-       "mb": 1.4
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": true
     }
    ],
-   "openCount": 1,
+   "openCount": 2,
    "lockedCount": 4,
-   "buildingCount": 1,
-   "videosCount": 5
+   "buildingCount": 0,
+   "videosCount": 7
   },
   {
    "code": "04",
    "title": "Routing Basics",
-   "state": "partial",
+   "state": "ready",
    "access": "paid",
    "intro": {
     "covers": "How a device decides where to send a packet: the structure of the IP routing table, how routes are classified, how a static route is written and when it is the right tool, and how traffic is routed between VLANs.",
@@ -561,8 +518,19 @@
     {
      "code": "04.0",
      "title": "Introduction to this Chapter",
-     "status": "building",
-     "videos": [],
+     "status": "open",
+     "videos": [
+      {
+       "id": "1XFDyh9w3_TeKxdHK5np-xJAx0Gsbg7au",
+       "name": "Access-Network-Engineer-Chapter-04-Full-Part1-of-2.mp4",
+       "mb": 16.9
+      },
+      {
+       "id": "1H3IsVdj-VFSe_u093Dd0GCITj6uV8L96",
+       "name": "Access-Network-Engineer-Chapter-04-Full-Part2-of-2.mp4",
+       "mb": 15.9
+      }
+     ],
      "deck": null,
      "quiz": false
     },
@@ -587,13 +555,7 @@
      "code": "04.2",
      "title": "Static Route Introduction",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1-5fxs-skKe7Z6HAPcEfSySf8KTZs4IAu",
-       "name": "Access-360-04.2-Static-Route-Introduction-EN.mp4",
-       "mb": 7.9
-      }
-     ],
+     "videos": [],
      "deck": {
       "id": "1e6fLhMz89IBu0aK9yv5ymxTERMUinNBN",
       "name": "Access-360-04.2-Static-Route-Introduction-EN.pdf"
@@ -604,13 +566,7 @@
      "code": "04.3",
      "title": "VLAN Routing",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1rdNupvTnUEYL7WeYw39HeemsIEsyp8Il",
-       "name": "Access-360-04.3-VLAN-Routing-EN.mp4",
-       "mb": 8.5
-      }
-     ],
+     "videos": [],
      "deck": {
       "id": "1IPcfs8qL4KDJFoD-N-BwPO5Ns1PKHG3S",
       "name": "Access-360-04.3-VLAN-Routing-EN.pdf"
@@ -621,13 +577,7 @@
      "code": "04.4",
      "title": "Quiz",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1ZkMSzBiPeyPmA9iFyy6MOEqlYBK8yDQj",
-       "name": "Access-360-04.4-Quiz-EN.mp4",
-       "mb": 8.7
-      }
-     ],
+     "videos": [],
      "deck": {
       "id": "1gLXKjB36IbmTLaD4nsbzdzs52uV-VSsV",
       "name": "Access-360-04.4-Quiz-EN.pdf"
@@ -635,15 +585,15 @@
      "quiz": true
     }
    ],
-   "openCount": 1,
+   "openCount": 2,
    "lockedCount": 3,
-   "buildingCount": 1,
-   "videosCount": 4
+   "buildingCount": 0,
+   "videosCount": 6
   },
   {
    "code": "05",
    "title": "PON Network Overview",
-   "state": "partial",
+   "state": "ready",
    "access": "paid",
    "intro": {
     "covers": "The shape of a passive optical network: the OLT at the exchange, the passive split and the optical distribution network, the ONU at the customer end, and how the parts connect with no powered device in between.",
@@ -660,8 +610,19 @@
     {
      "code": "05.0",
      "title": "Introduction to this Chapter",
-     "status": "building",
-     "videos": [],
+     "status": "open",
+     "videos": [
+      {
+       "id": "1TmAq417nqLjbXxrvnD2lsB-EUyahXVEc",
+       "name": "Access-360-Chapter-05-Part1-of-2.mp4",
+       "mb": 20.2
+      },
+      {
+       "id": "1z516p0jIoEGjmEhzmwGbob8fag_BcZiY",
+       "name": "Access-360-Chapter-05-Part2-of-2.mp4",
+       "mb": 18.2
+      }
+     ],
      "deck": null,
      "quiz": false
     },
@@ -686,13 +647,7 @@
      "code": "05.2",
      "title": "Introduction to PON Devices",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1gk93Ce9koL9pqgc0NGbbCgM6y9zA3Ia2",
-       "name": "Access-360-05.2-EN.mp4",
-       "mb": 14.4
-      }
-     ],
+     "videos": [],
      "deck": {
       "id": "1zxSVg1uABSwbfTECu5V1byQzhl1mP8Ml",
       "name": "Access-360-05.2-Introduction-to-PON-Devices-EN.pdf"
@@ -703,13 +658,7 @@
      "code": "05.3",
      "title": "QUIZ",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1EpF43JRJRL1oGdFYAfGjWZFiydBFdst3",
-       "name": "Access-360-05.3-EN.mp4",
-       "mb": 2.8
-      }
-     ],
+     "videos": [],
      "deck": {
       "id": "1sJlo8JjvXyCfvMcwM7SzuOsS9Sr72ze0",
       "name": "Access-360-05.3-Quiz-EN.pdf"
@@ -717,15 +666,15 @@
      "quiz": true
     }
    ],
-   "openCount": 1,
+   "openCount": 2,
    "lockedCount": 2,
-   "buildingCount": 1,
-   "videosCount": 3
+   "buildingCount": 0,
+   "videosCount": 5
   },
   {
    "code": "06",
    "title": "GPON Principles",
-   "state": "partial",
+   "state": "ready",
    "access": "paid",
    "intro": {
     "covers": "How GPON works: the network architecture, the framing and protocol, the technologies that let many subscribers share one fibre, the management and provisioning modes, and the protection options.",
@@ -742,8 +691,19 @@
     {
      "code": "06.0",
      "title": "Introduction to this Chapter",
-     "status": "building",
-     "videos": [],
+     "status": "open",
+     "videos": [
+      {
+       "id": "1vGDaAd88YI-GReiDnO1U7CTS1D7dB8Yr",
+       "name": "Access-360-Chapter-06-Part1-of-2.mp4",
+       "mb": 21.7
+      },
+      {
+       "id": "1xzSiQv0mYVl2A9jyTTlxLXPrXUJxz48r",
+       "name": "Access-360-Chapter-06-Part2-of-2.mp4",
+       "mb": 22.4
+      }
+     ],
      "deck": null,
      "quiz": false
     },
@@ -765,13 +725,7 @@
      "code": "06.2",
      "title": "GPON Protocol Analysis",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1Gz9mXyBL1nu6w4Z3SqsJ5p8IsjrN7m3z",
-       "name": "Access-360-06.2-GPON-Protocol-Analysis-EN.mp4",
-       "mb": 16.7
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -779,13 +733,7 @@
      "code": "06.3",
      "title": "Key GPON Technologies",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1gymPv2gorzEp2m9751n04Ypjo4qQPtIX",
-       "name": "Access-360-06.3-Key-GPON-Technologies-EN.mp4",
-       "mb": 7.9
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -793,13 +741,7 @@
      "code": "06.4",
      "title": "Management and Service Provisioning Modes of the GPON System",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1vKOcRiF3-ulY7D8sUGdsNVs3_g03X1gK",
-       "name": "Access-360-06.4-Management-and-Service-Provisioning-Modes-of-the-GPON-System-EN.mp4",
-       "mb": 8.0
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -807,13 +749,7 @@
      "code": "06.5",
      "title": "GPON Networking Protection",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1Z8WSxL49oOPl1WCRcOLTvsQaLk-nVGFA",
-       "name": "Access-360-06.5-GPON-Networking-Protection-EN.mp4",
-       "mb": 7.8
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -821,26 +757,20 @@
      "code": "06.6",
      "title": "Quiz",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1H8sNMIkeeHmdnj3oSmH-d3voLNP91tUu",
-       "name": "Access-360-06.6-Quiz-EN.mp4",
-       "mb": 9.2
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": true
     }
    ],
-   "openCount": 1,
+   "openCount": 2,
    "lockedCount": 5,
-   "buildingCount": 1,
-   "videosCount": 6
+   "buildingCount": 0,
+   "videosCount": 8
   },
   {
    "code": "07",
    "title": "XG(S)-PON Principles",
-   "state": "partial",
+   "state": "ready",
    "access": "paid",
    "intro": {
     "covers": "The 10-gigabit generation of PON: the system overview, the wavelengths and line rates that change, the key technologies, the typical networking arrangements, and the migration path from an existing GPON.",
@@ -857,8 +787,19 @@
     {
      "code": "07.0",
      "title": "Introduction to this Chapter",
-     "status": "building",
-     "videos": [],
+     "status": "open",
+     "videos": [
+      {
+       "id": "113Ftf_E3C4Wc-dLD83m3x64bcL3fiuDA",
+       "name": "Access-360-Chapter-07-Part1-of-2.mp4",
+       "mb": 24.5
+      },
+      {
+       "id": "1mfmn-CXUILZ4xTR34UDg6d8MEy22tDOR",
+       "name": "Access-360-Chapter-07-Part2-of-2.mp4",
+       "mb": 24.7
+      }
+     ],
      "deck": null,
      "quiz": false
     },
@@ -880,13 +821,7 @@
      "code": "07.2",
      "title": "XG(S)-PON Technical Principles",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1RxIYt0cbop1_Y1X-tizQtxGpdfHzmMc6",
-       "name": "Access-360-07.2-Technical-Principles-EN.mp4",
-       "mb": 18.9
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -894,13 +829,7 @@
      "code": "07.3",
      "title": "XG(S)-PON Typical Networking",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1NV5eSoh6_6v_LHCF7Yv6nX6pmT7apspr",
-       "name": "Access-360-07.3-XG-S-PON-Typical-Networking-EN.mp4",
-       "mb": 7.5
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -908,13 +837,7 @@
      "code": "07.4",
      "title": "Evolution from GPON to XG(S)-PON",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1mtSYChPvjXKPlf0bVJyFojNFAHOjPyBA",
-       "name": "Access-360-07.4-Evolution-from-GPON-to-XG-S-PON-EN.mp4",
-       "mb": 8.3
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -922,26 +845,20 @@
      "code": "07.5",
      "title": "Quiz",
      "status": "locked",
-     "videos": [
-      {
-       "id": "14Fa28_68kzh0AXAirTGuG9fiGSsIE3sG",
-       "name": "Access-360-07.5-Quiz-EN.mp4",
-       "mb": 8.6
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": true
     }
    ],
-   "openCount": 1,
+   "openCount": 2,
    "lockedCount": 4,
-   "buildingCount": 1,
-   "videosCount": 5
+   "buildingCount": 0,
+   "videosCount": 7
   },
   {
    "code": "08",
    "title": "xDSL Principles and Applications",
-   "state": "partial",
+   "state": "ready",
    "access": "paid",
    "intro": {
     "covers": "The copper access technologies that still carry a large share of subscribers: the xDSL family, the principles behind ADSL/ADSL2+ and VDSL/VDSL2, and how a copper port is configured for high-speed internet service on a multi-service access unit.",
@@ -958,8 +875,24 @@
     {
      "code": "08.0",
      "title": "Introduction to this Chapter",
-     "status": "building",
-     "videos": [],
+     "status": "open",
+     "videos": [
+      {
+       "id": "1KeSErGCYoshN2a8ubIPgW1yGOkCVeICv",
+       "name": "Access-360-Chapter-08-Part1-of-3.mp4",
+       "mb": 17.3
+      },
+      {
+       "id": "1dNvr42TUoNp66PXpUGQLTPaOO_dYAl3r",
+       "name": "Access-360-Chapter-08-Part2-of-3.mp4",
+       "mb": 16.6
+      },
+      {
+       "id": "1LMLoStON5pSPepaXsUP6qTDkRVP9zhOE",
+       "name": "Access-360-Chapter-08-Part3-of-3.mp4",
+       "mb": 15.8
+      }
+     ],
      "deck": null,
      "quiz": false
     },
@@ -981,13 +914,7 @@
      "code": "08.2",
      "title": "ADSL/ADSL2+ Technical Principles",
      "status": "locked",
-     "videos": [
-      {
-       "id": "19yYut8JrvZn6U_1vH0LtC-ch-Nlxd9o7",
-       "name": "Access-360-08.2-ADSL-and-ADSL2-Technical-Principles-EN.mp4",
-       "mb": 16.4
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -995,13 +922,7 @@
      "code": "08.3",
      "title": "Introduction to the VDSL/VDSL2 Technology",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1cFBo4UcmUoC2y0oNVpXaDEJhC0NXcmL-",
-       "name": "Access-360-08.3-Introduction-to-VDSL-and-VDSL2-EN.mp4",
-       "mb": 9.5
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -1009,13 +930,7 @@
      "code": "08.4",
      "title": "GPON MxU HSI Service Configuration",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1K7sYKpexrsjVWEEu0T50G6ImN3NaJWWa",
-       "name": "Access-360-08.4-A-Worked-High-Speed-Internet-Case-EN.mp4",
-       "mb": 10.9
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -1023,21 +938,15 @@
      "code": "08.5",
      "title": "Quiz",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1iHs3h9Qze4DiQJZ_SyfZ1S0DDRXETvF1",
-       "name": "Access-360-08.5-Quiz-EN.mp4",
-       "mb": 8.8
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": true
     }
    ],
-   "openCount": 1,
+   "openCount": 2,
    "lockedCount": 4,
-   "buildingCount": 1,
-   "videosCount": 5
+   "buildingCount": 0,
+   "videosCount": 8
   },
   {
    "code": "09",
@@ -1094,13 +1003,7 @@
      "code": "09.2",
      "title": "Vectoring Principle and Application",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1aPeybKzEUGbIwGIKmo4J3zliHzDvhP8K",
-       "name": "Access-360-09.2-Vectoring-Principle-and-Application-EN.mp4",
-       "mb": 5.8
-      }
-     ],
+     "videos": [],
      "deck": {
       "id": "1LbI4bAUrvzWE-Fvfn6uBkuCzw7Zl37Ge",
       "name": "Access-360-09.2-Vectoring-Principle-and-Application-EN.pdf"
@@ -1111,13 +1014,7 @@
      "code": "09.3",
      "title": "G.fast Principle and Application",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1XZ-dcNR8eSzQ11O2FVFFb0UMd7A91YNW",
-       "name": "Access-360-09.3-G.fast-Principle-and-Application-EN.mp4",
-       "mb": 4.7
-      }
-     ],
+     "videos": [],
      "deck": {
       "id": "1hBcuQfqBrrxgh-V3vWsEmpsUq538UBwD",
       "name": "Access-360-09.3-G.fast-Principle-and-Application-EN.pdf"
@@ -1128,13 +1025,7 @@
      "code": "09.4",
      "title": "Vectoring and G.fast Service Configuration",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1KdZCW4UiDOAcIC4_kVZVgpOhk-hac1Of",
-       "name": "Access-360-09.4-Vectoring-and-G.fast-Service-Configuration-EN.mp4",
-       "mb": 4.3
-      }
-     ],
+     "videos": [],
      "deck": {
       "id": "12hTM9XvcrsPwY8QBm7hh7uETX1w7mgJk",
       "name": "Access-360-09.4-Vectoring-and-G.fast-Service-Configuration-EN.pdf"
@@ -1145,13 +1036,7 @@
      "code": "09.5",
      "title": "Quiz",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1UQv94ngBZkdYju03GztmWEuohtGsOdVI",
-       "name": "Access-360-09.5-Quiz-EN.mp4",
-       "mb": 3.3
-      }
-     ],
+     "videos": [],
      "deck": {
       "id": "1Sm0mUqWpVkrQW_r_GiyqPszCzNes9OSq",
       "name": "Access-360-09.5-Quiz-EN.pdf"
@@ -1213,13 +1098,7 @@
      "code": "10.2",
      "title": "PPPoE Protocol",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1H7zK1z3AZMY-tEMFDV-LnhR5fTvY9Vrr",
-       "name": "Access-360-10.2-PPPoE-Protocol-EN.mp4",
-       "mb": 10.7
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -1227,13 +1106,7 @@
      "code": "10.3",
      "title": "Quiz",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1oqU0lALXm5xYFTdFVQjfuUZM1Nirz_Q0",
-       "name": "Access-360-10.3-Quiz-EN.mp4",
-       "mb": 6.9
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": true
     }
@@ -1292,13 +1165,7 @@
      "code": "11.2",
      "title": "DHCP Relay Principles",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1QpJoTlT144_sHQvOVpEcNy-ynLeACh3F",
-       "name": "Access-360-11.2-DHCP-Relay-Principles-EN.mp4",
-       "mb": 8.5
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -1306,13 +1173,7 @@
      "code": "11.3",
      "title": "DHCP Networking Application",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1Gin1tKuU5TzDuvqVItXW6mw05RmSi3Fs",
-       "name": "Access-360-11.3-DHCP-Networking-Application-EN.mp4",
-       "mb": 7.4
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -1320,13 +1181,7 @@
      "code": "11.4",
      "title": "Quiz",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1fYr-1O2qAflITQSobld41GN9g46Jch3a",
-       "name": "Access-360-11.4-Quiz-EN.mp4",
-       "mb": 12.4
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": true
     }
@@ -1385,13 +1240,7 @@
      "code": "12.2",
      "title": "ONU Interface Description",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1Qy8ULa_dL9aC7ILB3LO-u__--JW9ZKy5",
-       "name": "Access-360-12.2-ONU-Interface-Description-EN.mp4",
-       "mb": 11.3
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -1399,13 +1248,7 @@
      "code": "12.3",
      "title": "Quiz",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1klpjTRJbz3KUJ71wzjxa-N4RHnmz_T6P",
-       "name": "Access-360-12.3-Quiz-EN.mp4",
-       "mb": 10.1
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": true
     }
@@ -1470,13 +1313,7 @@
      "code": "13.2",
      "title": "Service Flow",
      "status": "locked",
-     "videos": [
-      {
-       "id": "13Bvqo3PlA01XQXbRS1BbIejCdLw7ICzi",
-       "name": "Access-360-13.2-Service-Flow-EN.mp4",
-       "mb": 9.6
-      }
-     ],
+     "videos": [],
      "deck": {
       "id": "1R6BxytwzFowLO4zepfpWJMvnFf3gR8Yt",
       "name": "Access-360-13.2-Service-Flow-EN.pdf"
@@ -1487,13 +1324,7 @@
      "code": "13.3",
      "title": "Layer 2 Interoperation",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1qXzhxN6H-Aril8qNqPLDv2tXEi32KD2T",
-       "name": "Access-360-13.3-Layer-2-Interoperation-EN.mp4",
-       "mb": 5.0
-      }
-     ],
+     "videos": [],
      "deck": {
       "id": "1BjaLeTXX75IjqC0-S8yvhjaN2eVto1L7",
       "name": "Access-360-13.3-Layer-2-Interoperation-EN.pdf"
@@ -1504,13 +1335,7 @@
      "code": "13.4",
      "title": "Quiz",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1Ysy1t26nSx1E44y4QcxvR7KXEhUo6njg",
-       "name": "Access-360-13.4-Quiz-and-Chapter-Recap-EN.mp4",
-       "mb": 4.4
-      }
-     ],
+     "videos": [],
      "deck": {
       "id": "18Chcvtd4BSjczqrMLfmkKT-9I2v7F3XC",
       "name": "Access-360-13.4-Quiz-and-Chapter-Recap-EN.pdf"
@@ -1572,13 +1397,7 @@
      "code": "14.2",
      "title": "Introduction to Command Line Features",
      "status": "locked",
-     "videos": [
-      {
-       "id": "16M6McH-oWTOyc_fRXXwnlzUubkeqaIDO",
-       "name": "Access-360-14.2-Introduction-to-Command-Line-Features-EN.mp4",
-       "mb": 6.9
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -1586,13 +1405,7 @@
      "code": "14.3",
      "title": "Basic System Operation",
      "status": "locked",
-     "videos": [
-      {
-       "id": "14ul8W5ZoQ9yDribY7MLAStfjlTsJ9LOX",
-       "name": "Access-360-14.3-Basic-System-Operation-EN.mp4",
-       "mb": 6.8
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -1600,13 +1413,7 @@
      "code": "14.4",
      "title": "Management Environment Configuration",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1uE5LrqUZVGIjxnE_9Xjp-kfDLRmkKR_P",
-       "name": "Access-360-14.4-Management-Environment-Configuration-EN.mp4",
-       "mb": 6.6
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -1614,13 +1421,7 @@
      "code": "14.5",
      "title": "Quiz",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1kFwfIq6MI_Jb7BjfJ6c2VFqCWVhHpZZI",
-       "name": "Access-360-14.5-Quiz-EN.mp4",
-       "mb": 5.8
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": true
     }
@@ -1679,13 +1480,7 @@
      "code": "15.2",
      "title": "Process of adding an ONU",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1ICUO6vbF_3bQZzj21aeXc7nkcMrcXBRR",
-       "name": "Access-360-15.2-Process-of-adding-an-ONU-EN.mp4",
-       "mb": 8.3
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -1693,13 +1488,7 @@
      "code": "15.3",
      "title": "ONU Service Deployment Example",
      "status": "locked",
-     "videos": [
-      {
-       "id": "17QyZlbI1Tw6RfhispuK7iVUSCm3uMKMJ",
-       "name": "Access-360-15.3-ONU-Service-Deployment-Example-EN.mp4",
-       "mb": 3.8
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -1707,13 +1496,7 @@
      "code": "15.4",
      "title": "ONU Maintenance  and Query",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1_U4rgT0e1ud_L1_Qz_SfypHFYz-K9A_J",
-       "name": "Access-360-15.4-ONU-Maintenance-and-Query-EN.mp4",
-       "mb": 8.2
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -1721,13 +1504,7 @@
      "code": "15.5",
      "title": "Quiz",
      "status": "locked",
-     "videos": [
-      {
-       "id": "19BelgEnZcRgxm79XpWPGP9bINIAzxgtb",
-       "name": "Access-360-15.5-Quiz-EN.mp4",
-       "mb": 5.5
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": true
     }
@@ -1792,13 +1569,7 @@
      "code": "16.2",
      "title": "Typical Scenarios and Configurations of Data Services",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1MYH7nrYZ-_ZUdtc8JRd30NfwmMpr36Y7",
-       "name": "Access-360-16.2-Typical-Scenarios-and-Configurations-EN.mp4",
-       "mb": 8.6
-      }
-     ],
+     "videos": [],
      "deck": {
       "id": "1AZ2lhJ7fQBGOrkQ-czTaUTjAEZv2ACWJ",
       "name": "Access-360-16.2-Typical-Scenarios-and-Configurations-EN.pdf"
@@ -1809,13 +1580,7 @@
      "code": "16.3",
      "title": "Data Service Maintenance",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1WvwDA9FeeomELB7Kv8k4CDgYW7H5qkhS",
-       "name": "Access-360-16.3-Data-Service-Maintenance-EN.mp4",
-       "mb": 5.4
-      }
-     ],
+     "videos": [],
      "deck": {
       "id": "1zWF_8IwcmDRT1QDqetht2q_3njO9h6S2",
       "name": "Access-360-16.3-Data-Service-Maintenance-EN.pdf"
@@ -1826,13 +1591,7 @@
      "code": "16.4",
      "title": "Quiz",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1Q4AEYkmeBtI9qFkI-5lvgiNWKRhSio8T",
-       "name": "Access-360-16.4-Quiz-and-Chapter-Recap-EN.mp4",
-       "mb": 4.0
-      }
-     ],
+     "videos": [],
      "deck": {
       "id": "1LFz5JziSKiRCBXfXODRtgjj6NAFHfoAS",
       "name": "Access-360-16.4-Quiz-and-Chapter-Recap-EN.pdf"
@@ -1894,13 +1653,7 @@
      "code": "17.2",
      "title": "ODN Engineering Implementation",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1FGczDtWsYMcyLQmEBksv5ySaf6evyjnR",
-       "name": "Access-360-17.2-ODN-Engineering-Implementation-EN.mp4",
-       "mb": 8.8
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -1908,13 +1661,7 @@
      "code": "17.3",
      "title": "ODN Test and Acceptance",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1u34ogfPIGSQ1QGxkWa6NVQGJkQtDoV-c",
-       "name": "Access-360-17.3-ODN-Test-and-Acceptance-EN.mp4",
-       "mb": 8.5
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -1922,13 +1669,7 @@
      "code": "17.4",
      "title": "ODN Operation and Maintenance",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1H6__zzpHtHdPzZqs5jn2LlcNK9d1K433",
-       "name": "Access-360-17.4-ODN-Operation-and-Maintenance-EN.mp4",
-       "mb": 8.4
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -1936,13 +1677,7 @@
      "code": "17.5",
      "title": "Quiz",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1vtvW5xNmqPzAWYNWNblus8Jq2a3pb5ar",
-       "name": "Access-360-17.5-Quiz-EN.mp4",
-       "mb": 5.4
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": true
     }
@@ -2001,13 +1736,7 @@
      "code": "18.2",
      "title": "SNMP",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1MrNRYoI_tABTrkN-f4Yga5deokHni8Aj",
-       "name": "Access-360-18.2-SNMP-EN.mp4",
-       "mb": 7.7
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -2015,13 +1744,7 @@
      "code": "18.3",
      "title": "Overview of Huawei Access Network Management System",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1GgKw0wvMQDZrh-AjuCky1I_eEos1mPDO",
-       "name": "Access-360-18.3-Overview-of-the-Access-Network-Management-System-EN.mp4",
-       "mb": 8.6
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -2029,13 +1752,7 @@
      "code": "18.4",
      "title": "eSight",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1_3KJv1CaAzi2v2N8Mg6d97tqZX4aoPqB",
-       "name": "Access-360-18.4-Integrated-Access-Management-Platform-EN.mp4",
-       "mb": 6.9
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -2043,13 +1760,7 @@
      "code": "18.5",
      "title": "iManager U2000",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1kJLfebU6yuvssEN4DgV41IlEr7AxeG4Y",
-       "name": "Access-360-18.5-Element-Management-System-EN.mp4",
-       "mb": 6.2
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -2057,13 +1768,7 @@
      "code": "18.6",
      "title": "iMaster NCE-FAN",
      "status": "locked",
-     "videos": [
-      {
-       "id": "19Xsr9XDge46st1sym52QHywjoTUdtHEv",
-       "name": "Access-360-18.6-Cloud-Based-Access-Management-Platform-EN.mp4",
-       "mb": 6.1
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -2071,13 +1776,7 @@
      "code": "18.7",
      "title": "Quiz",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1F_Y7lzmT0iGroa5h9sWWVyL1FI0pWOno",
-       "name": "Access-360-18.7-Quiz-EN.mp4",
-       "mb": 4.3
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": true
     }
@@ -2139,13 +1838,7 @@
      "code": "19.2",
      "title": "Design Inputs and Rules",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1gukvRPHWiQ_-Zc6uY4b6nZVWW-Z4yHUD",
-       "name": "Access-360-19.2-Design-Inputs-and-Rules-EN.mp4",
-       "mb": 5.6
-      }
-     ],
+     "videos": [],
      "deck": {
       "id": "1FnvsoAb5pjYegu271oaSw3-SYFAfyvpy",
       "name": "Access-360-Practical-Design-Chapter-19-Topic-19.2-QGIS-EN.pdf"
@@ -2156,13 +1849,7 @@
      "code": "19.3",
      "title": "The Toolset as One Chain",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1ACf0-DhjkpEEiY05QR96yCx8ZzPzTdel",
-       "name": "Access-360-19.3-The-Toolset-as-One-Chain-EN.mp4",
-       "mb": 5.3
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -2170,13 +1857,7 @@
      "code": "19.4",
      "title": "QGIS: Spatial Design",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1ASoUQ7pndOtqQ4d4wmDzYOGuIqhBu0Xv",
-       "name": "Access-360-19.4-QGIS-Spatial-Design-EN.mp4",
-       "mb": 5.2
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -2184,13 +1865,7 @@
      "code": "19.5",
      "title": "Google Earth: Checking the Route",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1gLCKyln6_PjkWH_ZflaXvlRwePqjeVqr",
-       "name": "Access-360-19.5-Google-Earth-Checking-the-Route-EN.mp4",
-       "mb": 5.1
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -2198,13 +1873,7 @@
      "code": "19.6",
      "title": "AutoCAD: The Design Sheet",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1Dskc4rnHFGTGMdPCpuhj6KgtzGFfHFIt",
-       "name": "Access-360-19.6-AutoCAD-The-Design-Sheet-EN.mp4",
-       "mb": 5.8
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -2212,13 +1881,7 @@
      "code": "19.7",
      "title": "Design Review and Release to Build",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1eUt0pLK14EIErvu9iZU5c1-CvHLAFiqE",
-       "name": "Access-360-19.7-Design-Review-and-Release-to-Build-EN.mp4",
-       "mb": 5.4
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -2226,13 +1889,7 @@
      "code": "19.8",
      "title": "Quiz",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1TGHPzn8QsTf83EnQBkpDVWmXZFF-ZMP5",
-       "name": "Access-360-19.8-Quiz-EN.mp4",
-       "mb": 4.2
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": true
     }
@@ -2291,13 +1948,7 @@
      "code": "20.2",
      "title": "The BOQ Sheet",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1yoba-OcB9XN92kUNsu8DHwKtjtUTOd-J",
-       "name": "Access-360-20.2-EN.mp4",
-       "mb": 7.3
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -2305,13 +1956,7 @@
      "code": "20.3",
      "title": "Excel for the BOQ",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1zaf68_yTTpG95oe5SKStOxyDwXrFcYAu",
-       "name": "Access-360-20.3-EN.mp4",
-       "mb": 7.7
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -2319,13 +1964,7 @@
      "code": "20.4",
      "title": "Pricing the BOQ",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1aj9u03LAZq6VLRGfqTdk0FyJ8q9mY3D_",
-       "name": "Access-360-20.4-EN.mp4",
-       "mb": 8.4
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -2333,13 +1972,7 @@
      "code": "20.5",
      "title": "Checking the Numbers",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1zZzEOe9z26N3NlCh4AT3KbGZr1hBcQeC",
-       "name": "Access-360-20.5-EN.mp4",
-       "mb": 7.3
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -2347,13 +1980,7 @@
      "code": "20.6",
      "title": "The BOQ in the Project",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1yoIFEi1yMXBAJjO8iCQT6w2QC7DyBTkm",
-       "name": "Access-360-20.6-EN.mp4",
-       "mb": 7.3
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -2361,13 +1988,7 @@
      "code": "20.7",
      "title": "Quiz",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1F-xE_qv2OtalrrhtZNgYvczdVA4zLMNd",
-       "name": "Access-360-20.7-EN.mp4",
-       "mb": 4.9
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": true
     }
@@ -2426,13 +2047,7 @@
      "code": "21.2",
      "title": "Duct and Microduct",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1d-GzcTG36-tF4rAUSgC1uVU5qS1cac_k",
-       "name": "Access-360-21.2-Duct-and-Microduct-EN.mp4",
-       "mb": 3.0
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -2440,13 +2055,7 @@
      "code": "21.3",
      "title": "Manholes and Handholes",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1Kc8HMpKZde_oMzcGS1RGbtkomFAhU4fQ",
-       "name": "Access-360-21.3-Manholes-and-Handholes-EN.mp4",
-       "mb": 3.2
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -2454,13 +2063,7 @@
      "code": "21.4",
      "title": "Pulling and Blowing Cable",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1uuq7uSL6I4H844uuWHaIha1ayFMBLPXR",
-       "name": "Access-360-21.4-Pulling-and-Blowing-Cable-EN.mp4",
-       "mb": 3.2
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -2468,13 +2071,7 @@
      "code": "21.5",
      "title": "Splicing and Closures",
      "status": "locked",
-     "videos": [
-      {
-       "id": "193iknHuBusBeExoX6B8x0rfoNi0v_bny",
-       "name": "Access-360-21.5-Splicing-and-Closures-EN.mp4",
-       "mb": 6.0
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -2482,13 +2079,7 @@
      "code": "21.6",
      "title": "OTDR Testing and Handover",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1cicyZlkDGr_swIDPah1QOr5H0UcdAAac",
-       "name": "Access-360-21.6-OTDR-Testing-and-Handover-EN.mp4",
-       "mb": 5.0
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -2496,13 +2087,7 @@
      "code": "21.7",
      "title": "As-built and Handover",
      "status": "locked",
-     "videos": [
-      {
-       "id": "1m_M0GQDAMppTYeuIOWh73VNVPWu_8VoB",
-       "name": "Access-360-21.7-As-built-and-Handover-EN.mp4",
-       "mb": 12.7
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": false
     },
@@ -2510,13 +2095,7 @@
      "code": "21.8",
      "title": "Quiz",
      "status": "locked",
-     "videos": [
-      {
-       "id": "13nYQyz5CzLrurhExz8LsWdImF3DzH1l1",
-       "name": "Access-360-21.8-Quiz-EN.mp4",
-       "mb": 4.5
-      }
-     ],
+     "videos": [],
      "deck": null,
      "quiz": true
     }

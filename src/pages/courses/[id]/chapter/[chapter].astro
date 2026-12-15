@@ -1,0 +1,317 @@
+---
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../../components/Breadcrumbs.astro';
+import ChapterIntro from '../../../../components/ChapterIntro.astro';
+import WhatsAppButton from '../../../../components/WhatsAppButton.astro';
+import {
+  chapters,
+  chapterByCode,
+  roadmap,
+  prevNext,
+  chapterPath,
+  roadmapPath,
+  driveView,
+  drivePreview,
+  stateLabel,
+  accessLabel,
+} from '../../../../lib/roadmap';
+import { url, absoluteUrl } from '../../../../lib/url';
+
+export function getStaticPaths() {
+  return chapters.map((chapter) => ({
+    params: { id: roadmap.course, chapter: chapter.code },
+    props: { chapter },
+  }));
+}
+
+const { chapter } = Astro.props;
+const index = chapters.findIndex((c) => c.code === chapter.code);
+const { prev, next } = prevNext(chapter.code);
+const openTopics = chapter.topics.filter((t) => t.status === 'open');
+const lockedTopics = chapter.topics.filter((t) => t.status === 'locked');
+const buildingTopics = chapter.topics.filter((t) => t.status === 'building');
+const message =
+  chapter.access === 'free'
+    ? `Hello Ahmed, I am working through the free Course Guide of Access 360 and I have a question.`
+    : `Hello Ahmed, I would like access to Access 360 — chapter ${chapter.code}, ${chapter.title}.`;
+
+const pageUrl = absoluteUrl(chapterPath(chapter.code), Astro.site);
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: absoluteUrl('/', Astro.site) },
+        { '@type': 'ListItem', position: 2, name: 'Courses', item: absoluteUrl('/courses/', Astro.site) },
+        { '@type': 'ListItem', position: 3, name: 'Access 360°', item: absoluteUrl('/courses/access-360/', Astro.site) },
+        { '@type': 'ListItem', position: 4, name: 'Roadmap', item: absoluteUrl(roadmapPath(), Astro.site) },
+        { '@type': 'ListItem', position: 5, name: `Chapter ${chapter.code}`, item: pageUrl },
+      ],
+    },
+  ],
+};
+---
+<BaseLayout
+  title={`Chapter ${chapter.code} — ${chapter.title} | Access 360°`}
+  description={chapter.intro?.covers ?? `Chapter ${chapter.code} of Access 360°: ${chapter.title}.`}
+  path={chapterPath(chapter.code)}
+  jsonLd={jsonLd}
+>
+  <section class="page-head">
+    <div class="container">
+      <Breadcrumbs items={[
+        { label: 'Courses', href: '/courses/' },
+        { label: 'Access 360°', href: '/courses/access-360/' },
+        { label: 'Roadmap', href: roadmapPath() },
+        { label: `Chapter ${chapter.code}` },
+      ]} />
+      <p class="eyebrow">Chapter {chapter.code} of {String(chapters.length - 1).padStart(2, '0')} · Access 360°</p>
+      <h1>{chapter.title}</h1>
+      <div class="page-head__badges">
+        <span class="badge">{chapter.topics.length} topics</span>
+        <span class="badge">{chapter.videosCount} recorded videos</span>
+        <span class="badge">{accessLabel(chapter)}</span>
+        <span class="badge">{stateLabel(chapter)}</span>
+      </div>
+      <div class="btn-row" style="margin-top:1.3rem">
+        <a class="btn btn--outline-light" href={url(roadmapPath())}>Back to the roadmap</a>
+        {openTopics.length > 0 && (
+          <a class="btn btn--light" href="#topics">Jump to the open topics</a>
+        )}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container ch-wrap">
+      {chapter.intro && (
+        <div class="ch-intro">
+          <p class="eyebrow">What this chapter is</p>
+          <ChapterIntro text={chapter.intro as any} />
+        </div>
+      )}
+
+      <div id="topics" class="ch-topics">
+        <p class="eyebrow">Topics</p>
+        <h2>What chapter {chapter.code} contains</h2>
+        <p class="ch-lead">
+          {openTopics.length > 0
+            ? `${openTopics.length} ${openTopics.length === 1 ? 'topic is' : 'topics are'} open on this page.`
+            : 'The topics of this chapter are being produced.'}
+          {lockedTopics.length > 0 ? ` ${lockedTopics.length} more ${lockedTopics.length === 1 ? 'topic sits' : 'topics sit'} inside the course.` : ''}
+        </p>
+
+        <ol class="ch-list">
+          {chapter.topics.map((t) => (
+            <li class={`ch-topic ch-topic--${t.status}`}>
+              <div class="ch-topic__head">
+                <span class="ch-topic__code">{t.code}</span>
+                <h3 class="ch-topic__title">{t.title}</h3>
+                <span class={`ch-tag ch-tag--${t.status}`}>
+                  {t.status === 'open' ? 'Open' : t.status === 'locked' ? 'In the course' : 'In production'}
+                </span>
+              </div>
+
+              {t.status === 'open' && (
+                <div class="ch-topic__body">
+                  {t.videos.map((v, i) => (
+                    <div class="ch-video">
+                      <iframe
+                        src={drivePreview(v.id)}
+                        title={`${t.code} ${t.title}${t.videos.length > 1 ? ` — part ${i + 1}` : ''}`}
+                        allow="autoplay; fullscreen"
+                        loading="lazy"
+                        referrerpolicy="no-referrer"
+                      ></iframe>
+                    </div>
+                  ))}
+                  {t.videos.length === 0 && t.deck && (
+                    <p class="ch-fallback">The recording for this topic is not published yet. The slides are open below.</p>
+                  )}
+                  <div class="ch-topic__links">
+                    {t.videos.map((v, i) => (
+                      <a href={driveView(v.id)} target="_blank" rel="noopener noreferrer">
+                        {t.videos.length > 1 ? `Watch part ${i + 1} on Drive` : 'Watch on Drive'} <span aria-hidden="true">→</span>
+                      </a>
+                    ))}
+                    {t.deck && (
+                      <a href={driveView(t.deck.id)} target="_blank" rel="noopener noreferrer">
+                        Open the slides <span aria-hidden="true">→</span>
+                      </a>
+                    )}
+                  </div>
+                </div>
+              )}
+
+              {t.status === 'locked' && (
+                <p class="ch-topic__note">Opens with the course.</p>
+              )}
+
+              {t.status === 'building' && (
+                <p class="ch-topic__note">Being produced. It opens here as soon as it is recorded.</p>
+              )}
+            </li>
+          ))}
+        </ol>
+      </div>
+
+      {lockedTopics.length > 0 && (
+        <div class="ch-cta">
+          <h2>Get the rest of chapter {chapter.code}</h2>
+          <p>
+            {lockedTopics.length} {lockedTopics.length === 1 ? 'topic' : 'topics'} of this chapter sit inside the course, with the full package for each: the recorded video, the deck, the drawing and the notes.
+            Access is arranged directly, chapter by chapter or for the whole track.
+          </p>
+          <div class="btn-row">
+            <WhatsAppButton message={message} label="Ask about access" class="btn btn--primary" />
+            <a class="btn btn--ghost" href={url(roadmapPath())}>See the whole roadmap</a>
+          </div>
+        </div>
+      )}
+
+      <nav class="ch-nav" aria-label="Chapters">
+        {prev ? (
+          <a class="ch-nav__item" href={url(chapterPath(prev.code))}>
+            <span class="ch-nav__label">Previous</span>
+            <span class="ch-nav__title">{prev.code} · {prev.title}</span>
+          </a>
+        ) : <span></span>}
+        {next ? (
+          <a class="ch-nav__item ch-nav__item--next" href={url(chapterPath(next.code))}>
+            <span class="ch-nav__label">Next</span>
+            <span class="ch-nav__title">{next.code} · {next.title}</span>
+          </a>
+        ) : <span></span>}
+      </nav>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .ch-wrap { max-width: 900px; }
+  .ch-intro {
+    margin-bottom: 2.6rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--line);
+  }
+  .ch-lead {
+    color: var(--muted);
+    max-width: 66ch;
+    margin-bottom: 1.6rem;
+  }
+  .ch-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 1rem;
+  }
+  .ch-topic {
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--gray-200);
+    border-radius: 12px;
+    padding: 0.9rem 1rem;
+    background: var(--white);
+  }
+  .ch-topic--open { border-left-color: var(--purple-600); }
+  .ch-topic--locked { border-left-color: var(--navy-900); background: var(--gray-50); }
+  .ch-topic__head {
+    display: flex;
+    align-items: baseline;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+  }
+  .ch-topic__code {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--purple-600);
+  }
+  .ch-topic__title {
+    font-size: 1rem;
+    margin: 0;
+    flex: 1 1 auto;
+  }
+  .ch-tag {
+    font-size: 0.62rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: 600;
+    padding: 0.12rem 0.45rem;
+    border-radius: 20px;
+    white-space: nowrap;
+  }
+  .ch-tag--open { background: var(--purple-50); color: var(--purple-700); }
+  .ch-tag--locked { background: var(--navy-900); color: #fff; }
+  .ch-tag--building { background: var(--gray-100); color: var(--muted); }
+  .ch-topic__body { margin-top: 0.8rem; }
+  .ch-video {
+    position: relative;
+    width: 100%;
+    padding-top: 56.25%;
+    border-radius: 10px;
+    overflow: hidden;
+    background: var(--navy-950);
+    margin-bottom: 0.7rem;
+  }
+  .ch-video iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+  .ch-topic__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.2rem;
+    font-size: 0.86rem;
+  }
+  .ch-topic__note {
+    font-size: 0.84rem;
+    color: var(--muted);
+    margin: 0.5rem 0 0;
+    max-width: 68ch;
+  }
+  .ch-fallback {
+    font-size: 0.84rem;
+    color: var(--muted);
+  }
+  .ch-cta {
+    margin-top: 2.4rem;
+    background: var(--gray-50);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+  }
+  .ch-cta h2 { font-size: 1.25rem; margin-bottom: 0.5rem; }
+  .ch-nav {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 2.4rem;
+    padding-top: 1.4rem;
+    border-top: 1px solid var(--line);
+  }
+  .ch-nav__item {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: inherit;
+    max-width: 46%;
+  }
+  .ch-nav__item--next { text-align: right; margin-left: auto; }
+  .ch-nav__label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+  }
+  .ch-nav__title { font-weight: 600; font-size: 0.9rem; }
+  @media (max-width: 600px) {
+    .ch-topic { padding: 0.8rem; }
+    .ch-nav { flex-direction: column; }
+    .ch-nav__item { max-width: 100%; }
+    .ch-nav__item--next { text-align: left; }
+  }
+</style>

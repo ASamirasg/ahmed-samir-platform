@@ -1,0 +1,277 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import WhatsAppButton from '../../../components/WhatsAppButton.astro';
+import {
+  roadmap,
+  chapters,
+  totalTopics,
+  readyCount,
+  stageChapters,
+  chapterPath,
+  stateLabel,
+  accessLabel,
+  opensLabel,
+} from '../../../lib/roadmap';
+import { url, absoluteUrl } from '../../../lib/url';
+
+export function getStaticPaths() {
+  return [{ params: { id: 'access-360' } }];
+}
+
+const stages = roadmap.stages.map((s) => ({ ...s, items: stageChapters(s) }));
+const message = 'Hello Ahmed, I would like access to the Access 360 course material.';
+
+const pageUrl = absoluteUrl('/courses/access-360/roadmap/', Astro.site);
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: absoluteUrl('/', Astro.site) },
+        { '@type': 'ListItem', position: 2, name: 'Courses', item: absoluteUrl('/courses/', Astro.site) },
+        { '@type': 'ListItem', position: 3, name: 'Access 360°', item: absoluteUrl('/courses/access-360/', Astro.site) },
+        { '@type': 'ListItem', position: 4, name: 'Roadmap', item: pageUrl },
+      ],
+    },
+  ],
+};
+---
+<BaseLayout
+  title="Access 360° roadmap — the whole path on one page"
+  description="Every chapter of Access 360° on one map, in order: what is open, what is in production, and what each chapter page gives you."
+  path="/courses/access-360/roadmap/"
+  jsonLd={jsonLd}
+>
+  <section class="page-head">
+    <div class="container">
+      <Breadcrumbs items={[{ label: 'Courses', href: '/courses/' }, { label: 'Access 360°', href: '/courses/access-360/' }, { label: 'Roadmap' }]} />
+      <p class="eyebrow">Access 360° · roadmap</p>
+      <h1>The whole path on one page</h1>
+      <p class="hero__sub" style="margin-bottom:0.8rem">
+        {chapters.length} chapters, {totalTopics} topics, in the order the course teaches them. Every box below is a chapter and opens its own page.
+      </p>
+      <div class="page-head__badges">
+        <span class="badge">{readyCount} chapters ready</span>
+        <span class="badge">{totalTopics} topics</span>
+        <span class="badge">Free to start</span>
+      </div>
+      <div class="btn-row" style="margin-top:1.3rem">
+        <a class="btn btn--light" href={url(chapterPath('00'))}>Start with the Course Guide</a>
+        <WhatsAppButton message={message} label="Ask about the course" class="btn btn--outline-light" />
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <ul class="rm-legend">
+        <li><span class="rm-dot rm-dot--free"></span>Free chapter — every topic open</li>
+        <li><span class="rm-dot rm-dot--paid"></span>Paid chapter — the introduction and first topic open, the rest locked</li>
+        <li><span class="rm-dot rm-dot--building"></span>In production — the page carries the chapter outline, the topics follow</li>
+      </ul>
+
+      <div class="rm-flow">
+        {stages.map((stage) => (
+          <div class="rm-band">
+            <div class="rm-band__head">
+              <p class="rm-kicker">{stage.kicker}</p>
+              <h2 class="rm-label">{stage.label}</h2>
+              <p class="rm-desc">{stage.desc}</p>
+            </div>
+            <div class="rm-cards">
+              {stage.items.map((c) => (
+                <a class={`rm-card rm-card--${c.access}`} href={url(chapterPath(c.code))}>
+                  <div class="rm-card__top">
+                    <span class="rm-code">{c.code}</span>
+                    <span class={`rm-chip rm-chip--${c.state === 'ready' ? 'ready' : 'building'}`}>{stateLabel(c)}</span>
+                  </div>
+                  <div class="rm-title">{c.title}</div>
+                  <div class="rm-meta">
+                    {c.topics.length} topics · <strong>{accessLabel(c)}</strong>
+                  </div>
+                  <div class="rm-opens">{opensLabel(c)}</div>
+                </a>
+              ))}
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <p class="rm-note">
+        The state is read from the course folders in Drive, measured {roadmap.measuredAt}. A chapter marked ready has every topic recorded; a chapter in production has its outline on the page and its topics on the way.
+      </p>
+
+      <div class="rm-cta">
+        <h2>Not sure where you fit?</h2>
+        <p>
+          The Course Guide is free and takes you through what the work is, what an access engineer is asked to do, and how the course runs. Start there, then open the chapter that matches the job in front of you.
+        </p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href={url(chapterPath('00'))}>Open the free Course Guide</a>
+          <WhatsAppButton message={message} label="Ask about access" class="btn btn--ghost" />
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .rm-legend {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem 1.6rem;
+    font-size: 0.9rem;
+    color: var(--muted);
+  }
+  .rm-legend li {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0;
+  }
+  .rm-dot {
+    width: 11px;
+    height: 11px;
+    border-radius: 3px;
+    display: inline-block;
+    flex: none;
+  }
+  .rm-dot--free { background: var(--purple-600); }
+  .rm-dot--paid { background: var(--navy-900); }
+  .rm-dot--building { background: var(--gray-200); }
+
+  .rm-flow {
+    position: relative;
+    padding-left: 1.6rem;
+  }
+  .rm-flow::before {
+    content: '';
+    position: absolute;
+    left: 5px;
+    top: 0.5rem;
+    bottom: 2rem;
+    width: 2px;
+    background: var(--purple-50);
+  }
+  .rm-band {
+    position: relative;
+    padding: 0.4rem 0 1.6rem;
+  }
+  .rm-band::before {
+    content: '';
+    position: absolute;
+    left: -1.6rem;
+    top: 0.9rem;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--purple-600);
+    box-shadow: 0 0 0 4px var(--white);
+  }
+  .rm-kicker {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: var(--purple-600);
+    margin: 0 0 0.15rem;
+  }
+  .rm-label {
+    font-size: 1.12rem;
+    margin: 0 0 0.1rem;
+  }
+  .rm-desc {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin: 0 0 0.85rem;
+  }
+  .rm-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
+    gap: 0.85rem;
+  }
+  .rm-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--navy-900);
+    border-radius: 12px;
+    padding: 0.75rem 0.85rem 0.85rem;
+    text-decoration: none;
+    color: inherit;
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .rm-card--free { border-left-color: var(--purple-600); }
+  .rm-card:hover,
+  .rm-card:focus-visible {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+  }
+  .rm-card__top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.4rem;
+    margin-bottom: 0.35rem;
+  }
+  .rm-code {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    color: var(--purple-600);
+  }
+  .rm-chip {
+    font-size: 0.6rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    font-weight: 600;
+    padding: 0.12rem 0.42rem;
+    border-radius: 20px;
+    white-space: nowrap;
+  }
+  .rm-chip--ready { background: var(--purple-50); color: var(--purple-700); }
+  .rm-chip--building { background: var(--gray-100); color: var(--muted); }
+  .rm-title {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 0.92rem;
+    line-height: 1.28;
+    margin-bottom: 0.4rem;
+  }
+  .rm-meta {
+    font-size: 0.76rem;
+    color: var(--muted);
+  }
+  .rm-meta strong { color: var(--ink); font-weight: 600; }
+  .rm-opens {
+    font-size: 0.72rem;
+    color: #8a93a8;
+    margin-top: 0.1rem;
+  }
+  .rm-note {
+    font-size: 0.82rem;
+    color: var(--muted);
+    margin: 1.4rem 0 2.4rem;
+    max-width: 62ch;
+  }
+  .rm-cta {
+    background: var(--gray-50);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.6rem;
+  }
+  .rm-cta h2 { font-size: 1.3rem; margin-bottom: 0.5rem; }
+  .rm-cta p { max-width: 66ch; }
+
+  @media (max-width: 600px) {
+    .rm-flow { padding-left: 1.2rem; }
+    .rm-band::before { left: -1.2rem; }
+    .rm-cards { grid-template-columns: 1fr; }
+  }
+</style>

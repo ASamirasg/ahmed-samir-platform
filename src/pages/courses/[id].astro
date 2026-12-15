@@ -96,6 +96,9 @@ const jsonLd = {
       <div class="btn-row" style="margin-top:1.3rem">
         <WhatsAppButton message={enrolMessage} label="Ask about this track" class="btn btn--light" />
         <a class="btn btn--outline-light" href="#curriculum">See the curriculum</a>
+        {course.id === 'access-360' && (
+          <a class="btn btn--outline-light" href={url('/courses/access-360/roadmap/')}>See the whole path as a roadmap</a>
+        )}
       </div>
     </div>
   </section>
@@ -203,6 +206,12 @@ const jsonLd = {
           <p class="eyebrow">{hasModules ? '11' : '10'} — Curriculum</p>
           <h2>Complete curriculum</h2>
           {course.curriculumNote && <p class="muted small">{course.curriculumNote}</p>}
+          {course.id === 'access-360' && (
+            <p class="muted small">
+              Prefer the whole path at a glance? Open the{' '}
+              <a href={url('/courses/access-360/roadmap/')}>Access 360° roadmap</a>: every chapter on one page, with what is open now.
+            </p>
+          )}
           <Curriculum course={course} />
         </div>
 

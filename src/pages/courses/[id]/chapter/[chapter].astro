@@ -68,11 +68,11 @@ const jsonLd = {
         { label: 'Roadmap', href: roadmapPath(track.id) },
         { label: `Chapter ${chapter.code}` },
       ]} />
-      <p class="eyebrow">Chapter {chapter.code} of {String(totals.chapters - 1).padStart(2, '0')} · {track.title}</p>
+      <p class="eyebrow">Chapter {chapter.code} · {track.title}</p>
       <h1>{chapter.title}</h1>
       <div class="page-head__badges">
         <span class="badge">{chapter.topics.length} topics</span>
-        <span class="badge">{chapter.videosCount} recorded videos</span>
+        {chapter.videosCount > 0 && <span class="badge">{chapter.videosCount} recorded videos</span>}
         <span class="badge">{accessLabel(chapter)}</span>
         <span class="badge">{stateLabel(chapter)}</span>
       </div>

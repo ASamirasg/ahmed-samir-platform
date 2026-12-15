@@ -65,7 +65,7 @@ const jsonLd = {
           <>
             <span class="badge">{totals.ready} chapters ready</span>
             <span class="badge">{totals.topics} topics</span>
-            <span class="badge">{totals.videos} recorded videos</span>
+            {totals.videos > 0 && <span class="badge">{totals.videos} recorded videos</span>}
           </>
         ) : (
           <span class="badge">{track.modules.length} modules</span>
@@ -86,7 +86,7 @@ const jsonLd = {
         <>
           <ul class="rm-legend">
             <li><span class="rm-dot rm-dot--free"></span>Free chapter — every topic open</li>
-            <li><span class="rm-dot rm-dot--paid"></span>Paid chapter — the introduction and first topic open, the rest locked</li>
+            <li><span class="rm-dot rm-dot--paid"></span>Paid chapter — a free preview opens, the rest is locked</li>
             <li><span class="rm-dot rm-dot--building"></span>In production — the page carries the chapter outline, the topics follow</li>
           </ul>
 

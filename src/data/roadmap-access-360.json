@@ -147,7 +147,7 @@
     },
     {
      "code": "00.3",
-     "title": "HCIA-Access Certification",
+     "title": "Access Certification",
      "status": "open",
      "videos": [
       {
@@ -1260,7 +1260,7 @@
   },
   {
    "code": "13",
-   "title": "VLAN and Service Flow of Huawei Access Network",
+   "title": "VLAN and Service Flow on the Access Network",
    "state": "ready",
    "access": "paid",
    "intro": {
@@ -1742,7 +1742,7 @@
     },
     {
      "code": "18.3",
-     "title": "Overview of Huawei Access Network Management System",
+     "title": "Overview of the Access Network Management System",
      "status": "locked",
      "videos": [],
      "deck": null,

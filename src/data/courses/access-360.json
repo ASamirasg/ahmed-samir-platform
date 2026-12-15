@@ -10,22 +10,22 @@
  "curriculumStatus": "published",
  "curriculumNote": "The chapter structure below is Ahmed's own outline, published without additions or rewording.",
  "overview": [
-  "Access 360° is the track that takes an engineer from the edge of the network to the equipment room. It starts with why access networks exist and how they evolved, moves through the principles of xDSL, GPON and XG(S)-PON, and then goes into the work itself: VLANs and service flows on Huawei access equipment, OLT and ONU operations, data service configuration, ODN engineering, FTTH design, quantity calculation and the practical outside plant steps that end in a handover.",
-  "The track is built chapter by chapter the way the material is actually taught: concepts first, then the architecture, then the service flows, then the configuration on the equipment, then the field work that proves the design holds. Chapter 00 sets the professional requirements and the HCIA-Access certification context before the technical chapters begin.",
+  "Access 360° is the track that takes an engineer from the edge of the network to the equipment room. It starts with why access networks exist and how they evolved, moves through the principles of xDSL, GPON and XG(S)-PON, and then goes into the work itself: VLANs and service flows on access equipment, OLT and ONU operations, data service configuration, ODN engineering, FTTH design, quantity calculation and the practical outside plant steps that end in a handover.",
+  "The track is built chapter by chapter the way the material is actually taught: concepts first, then the architecture, then the service flows, then the configuration on the equipment, then the field work that proves the design holds. Chapter 00 sets the professional requirements and the certification context before the technical chapters begin.",
   "Every chapter is structured the same way, so the material can be studied in order, or used as a reference when a specific technology or configuration comes up in the field."
  ],
  "audience": [
   "Engineers starting in access networks who need the full picture, not isolated vendor commands",
   "FTTH and outside plant engineers who design or build access networks",
   "Field and commissioning engineers working on GPON and xDSL equipment",
-  "Engineers preparing for Huawei HCIA-Access certification",
+  "Engineers preparing for the access network certification",
   "Technical staff moving from transmission or core work into access"
  ],
  "outcomes": [
   "Explain access network development, principles, configurations and basic concepts (Chapter 00 objectives)",
   "Describe the technical principles behind xDSL, GPON and XG(S)-PON and the differences between access technologies",
   "Place access network equipment in an architecture and read a network diagram",
-  "Configure VLANs and service flows on Huawei access equipment, and perform basic OLT and ONU operations",
+  "Configure VLANs and service flows on access equipment, and perform basic OLT and ONU operations",
   "Establish and forward a service flow end to end, from PPPoE or DHCP to the ONU service interface",
   "Maintain the ODN and use the NMS at a basic level",
   "Design an FTTH network, calculate quantities and build the BOQ behind the design",
@@ -46,7 +46,7 @@
  ],
  "certifications": [
   {
-   "name": "Huawei HCIA-Access",
+   "name": "Access network certification",
    "note": "Chapter 00.3 covers the certification and the knowledge system it tests."
   }
  ],
@@ -108,7 +108,7 @@
       ]
      },
      {
-      "title": "HCIA-Access Certification",
+      "title": "Access Certification",
       "code": "00.3",
       "children": [
        {
@@ -256,7 +256,7 @@
           "code": "00.6.4.3"
          },
          {
-          "title": "VLANs and Service Flows of Huawei Access Network",
+          "title": "VLANs and Service Flows on the Access Network",
           "code": "00.6.4.4"
          },
          {
@@ -1794,7 +1794,7 @@
     }
    },
    {
-    "title": "VLAN and Service Flow of Huawei Access Network",
+    "title": "VLAN and Service Flow on the Access Network",
     "code": "13",
     "children": [
      {
@@ -2108,7 +2108,7 @@
       "code": "18.2"
      },
      {
-      "title": "Overview of Huawei Access Network Management System",
+      "title": "Overview of the Access Network Management System",
       "code": "18.3"
      },
      {
@@ -2348,14 +2348,14 @@
    "detail": "01 Access Network Evolution and Application, 05 PON Network Overview, 06 GPON Principles, 07 XG(S)-PON Principles."
   },
   {
-   "outcome": "Configure Huawei access equipment",
+   "outcome": "Configure access equipment",
    "chapters": [
     "13",
     "14",
     "15",
     "16"
    ],
-   "detail": "13 VLAN and Service Flow of Huawei Access Network, 14 GPON OLT Basic Operation, 15 GPON ONU Basic Operations, 16 GPON Data Service Configuration."
+   "detail": "13 VLAN and Service Flow on the Access Network, 14 GPON OLT Basic Operation, 15 GPON ONU Basic Operations, 16 GPON Data Service Configuration."
   },
   {
    "outcome": "Perform FTTH planning and design",
@@ -2395,7 +2395,7 @@
    "detail": "17.4 ODN Operation and Maintenance and 18 NMS Basics: SNMP, eSight, iManager U2000, iMaster NCE-FAN."
   }
  ],
- "certificationNote": "Chapter 00.3 covers the HCIA-Access certification and the knowledge system it tests, and chapters 01 to 18 follow that knowledge system. Chapters 19 to 21 (FTTH design, quantity calculation and BOQ, outside-plant work) are professional engineering practice and go beyond the exam scope. Completing this course prepares you for the HCIA-Access knowledge areas; it does not grant a Huawei certification. The certificate is issued by Huawei after you pass their exam.",
+ "certificationNote": "Chapter 00.3 covers the access network certification and the knowledge system it tests, and chapters 01 to 18 follow that knowledge system. Chapters 19 to 21 (FTTH design, quantity calculation and BOQ, outside-plant work) are professional engineering practice and go beyond the exam scope. Completing this course prepares you for that certification's knowledge areas; it does not grant the certificate. The certificate is issued by the certification body after you pass their exam.",
  "sampleLessons": [
   {
    "code": "05.1",
@@ -2435,8 +2435,8 @@
    ],
    "description": "Bring an OLT and an ONU up, add the ONU, and read the state of the link.",
    "tools": [
-    "Huawei OLT",
-    "Huawei ONU",
+    "OLT",
+    "ONU",
     "Command line"
    ],
    "objectives": [

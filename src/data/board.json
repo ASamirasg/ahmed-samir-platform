@@ -75,7 +75,7 @@
        "owner": "We build"
       },
       {
-       "name": "00.3 HCIA-Access Certification",
+       "name": "00.3 Access Certification",
        "video": "video",
        "nvideos": 1,
        "nscripts": 2,
@@ -1761,7 +1761,7 @@
      "subfolders": []
     },
     {
-     "name": "13. VLAN and Service Flow of Huawei Access Network",
+     "name": "13. VLAN and Service Flow on the Access Network",
      "num": 13,
      "topics": [
       {
@@ -2549,7 +2549,7 @@
        "owner": "We build"
       },
       {
-       "name": "18.3 Overview of Huawei Access Network Management System",
+       "name": "18.3 Overview of the Access Network Management System",
        "video": "none",
        "nvideos": 0,
        "nscripts": 0,

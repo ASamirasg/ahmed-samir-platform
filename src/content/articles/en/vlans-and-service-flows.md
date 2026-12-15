@@ -43,4 +43,4 @@ Only when all five are yes is it worth looking at the customer's router.
 
 Every one of these faults is a configuration fact that can be taught in an hour and then recognised for years. That is the argument for learning the service flow as a chain rather than as a set of commands: commands differ between platforms, the chain does not.
 
-Chapters 03, 10, 11, 12, 13 and 16 of Access 360° cover this material: VLAN principles, PPP and PPPoE, DHCP, ONU service interfaces, VLANs and service flows on Huawei access equipment, and GPON data service configuration.
+Chapters 03, 10, 11, 12, 13 and 16 of Access 360° cover this material: VLAN principles, PPP and PPPoE, DHCP, ONU service interfaces, VLANs and service flows on access equipment, and GPON data service configuration.

@@ -1,6 +1,7 @@
 import type { APIRoute } from 'astro';
 import { courses, publishedArticles, islamic, languages, categoryLabel, type CurriculumNode } from '../lib/content';
 import { url } from '../lib/url';
+import { allTracks, trackTotals } from '../lib/roadmap';
 
 type Item = { title: string; url: string; kind: string; text: string };
 
@@ -39,6 +40,27 @@ export const GET: APIRoute = async () => {
         text: m.summary ?? '',
       });
     }
+  }
+
+  items.push({
+    title: 'Roadmaps — every track on one page',
+    url: url('/roadmaps/'),
+    kind: 'Roadmaps',
+    text: 'every track, chapters in teaching order, what is open now and what is still in production',
+  });
+
+  for (const t of allTracks) {
+    const totals = trackTotals(t);
+    items.push({
+      title: `${t.title} — roadmap`,
+      url: url(`/courses/${t.id}/roadmap/`),
+      kind: 'Roadmap',
+      text: [
+        t.note ?? '',
+        `${totals.ready} of ${totals.chapters} chapters ready`,
+        ...t.chapters.map((c) => `${c.code} ${c.title}`),
+      ].join(' · '),
+    });
   }
 
   for (const a of await publishedArticles()) {

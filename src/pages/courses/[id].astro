@@ -30,6 +30,7 @@ const articles = (await publishedArticles())
   .slice(0, 3);
 
 const hasModules = (course.modules?.length ?? 0) > 0;
+const hasCurriculum = (course.curriculum?.children?.length ?? 0) > 0;
 const enrolMessage = `Hello Ahmed, I would like information about the ${course.title} track.`;
 
 const sections = [
@@ -43,7 +44,7 @@ const sections = [
   { id: 'projects', label: 'Engineering projects' },
   { id: 'assessments', label: 'Assessments' },
   ...(hasModules ? [{ id: 'modules', label: 'What the track covers' }] : []),
-  { id: 'curriculum', label: 'Complete curriculum' },
+  ...(hasCurriculum ? [{ id: 'curriculum', label: 'Complete curriculum' }] : []),
   { id: 'resources', label: 'Learning resources' },
   ...(articles.length > 0 ? [{ id: 'articles', label: 'Related articles' }] : []),
   { id: 'enrol', label: 'Ask about this track' },
@@ -204,6 +205,7 @@ const jsonLd = {
           </div>
         )}
 
+        {hasCurriculum && (
         <div style="margin-top:2.8rem">
           <p class="eyebrow">{hasModules ? '11' : '10'} — Curriculum</p>
           <h2>Complete curriculum</h2>
@@ -216,9 +218,10 @@ const jsonLd = {
           )}
           <Curriculum course={course} />
         </div>
+        )}
 
         <div id="resources" style="margin-top:2.8rem">
-          <p class="eyebrow">{hasModules ? '12' : '11'} — Resources</p>
+          <p class="eyebrow">{hasCurriculum ? (hasModules ? '12' : '11') : (hasModules ? '11' : '10')} — Resources</p>
           <h2>Learning resources</h2>
           {(course.resources?.filter((r) => r.public && r.url).length ?? 0) > 0 ? (
             <div class="grid grid--2">
@@ -241,7 +244,7 @@ const jsonLd = {
 
         {articles.length > 0 && (
           <div id="articles" style="margin-top:2.8rem">
-            <p class="eyebrow">{hasModules ? '13' : '12'} — Reading</p>
+            <p class="eyebrow">{hasCurriculum ? (hasModules ? '13' : '12') : (hasModules ? '12' : '11')} — Reading</p>
             <h2>Related articles</h2>
             <div class="grid grid--3">
               {articles.map((a) => <ArticleCard article={a} />)}
@@ -251,7 +254,7 @@ const jsonLd = {
 
         <div id="enrol" style="margin-top:2.8rem">
           <div class="cta-band">
-            <p class="eyebrow">{hasModules ? '14' : '13'} — Contact</p>
+            <p class="eyebrow">{hasCurriculum ? (hasModules ? '14' : '13') : (hasModules ? '13' : '12')} — Contact</p>
             <h2>Ask about {course.title}</h2>
             <p>Send the track name and I will reply with the current outline, the schedule and what enrolment involves. There is no checkout on this site.</p>
             <div class="btn-row" style="margin-top:1.3rem">

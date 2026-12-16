@@ -98,7 +98,9 @@ const jsonLd = {
       </div>
       <div class="btn-row" style="margin-top:1.3rem">
         <WhatsAppButton message={enrolMessage} label="Ask about this track" class="btn btn--light" />
-        <a class="btn btn--outline-light" href="#curriculum">See the curriculum</a>
+        {hasCurriculum && (
+          <a class="btn btn--outline-light" href="#curriculum">See the curriculum</a>
+        )}
         {hasRoadmap && (
           <a class="btn btn--outline-light" href={url(`/courses/${course.id}/roadmap/`)}>See the whole path as a roadmap</a>
         )}

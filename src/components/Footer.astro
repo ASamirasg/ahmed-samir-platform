@@ -28,8 +28,6 @@ const year = new Date().getFullYear();
         <ul class="footer-list">
           <li><a href={url('/articles/')}>All articles</a></li>
           {ARTICLE_CATEGORIES.slice(0, 4).map((c) => <li><a href={url(`/articles/category/${c.id}/`)}>{c.label}</a></li>)}
-          <li><a href={url('/islamic-studies/')}>Islamic Studies</a></li>
-          <li><a href={url('/languages/')}>Languages</a></li>
         </ul>
       </div>
       <div>

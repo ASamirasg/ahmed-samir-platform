@@ -7,7 +7,7 @@
  "order": 8,
  "icon": "data",
  "curriculumStatus": "published",
- "curriculumNote": "Chapters 02, 03 and 04 are built: each has its teaching pack in English and Arabic, a start workbook, a finished workbook and the screenshots. Chapter 01 is not built yet and is listed as not built rather than hidden.",
+ "curriculumNote": "Chapter 00 is the course guide; chapters 02, 03 and 04 are built, each with its teaching pack in English and Arabic, a start workbook, a finished workbook and the screenshots.",
  "summary": "Excel built around access network work: the span list, the formulas that survive a real BOQ, and the tables that turn a drawing into quantities, with a workbook for every chapter.",
  "overview": [
   "This is Excel taught on the work an access engineer actually does. The span list first, because every quantity job starts there, then the formulas that have to keep working when the design changes, then the tables that hold a bill of quantities together.",
@@ -41,12 +41,16 @@
   "title": "Excel for Network Engineers",
   "children": [
    {
-    "code": "01",
-    "title": "Not built yet",
+    "code": "00",
+    "title": "Course Guide",
     "children": [
      {
-      "code": "01.1",
-      "title": "Not built"
+      "code": "00.1",
+      "title": "Course structure (English)"
+     },
+     {
+      "code": "00.2",
+      "title": "Course structure (Arabic)"
      }
     ]
    },

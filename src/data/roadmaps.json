@@ -297,7 +297,7 @@
         {
          "id": "1JNOmfgoqnd3k15SghCqECk6tu19qPPJl",
          "name": "Course-01.1-Final-Output-EN-12m28.mp4",
-         "mb": 8.0
+         "mb": 8
         }
        ],
        "deck": null,
@@ -1233,7 +1233,7 @@
         {
          "id": "1iHsAFiCVMwiQbLnE21B1EL4ATMJdqqrc",
          "name": "Access-360-12.1-Overview-of-ONU-Deployment-Scenarios-and-Interface-Types-EN.mp4",
-         "mb": 13.0
+         "mb": 13
         }
        ],
        "deck": null,
@@ -1559,7 +1559,7 @@
         {
          "id": "1JBBHpUMKCZqSQH0iQ62pNBGLAjIG70vw",
          "name": "Access-360-16.1-Introduction-to-Data-Services-EN.mp4",
-         "mb": 9.0
+         "mb": 9
         }
        ],
        "deck": {
@@ -2757,7 +2757,7 @@
    "title": "QGIS and FiberQ",
    "hasChapters": true,
    "measuredAt": "16 December 2026",
-   "note": "A chapter is ready when its full written pack exists in English and Arabic. These courses are written, not recorded, so there is no video to count.",
+   "note": "A chapter is ready when its full written pack exists in English and Arabic. This course is written, not recorded, so there is no video to count.",
    "stages": [
     {
      "kicker": "00 · Start here",
@@ -2774,16 +2774,6 @@
      "codes": [
       "01",
       "02"
-     ]
-    },
-    {
-     "kicker": "Gap",
-     "label": "Chapters 03 to 05",
-     "desc": "Numbered and not built yet, so they are shown as empty rather than hidden",
-     "codes": [
-      "03",
-      "04",
-      "05"
      ]
     },
     {
@@ -3101,69 +3091,6 @@
      "videosCount": 0
     },
     {
-     "code": "03",
-     "title": "Not built yet",
-     "state": "production",
-     "access": "paid",
-     "intro": null,
-     "topics": [
-      {
-       "code": "03.1",
-       "title": "Chapter not built yet",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      }
-     ],
-     "openCount": 0,
-     "lockedCount": 0,
-     "buildingCount": 1,
-     "videosCount": 0
-    },
-    {
-     "code": "04",
-     "title": "Not built yet",
-     "state": "production",
-     "access": "paid",
-     "intro": null,
-     "topics": [
-      {
-       "code": "04.1",
-       "title": "Chapter not built yet",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      }
-     ],
-     "openCount": 0,
-     "lockedCount": 0,
-     "buildingCount": 1,
-     "videosCount": 0
-    },
-    {
-     "code": "05",
-     "title": "Not built yet",
-     "state": "production",
-     "access": "paid",
-     "intro": null,
-     "topics": [
-      {
-       "code": "05.1",
-       "title": "Chapter not built yet",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      }
-     ],
-     "openCount": 0,
-     "lockedCount": 0,
-     "buildingCount": 1,
-     "videosCount": 0
-    },
-    {
      "code": "06",
      "title": "Outputs (OSV and BOM)",
      "state": "ready",
@@ -3373,7 +3300,7 @@
    "title": "AutoCAD 360",
    "hasChapters": true,
    "measuredAt": "16 December 2026",
-   "note": "Chapter 01 is complete with its English narration and Arabic script; chapters 02 to 09 have their folders and their topic lists and nothing inside them yet. DRAW THE NETWORK, the Arabic practical companion build, runs alongside and is not counted here.",
+   "note": "Chapter 01 is built, with its English narration and its Arabic script. The rest of the course is still being written.",
    "stages": [
     {
      "kicker": "00 · Start here",
@@ -3382,35 +3309,6 @@
      "codes": [
       "00",
       "01"
-     ]
-    },
-    {
-     "kicker": "Module 1",
-     "label": "Drawing fundamentals",
-     "desc": "Geometry, layers and the standards that make a sheet readable",
-     "codes": [
-      "02",
-      "03",
-      "04"
-     ]
-    },
-    {
-     "kicker": "Module 2",
-     "label": "Sheets and details",
-     "desc": "Annotation, the duct layout, and the equipment details",
-     "codes": [
-      "05",
-      "06",
-      "07"
-     ]
-    },
-    {
-     "kicker": "Module 3",
-     "label": "Delivery",
-     "desc": "Splices, schedules, plotting and the build pack",
-     "codes": [
-      "08",
-      "09"
      ]
     }
    ],
@@ -3459,7 +3357,7 @@
         {
          "id": "1HVG2eC07ciTzMY7uZVBNxeVOpd7CUbEE",
          "name": "AutoCAD-360-01.0-Introduction-to-this-Chapter-EN.mp4",
-         "mb": 4.0
+         "mb": 4
         }
        ],
        "deck": null,
@@ -3526,430 +3424,6 @@
      "lockedCount": 3,
      "buildingCount": 0,
      "videosCount": 5
-    },
-    {
-     "code": "02",
-     "title": "Drawing and Editing Geometry",
-     "state": "production",
-     "access": "paid",
-     "intro": null,
-     "topics": [
-      {
-       "code": "02.0",
-       "title": "02.0 Introduction to this Chapter",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      },
-      {
-       "code": "02.1",
-       "title": "02.1 Lines, Polylines and Precise Input",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      },
-      {
-       "code": "02.2",
-       "title": "02.2 Snaps, Grips and Editing Commands",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      },
-      {
-       "code": "02.3",
-       "title": "02.3 Offset, Array and Repeat Work",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      },
-      {
-       "code": "02.4",
-       "title": "02.4 Quiz",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": true
-      }
-     ],
-     "openCount": 0,
-     "lockedCount": 0,
-     "buildingCount": 5,
-     "videosCount": 0
-    },
-    {
-     "code": "03",
-     "title": "Layers and Drawing Standards",
-     "state": "production",
-     "access": "paid",
-     "intro": null,
-     "topics": [
-      {
-       "code": "03.0",
-       "title": "03.0 Introduction to this Chapter",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      },
-      {
-       "code": "03.1",
-       "title": "03.1 The Layer Model for a Telecom Sheet",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      },
-      {
-       "code": "03.2",
-       "title": "03.2 Linetypes, Lineweights and Plot Styles",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      },
-      {
-       "code": "03.3",
-       "title": "03.3 Templates and Drawing Standards",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      },
-      {
-       "code": "03.4",
-       "title": "03.4 Quiz",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": true
-      }
-     ],
-     "openCount": 0,
-     "lockedCount": 0,
-     "buildingCount": 5,
-     "videosCount": 0
-    },
-    {
-     "code": "04",
-     "title": "Blocks and Symbols",
-     "state": "production",
-     "access": "paid",
-     "intro": null,
-     "topics": [
-      {
-       "code": "04.0",
-       "title": "04.0 Introduction to this Chapter",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      },
-      {
-       "code": "04.1",
-       "title": "04.1 Blocks, Attributes and Symbol Libraries",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      },
-      {
-       "code": "04.2",
-       "title": "04.2 Dynamic Blocks for Cabinets and Manholes",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      },
-      {
-       "code": "04.3",
-       "title": "04.3 Legends, Counts and Symbol Control",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      },
-      {
-       "code": "04.4",
-       "title": "04.4 Quiz",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": true
-      }
-     ],
-     "openCount": 0,
-     "lockedCount": 0,
-     "buildingCount": 5,
-     "videosCount": 0
-    },
-    {
-     "code": "05",
-     "title": "Annotation and Dimensioning",
-     "state": "production",
-     "access": "paid",
-     "intro": null,
-     "topics": [
-      {
-       "code": "05.0",
-       "title": "05.0 Introduction to this Chapter",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      },
-      {
-       "code": "05.1",
-       "title": "05.1 Text, Mtext and Text Styles",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      },
-      {
-       "code": "05.2",
-       "title": "05.2 Dimensions, Datums and Tolerances",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      },
-      {
-       "code": "05.3",
-       "title": "05.3 Leaders, Tables and Callouts",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      },
-      {
-       "code": "05.4",
-       "title": "05.4 Quiz",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": true
-      }
-     ],
-     "openCount": 0,
-     "lockedCount": 0,
-     "buildingCount": 5,
-     "videosCount": 0
-    },
-    {
-     "code": "06",
-     "title": "The Civil and Duct Layout Sheet",
-     "state": "production",
-     "access": "paid",
-     "intro": null,
-     "topics": [
-      {
-       "code": "06.0",
-       "title": "06.0 Introduction to this Chapter",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      },
-      {
-       "code": "06.1",
-       "title": "06.1 Route Plan Sheets and Sheet Splits",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      },
-      {
-       "code": "06.2",
-       "title": "06.2 Trench and Duct Cross-Sections",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      },
-      {
-       "code": "06.3",
-       "title": "06.3 Manhole Schedules and Chamber Details",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      },
-      {
-       "code": "06.4",
-       "title": "06.4 Quiz",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": true
-      }
-     ],
-     "openCount": 0,
-     "lockedCount": 0,
-     "buildingCount": 5,
-     "videosCount": 0
-    },
-    {
-     "code": "07",
-     "title": "Cabinet, ODF and Rack Details",
-     "state": "production",
-     "access": "paid",
-     "intro": null,
-     "topics": [
-      {
-       "code": "07.0",
-       "title": "07.0 Introduction to this Chapter",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      },
-      {
-       "code": "07.1",
-       "title": "07.1 Cabinet Elevations and Internal Layout",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      },
-      {
-       "code": "07.2",
-       "title": "07.2 ODF, Patch Panel and Tray Details",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      },
-      {
-       "code": "07.3",
-       "title": "07.3 Station Room and Rack Layouts",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      },
-      {
-       "code": "07.4",
-       "title": "07.4 Quiz",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": true
-      }
-     ],
-     "openCount": 0,
-     "lockedCount": 0,
-     "buildingCount": 5,
-     "videosCount": 0
-    },
-    {
-     "code": "08",
-     "title": "Splice Diagrams and Cable Schedules",
-     "state": "production",
-     "access": "paid",
-     "intro": null,
-     "topics": [
-      {
-       "code": "08.0",
-       "title": "08.0 Introduction to this Chapter",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      },
-      {
-       "code": "08.1",
-       "title": "08.1 Splice Schematics and Fibre Assignment",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      },
-      {
-       "code": "08.2",
-       "title": "08.2 Cable Schedules and Duct Occupancy",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      },
-      {
-       "code": "08.3",
-       "title": "08.3 Drawing-to-BOQ Checks",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      },
-      {
-       "code": "08.4",
-       "title": "08.4 Quiz",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": true
-      }
-     ],
-     "openCount": 0,
-     "lockedCount": 0,
-     "buildingCount": 5,
-     "videosCount": 0
-    },
-    {
-     "code": "09",
-     "title": "Sheet Sets, Plotting and Handover",
-     "state": "production",
-     "access": "paid",
-     "intro": null,
-     "topics": [
-      {
-       "code": "09.0",
-       "title": "09.0 Introduction to this Chapter",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      },
-      {
-       "code": "09.1",
-       "title": "09.1 Layouts, Viewports and Title Blocks",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      },
-      {
-       "code": "09.2",
-       "title": "09.2 Plot Styles, PDF and Revision Control",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      },
-      {
-       "code": "09.3",
-       "title": "09.3 Issuing the Build Pack",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": false
-      },
-      {
-       "code": "09.4",
-       "title": "09.4 Quiz",
-       "status": "building",
-       "videos": [],
-       "deck": null,
-       "quiz": true
-      }
-     ],
-     "openCount": 0,
-     "lockedCount": 0,
-     "buildingCount": 5,
-     "videosCount": 0
     }
    ],
    "modules": []
@@ -3959,14 +3433,21 @@
    "title": "Excel for Network Engineers",
    "hasChapters": true,
    "measuredAt": "16 December 2026",
-   "note": "A chapter is ready when its teaching pack exists in English and Arabic with its workbooks. Chapter 01 is not built yet.",
+   "note": "A chapter is ready when its teaching pack exists in English and Arabic with its workbooks. This course is written, not recorded, so there is no video to count.",
    "stages": [
+    {
+     "kicker": "Start here",
+     "label": "Course guide",
+     "desc": "What the course covers and how it runs",
+     "codes": [
+      "00"
+     ]
+    },
     {
      "kicker": "Module 1",
      "label": "The span list",
      "desc": "The workbook that starts every quantity job",
      "codes": [
-      "01",
       "02"
      ]
     },
@@ -3982,24 +3463,48 @@
    ],
    "chapters": [
     {
-     "code": "01",
-     "title": "Not built yet",
-     "state": "production",
-     "access": "paid",
+     "code": "00",
+     "title": "Course Guide",
+     "state": "ready",
+     "access": "free",
      "intro": null,
      "topics": [
       {
-       "code": "01.1",
-       "title": "Chapter not built yet",
-       "status": "building",
+       "code": "00.1",
+       "title": "Course structure (English)",
+       "status": "open",
        "videos": [],
+       "files": [
+        {
+         "id": "1WpIYEtw22WOKnm1_ATQ4j93pRoRpi138",
+         "name": "course structure (English)",
+         "label": "Open the course structure (English)",
+         "kind": "file"
+        }
+       ],
+       "deck": null,
+       "quiz": false
+      },
+      {
+       "code": "00.2",
+       "title": "Course structure (Arabic)",
+       "status": "open",
+       "videos": [],
+       "files": [
+        {
+         "id": "1zSsjbMh6d-TuSBocH_GkO3XmbaYBODlW",
+         "name": "course structure (Arabic)",
+         "label": "Open the course structure (Arabic)",
+         "kind": "file"
+        }
+       ],
        "deck": null,
        "quiz": false
       }
      ],
-     "openCount": 0,
+     "openCount": 2,
      "lockedCount": 0,
-     "buildingCount": 1,
+     "buildingCount": 0,
      "videosCount": 0
     },
     {
@@ -4221,40 +3726,6 @@
     }
    ],
    "modules": []
-  },
-  {
-   "id": "data-analysis",
-   "title": "Data Analysis",
-   "hasChapters": false,
-   "measuredAt": null,
-   "stages": [],
-   "chapters": [],
-   "modules": [
-    "Excel",
-    "Power Query",
-    "Power Pivot",
-    "SQL",
-    "Python for Data Analysis",
-    "Power BI",
-    "Data Visualisation"
-   ],
-   "note": "The chapter list for this track is not set yet. What exists today is the module outline below; there are no chapter pages to open."
-  },
-  {
-   "id": "design-engineering-tools",
-   "title": "Design & Engineering Tools",
-   "hasChapters": false,
-   "measuredAt": null,
-   "stages": [],
-   "chapters": [],
-   "modules": [
-    "QGIS / GIS",
-    "AutoCAD",
-    "Google Earth",
-    "Engineering Design",
-    "Telecom Network Planning Tools"
-   ],
-   "note": "The chapter list for this track is not set yet. What exists today is the module outline below; there are no chapter pages to open."
   },
   {
    "id": "project-management",

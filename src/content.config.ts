@@ -15,11 +15,7 @@ const articles = defineCollection({
     category: z.enum([
       'access-360',
       'core-360',
-      'data-analysis',
-      'design-tools',
-      'project-management',
       'telecommunications',
-      'engineering-technology',
     ]),
     tags: z.array(z.string()).default([]),
     pubDate: z.coerce.date(),

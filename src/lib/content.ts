@@ -1,20 +1,14 @@
 import site from '../data/site.json';
 import social from '../data/social-links.json';
 import resources from '../data/resources.json';
-import islamic from '../data/islamic-studies.json';
-import languages from '../data/languages.json';
 import { getCollection, type CollectionEntry } from 'astro:content';
 
-export { site, social, resources, islamic, languages };
+export { site, social, resources };
 
 export const ARTICLE_CATEGORIES = [
   { id: 'access-360', label: 'Access 360°' },
   { id: 'core-360', label: 'Core 360°' },
-  { id: 'data-analysis', label: 'Data Analysis' },
-  { id: 'design-tools', label: 'Design Tools' },
-  { id: 'project-management', label: 'Project Management' },
   { id: 'telecommunications', label: 'Telecommunications' },
-  { id: 'engineering-technology', label: 'Engineering & Technology' },
 ] as const;
 
 export type ArticleCategoryId = (typeof ARTICLE_CATEGORIES)[number]['id'];

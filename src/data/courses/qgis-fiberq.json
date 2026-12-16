@@ -7,7 +7,7 @@
  "order": 6,
  "icon": "globe",
  "curriculumStatus": "published",
- "curriculumNote": "Chapters 00, 01, 02, 06 and 07 are built, each with its step-by-step guide, one-page summary, exercise workbook and social posts in English and Arabic. Chapters 03, 04 and 05 are not built yet; their numbers are held and they are listed as not built rather than hidden.",
+ "curriculumNote": "Each chapter is built: a step-by-step guide, a one-page summary, an exercise workbook and social posts, in English and Arabic.",
  "summary": "Fiber network mapping in QGIS with FiberQ: routes, manholes, outputs, quantities and an end-to-end GPON project, taught step by step with screenshots and a workbook for every chapter.",
  "overview": [
   "This track takes the map from the field to the drawing. It starts with the project setup and the data the course runs on, draws the route and the manholes that break it, then turns the map into outputs: quantities, a bill of materials and a finished end-to-end GPON project.",
@@ -104,36 +104,6 @@
      {
       "code": "02.4",
       "title": "Social posts"
-     }
-    ]
-   },
-   {
-    "code": "03",
-    "title": "Not built yet",
-    "children": [
-     {
-      "code": "03.1",
-      "title": "Not built"
-     }
-    ]
-   },
-   {
-    "code": "04",
-    "title": "Not built yet",
-    "children": [
-     {
-      "code": "04.1",
-      "title": "Not built"
-     }
-    ]
-   },
-   {
-    "code": "05",
-    "title": "Not built yet",
-    "children": [
-     {
-      "code": "05.1",
-      "title": "Not built"
      }
     ]
    },

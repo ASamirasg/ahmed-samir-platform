@@ -1,5 +1,5 @@
 import type { APIRoute } from 'astro';
-import { courses, publishedArticles, islamic, languages, categoryLabel, type CurriculumNode } from '../lib/content';
+import { courses, publishedArticles, categoryLabel, type CurriculumNode } from '../lib/content';
 import { url } from '../lib/url';
 import { allTracks, trackTotals } from '../lib/roadmap';
 
@@ -69,19 +69,6 @@ export const GET: APIRoute = async () => {
       url: url(`/articles/${a.id}/`),
       kind: `Article · ${categoryLabel(a.data.category)}`,
       text: [a.data.description, a.data.tags.join(' '), a.data.lang === 'ar' ? 'عربي' : 'English'].join(' '),
-    });
-  }
-
-  for (const c of islamic.categories) {
-    items.push({ title: `${c.title} — ${c.titleAr}`, url: url(`/islamic-studies/${c.id}/`), kind: 'Islamic Studies', text: c.summary });
-  }
-
-  for (const l of languages.languages) {
-    items.push({
-      title: `${l.title} — learning roadmap`,
-      url: url(`/languages/${l.id}/`),
-      kind: 'Languages',
-      text: [l.summary, l.goal, ...l.roadmap.map((r) => `${r.level} ${r.focus}`)].join(' '),
     });
   }
 

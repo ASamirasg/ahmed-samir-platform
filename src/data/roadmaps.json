@@ -2753,8 +2753,8 @@
    "modules": []
   },
   {
-   "id": "qgis-fiberq",
-   "title": "QGIS and FiberQ",
+   "id": "qgis",
+   "title": "QGIS",
    "hasChapters": true,
    "measuredAt": "16 December 2026",
    "note": "A chapter is ready when its full written pack exists in English and Arabic. This course is written, not recorded, so there is no video to count.",

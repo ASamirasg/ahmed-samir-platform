@@ -1,6 +1,6 @@
 {
- "id": "qgis-fiberq",
- "title": "QGIS and FiberQ",
+ "id": "qgis",
+ "title": "QGIS",
  "tagline": "Professional Learning Track",
  "subtitle": "Map the network, from route to issued outputs",
  "status": "published",
@@ -8,7 +8,7 @@
  "icon": "globe",
  "curriculumStatus": "published",
  "curriculumNote": "Each chapter is built: a step-by-step guide, a one-page summary, an exercise workbook and social posts, in English and Arabic.",
- "summary": "Fiber network mapping in QGIS with FiberQ: routes, manholes, outputs, quantities and an end-to-end GPON project, taught step by step with screenshots and a workbook for every chapter.",
+ "summary": "Fiber network mapping in QGIS: routes, manholes, outputs, quantities and an end-to-end GPON project, taught step by step with screenshots and a workbook for every chapter.",
  "overview": [
   "This track takes the map from the field to the drawing. It starts with the project setup and the data the course runs on, draws the route and the manholes that break it, then turns the map into outputs: quantities, a bill of materials and a finished end-to-end GPON project.",
   "Every built chapter is a pack, not a slide deck: a step-by-step guide you follow with the screenshots open, a one-page summary to keep beside you, an exercise workbook to do the work in, and the social posts that go with it. English and Arabic, the same content."
@@ -39,7 +39,7 @@
  "relatedArticles": [],
  "curriculum": {
   "code": "",
-  "title": "QGIS and FiberQ",
+  "title": "QGIS",
   "children": [
    {
     "code": "00",

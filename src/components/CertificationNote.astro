@@ -17,9 +17,11 @@ const certs = course.certifications ?? [];
     ) : (
       <p class="small muted">No vendor certification is tied to this track.</p>
     )}
-    <p class="small muted" style="margin-top:1rem">
-      The exam is booked with the vendor, under the vendor's name and fees. The course covers the knowledge areas it tests.
-    </p>
+    {certs.length > 0 && (
+      <p class="small muted" style="margin-top:1rem">
+        The exam is booked with the vendor, under the vendor's name and fees. The course covers the knowledge areas it tests.
+      </p>
+    )}
   </div>
   <div class="panel">
     <p class="eyebrow">B — Professional skills</p>

@@ -47,7 +47,7 @@
  "certifications": [
   {
    "name": "Access network certification",
-   "note": "Chapter 00.3 covers the certification and the knowledge system it tests."
+   "note": "Covered across chapters 01 to 18, not by a single chapter. Chapter 00.3 introduces the certification and the knowledge system it tests."
   }
  ],
  "modules": [],
@@ -2395,7 +2395,7 @@
    "detail": "17.4 ODN Operation and Maintenance and 18 NMS Basics: SNMP, eSight, iManager U2000, iMaster NCE-FAN."
   }
  ],
- "certificationNote": "Chapter 00.3 covers the access network certification and the knowledge system it tests, and chapters 01 to 18 follow that knowledge system. Chapters 19 to 21 (FTTH design, quantity calculation and BOQ, outside-plant work) are professional engineering practice and go beyond the exam scope. Completing this course prepares you for that certification's knowledge areas; it does not grant the certificate. The certificate is issued by the certification body after you pass their exam.",
+ "certificationNote": "The certification is prepared across the track, not in one chapter. Chapters 01 to 18 cover the knowledge areas the exam tests: access network principles, PON and xDSL, the protocols that deliver a subscriber's service, VLANs and service flows, OLT and ONU operation, ODN and network management. Chapter 00.3 introduces the certification itself and the knowledge system behind it. Chapters 19 to 21 (FTTH design, quantity calculation and BOQ, outside-plant work) are professional engineering practice beyond the exam scope. Completing this course prepares you for the certification's knowledge areas; it does not grant the certificate. The certificate is issued by the certification body after you pass their exam.",
  "sampleLessons": [
   {
    "code": "05.1",

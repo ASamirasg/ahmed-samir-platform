@@ -44,7 +44,7 @@ const jsonLd = {
             <p>{track.note}</p>
             <div class="btn-row">
               <a class="btn btn--primary" href={url(roadmapPath(track.id))}>Open the roadmap</a>
-              <a class="btn btn--ghost" href={url(`/courses/${track.id}/`)}>Course page</a>
+              {track.courseHref !== null && <a class="btn btn--ghost" href={url(track.courseHref ?? `/courses/${track.id}/`)}>Course page</a>}
             </div>
           </article>
         ))}

@@ -3743,6 +3743,236 @@
     "Project Management Information Systems (PMIS)"
    ],
    "note": null
+  },
+  {
+   "id": "design",
+   "title": "Design",
+   "hasChapters": true,
+   "note": null,
+   "measuredAt": null,
+   "courseHref": null,
+   "stages": [
+    {
+     "kicker": "Start here",
+     "label": "The design chain",
+     "desc": "What a design must deliver, and how the four tools hand work to each other",
+     "codes": [
+      "ACCESS 19"
+     ]
+    },
+    {
+     "kicker": "Tool 1",
+     "label": "QGIS — the spatial design",
+     "desc": "Routes, manholes and the plan drawn on the real map",
+     "codes": [
+      "QGIS 00",
+      "QGIS 01",
+      "QGIS 02",
+      "QGIS 06",
+      "QGIS 07"
+     ]
+    },
+    {
+     "kicker": "Tool 2",
+     "label": "Google Earth — checking the route",
+     "desc": "The route walked against the ground before a single sheet is drawn",
+     "codes": [
+      "GE 19.5"
+     ]
+    },
+    {
+     "kicker": "Tool 3",
+     "label": "AutoCAD — the design sheet",
+     "desc": "Layers, legend, scale and the drawing that goes to site",
+     "codes": [
+      "CAD 00",
+      "CAD 01"
+     ]
+    },
+    {
+     "kicker": "Tool 4",
+     "label": "Excel — the BOQ",
+     "desc": "Span lists, formulas and tables: the quantities the design produces",
+     "codes": [
+      "XLS 00",
+      "XLS 02",
+      "XLS 03",
+      "XLS 04"
+     ]
+    }
+   ],
+   "chapters": [
+    {
+     "code": "ACCESS 19",
+     "title": "FTTH Network Design",
+     "state": "ready",
+     "access": "paid",
+     "intro": null,
+     "topics": [],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 0,
+     "videosCount": 0,
+     "href": "/courses/access-360/chapter/19/"
+    },
+    {
+     "code": "QGIS 00",
+     "title": "Course Introduction and Project Setup",
+     "state": "ready",
+     "access": "free",
+     "intro": null,
+     "topics": [],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 0,
+     "videosCount": 0,
+     "href": "/courses/qgis/chapter/00/"
+    },
+    {
+     "code": "QGIS 01",
+     "title": "Routes",
+     "state": "ready",
+     "access": "paid",
+     "intro": null,
+     "topics": [],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 0,
+     "videosCount": 0,
+     "href": "/courses/qgis/chapter/01/"
+    },
+    {
+     "code": "QGIS 02",
+     "title": "Manholes",
+     "state": "ready",
+     "access": "paid",
+     "intro": null,
+     "topics": [],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 0,
+     "videosCount": 0,
+     "href": "/courses/qgis/chapter/02/"
+    },
+    {
+     "code": "QGIS 06",
+     "title": "Outputs (OSV and BOM)",
+     "state": "ready",
+     "access": "paid",
+     "intro": null,
+     "topics": [],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 0,
+     "videosCount": 0,
+     "href": "/courses/qgis/chapter/06/"
+    },
+    {
+     "code": "QGIS 07",
+     "title": "End-to-End GPON Project",
+     "state": "ready",
+     "access": "paid",
+     "intro": null,
+     "topics": [],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 0,
+     "videosCount": 0,
+     "href": "/courses/qgis/chapter/07/"
+    },
+    {
+     "code": "GE 19.5",
+     "title": "Google Earth: Checking the Route",
+     "state": "ready",
+     "access": "paid",
+     "intro": null,
+     "topics": [],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 0,
+     "videosCount": 0,
+     "href": "/courses/access-360/chapter/19/"
+    },
+    {
+     "code": "CAD 00",
+     "title": "Course Guide",
+     "state": "ready",
+     "access": "free",
+     "intro": null,
+     "topics": [],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 0,
+     "videosCount": 0,
+     "href": "/courses/autocad/chapter/00/"
+    },
+    {
+     "code": "CAD 01",
+     "title": "The Drawing Environment",
+     "state": "ready",
+     "access": "paid",
+     "intro": null,
+     "topics": [],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 0,
+     "videosCount": 0,
+     "href": "/courses/autocad/chapter/01/"
+    },
+    {
+     "code": "XLS 00",
+     "title": "Course Guide",
+     "state": "ready",
+     "access": "free",
+     "intro": null,
+     "topics": [],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 0,
+     "videosCount": 0,
+     "href": "/courses/excel-network-engineers/chapter/00/"
+    },
+    {
+     "code": "XLS 02",
+     "title": "Span List",
+     "state": "ready",
+     "access": "paid",
+     "intro": null,
+     "topics": [],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 0,
+     "videosCount": 0,
+     "href": "/courses/excel-network-engineers/chapter/02/"
+    },
+    {
+     "code": "XLS 03",
+     "title": "Formulas",
+     "state": "ready",
+     "access": "paid",
+     "intro": null,
+     "topics": [],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 0,
+     "videosCount": 0,
+     "href": "/courses/excel-network-engineers/chapter/03/"
+    },
+    {
+     "code": "XLS 04",
+     "title": "Tables",
+     "state": "ready",
+     "access": "paid",
+     "intro": null,
+     "topics": [],
+     "openCount": 0,
+     "lockedCount": 0,
+     "buildingCount": 0,
+     "videosCount": 0,
+     "href": "/courses/excel-network-engineers/chapter/04/"
+    }
+   ],
+   "modules": []
   }
  ]
 }

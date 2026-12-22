@@ -18,6 +18,8 @@ export type Chapter = {
   code: string;
   title: string;
   state: 'ready' | 'partial' | 'production';
+  /** When set, the chapter lives in another track and this is its page. */
+  href?: string | null;
   access: 'free' | 'paid';
   intro: {
     covers?: string;
@@ -39,6 +41,7 @@ export type Track = {
   id: string;
   title: string;
   hasChapters: boolean;
+  courseHref?: string | null;
   note: string | null;
   measuredAt: string | null;
   stages: Stage[];

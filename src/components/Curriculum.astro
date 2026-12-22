@@ -12,10 +12,7 @@ const introAr = chapters.filter((c) => c.intro?.ar).length;
 <div class="curriculum" id="curriculum">
   <div class="curriculum__toolbar">
     <p class="small muted curriculum__summary">
-      {stats.chapters} chapters · {stats.nodes} topics and sub-topics · chapters, topics and numbering kept exactly as written in the course outline
-      {(introEn > 0 || introAr > 0) ? (
-        <> · chapter introductions: {introEn} in English{introAr > 0 ? `, ${introAr} in Arabic` : ''}.</>
-      ) : <>.</>}
+      Chapters, topics and numbering kept exactly as written in the course outline.
     </p>
     <div class="curriculum__tools">
       <label class="curriculum__filter">

@@ -54,23 +54,13 @@ const jsonLd = {
       <h1>The whole path on one page</h1>
       {track.hasChapters ? (
         <p class="hero__sub" style="margin-bottom:0.8rem">
-          {totals.chapters} chapters, {totals.topics} topics, in the order the course teaches them. Every box below is a chapter and opens its own page.
+          Every chapter in the order the course teaches it. Every box below is a chapter and opens its own page.
         </p>
       ) : (
         <p class="hero__sub" style="margin-bottom:0.8rem">
           The chapter list for this track is not set yet. What exists today is the module outline below; there are no chapter pages to open.
         </p>
       )}
-      <div class="page-head__badges">
-        {track.hasChapters ? (
-          <>
-            <span class="badge">{totals.ready} chapters ready</span>
-            <span class="badge">{totals.topics} topics</span>
-          </>
-        ) : (
-          <span class="badge">{track.modules.length} modules</span>
-        )}
-      </div>
       <div class="btn-row" style="margin-top:1.3rem">
         <a class="btn btn--light" href={url(`/downloads/${track.id}-roadmap.pdf`)} download>Download the roadmap (PDF)</a>
         {firstReady && (
@@ -107,10 +97,7 @@ const jsonLd = {
                         <span class={`rm-chip rm-chip--${c.state === 'ready' ? 'ready' : 'building'}`}>{stateLabel(c)}</span>
                       </div>
                       <div class="rm-title">{c.title}</div>
-                      <div class="rm-meta">
-                        {c.topics.length} topics · <strong>{accessLabel(c)}</strong>
-                      </div>
-                      <div class="rm-opens">{opensLabel(c)}</div>
+                      <div class="rm-meta"><strong>{accessLabel(c)}</strong></div>
                     </a>
                   ))}
                 </div>

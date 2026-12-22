@@ -278,8 +278,6 @@ const jsonLd = {
           <h4 style="margin-bottom:0.6rem">At a glance</h4>
           <ul class="fact-list">
             <li><span>Delivery</span><b>{course.delivery?.channel || 'On request'}</b></li>
-            {stats.chapters > 0 && <li><span>Chapters</span><b>{stats.chapters}</b></li>}
-            {stats.nodes > 0 && <li><span>Topics &amp; sub-topics</span><b>{stats.nodes}</b></li>}
             <li><span>Language</span><b>{course.delivery?.language || 'On request'}</b></li>
             <li><span>Price</span><b>On request</b></li>
           </ul>

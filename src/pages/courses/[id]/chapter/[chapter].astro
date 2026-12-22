@@ -71,8 +71,6 @@ const jsonLd = {
       <p class="eyebrow">Chapter {chapter.code} · {track.title}</p>
       <h1>{chapter.title}</h1>
       <div class="page-head__badges">
-        <span class="badge">{chapter.topics.length} topics</span>
-        {chapter.videosCount > 0 && <span class="badge">{chapter.videosCount} recorded videos</span>}
         <span class="badge">{accessLabel(chapter)}</span>
         <span class="badge">{stateLabel(chapter)}</span>
       </div>
@@ -99,9 +97,9 @@ const jsonLd = {
         <h2>What chapter {chapter.code} contains</h2>
         <p class="ch-lead">
           {openTopics.length > 0
-            ? `${openTopics.length} ${openTopics.length === 1 ? 'topic is' : 'topics are'} open on this page.`
+            ? 'The topics marked Open are on this page in full.'
             : 'The topics of this chapter are being produced.'}
-          {lockedTopics.length > 0 ? ` ${lockedTopics.length} more ${lockedTopics.length === 1 ? 'topic sits' : 'topics sit'} inside the course.` : ''}
+          {lockedTopics.length > 0 ? ' The rest sit inside the course.' : ''}
         </p>
 
         <ol class="ch-list">
@@ -177,7 +175,7 @@ const jsonLd = {
         <div class="ch-cta">
           <h2>Get the rest of chapter {chapter.code}</h2>
           <p>
-            {lockedTopics.length} {lockedTopics.length === 1 ? 'topic' : 'topics'} of this chapter sit inside the course, with the full package for each: the recorded video, the deck, the drawing and the notes.
+            The rest of this chapter sits inside the course, with the full package for each topic: the recorded video, the deck, the drawing and the notes.
             Access is arranged directly, chapter by chapter or for the whole track.
           </p>
           <div class="btn-row">

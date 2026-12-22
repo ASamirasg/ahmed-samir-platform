@@ -41,9 +41,6 @@ const jsonLd = {
         {rows.map(({ track, totals }) => (
           <article class="card">
             <h3><a href={url(roadmapPath(track.id))}>{track.title}</a></h3>
-            <p class="muted small">
-              {totals.ready} of {totals.chapters} chapters ready · {totals.topics} topics
-            </p>
             <p>{track.note}</p>
             <div class="btn-row">
               <a class="btn btn--primary" href={url(roadmapPath(track.id))}>Open the roadmap</a>

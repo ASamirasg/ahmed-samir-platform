@@ -6,7 +6,7 @@ interface Props { course: Course; showMeta?: boolean }
 const { course, showMeta = true } = Astro.props;
 const stats = curriculumStats(course);
 const meta = course.curriculumStatus === 'published'
-  ? `${stats.chapters} chapters · ${stats.nodes} topics`
+  ? 'Full curriculum'
   : course.curriculumStatus === 'modules'
     ? `${course.modules?.length ?? 0} modules`
     : 'Outline on request';

@@ -5,7 +5,7 @@ interface Props { node: CurriculumNode; depth?: number; maxOpen?: number }
 const { node, depth = 0, maxOpen = 2 } = Astro.props;
 const kids = node.children ?? [];
 const hasKids = kids.length > 0;
-const label = kids.length === 1 ? '1 item' : `${kids.length} items`;
+const label = '';
 const links = (node.resources ?? []).filter((r) => r.url);
 const iconFor = (type: string) =>
   type === 'drive-folder' ? 'drive' : type === 'pdf' ? 'doc' : type === 'video' ? 'video' : 'link';

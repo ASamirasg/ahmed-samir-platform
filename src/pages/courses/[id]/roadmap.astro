@@ -73,6 +73,7 @@ const jsonLd = {
         )}
       </div>
       <div class="btn-row" style="margin-top:1.3rem">
+        <a class="btn btn--light" href={url(`/downloads/${track.id}-roadmap.pdf`)} download>Download the roadmap (PDF)</a>
         {firstReady && (
           <a class="btn btn--light" href={url(chapterPath(track.id, firstReady.code))}>Start with chapter {firstReady.code}</a>
         )}

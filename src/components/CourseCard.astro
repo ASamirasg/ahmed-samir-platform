@@ -8,7 +8,7 @@ const stats = curriculumStats(course);
 const meta = course.curriculumStatus === 'published'
   ? 'Full curriculum'
   : course.curriculumStatus === 'modules'
-    ? `${course.modules?.length ?? 0} modules`
+    ? 'Module outline'
     : 'Outline on request';
 ---
 <a class="card" href={url(`/courses/${course.id}/`)}>

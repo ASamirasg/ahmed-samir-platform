@@ -5,13 +5,9 @@ import WhatsAppButton from '../../../components/WhatsAppButton.astro';
 import {
   allTracks,
   trackById,
-  trackTotals,
   stageChapters,
   chapterPath,
   roadmapPath,
-  stateLabel,
-  accessLabel,
-  opensLabel,
 } from '../../../lib/roadmap';
 import { url, absoluteUrl } from '../../../lib/url';
 
@@ -20,7 +16,6 @@ export function getStaticPaths() {
 }
 
 const { track } = Astro.props;
-const totals = trackTotals(track);
 const firstReady = track.chapters.find((c) => c.state === 'ready');
 const stages = track.stages.map((s) => ({ ...s, items: stageChapters(track, s) }));
 const chapterHref = (c: { code: string; href?: string | null }) => c.href ?? chapterPath(track.id, c.code);
@@ -76,11 +71,6 @@ const jsonLd = {
     <div class="container">
       {track.hasChapters ? (
         <>
-          <ul class="rm-legend">
-            <li><span class="rm-dot rm-dot--free"></span>Free chapter — every topic open</li>
-            <li><span class="rm-dot rm-dot--paid"></span>Paid chapter — a free preview opens, the rest is locked</li>
-          </ul>
-
           <div class="rm-flow">
             {stages.map((stage) => (
               <div class="rm-band">
@@ -91,12 +81,11 @@ const jsonLd = {
                 </div>
                 <div class="rm-cards">
                   {stage.items.map((c) => (
-                    <a class={`rm-card rm-card--${c.access}`} href={url(chapterHref(c))}>
+                    <a class="rm-card" href={url(chapterHref(c))}>
                       <div class="rm-card__top">
                         <span class="rm-code">{c.code}</span>
                       </div>
                       <div class="rm-title">{c.title}</div>
-                      <div class="rm-meta"><strong>{accessLabel(c)}</strong></div>
                     </a>
                   ))}
                 </div>
@@ -127,22 +116,6 @@ const jsonLd = {
 </BaseLayout>
 
 <style>
-  .rm-legend {
-    list-style: none;
-    padding: 0;
-    margin: 0 0 2rem;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.6rem 1.6rem;
-    font-size: 0.9rem;
-    color: var(--muted);
-  }
-  .rm-legend li { display: flex; align-items: center; gap: 0.5rem; margin: 0; }
-  .rm-dot { width: 11px; height: 11px; border-radius: 3px; display: inline-block; flex: none; }
-  .rm-dot--free { background: var(--purple-600); }
-  .rm-dot--paid { background: var(--navy-900); }
-  .rm-dot--building { background: var(--gray-200); }
-
   .rm-flow { position: relative; padding-left: 1.6rem; }
   .rm-flow::before {
     content: '';
@@ -189,17 +162,10 @@ const jsonLd = {
     box-shadow: var(--shadow-sm);
     transition: transform 0.15s ease, box-shadow 0.15s ease;
   }
-  .rm-card--free { border-left-color: var(--purple-600); }
   .rm-card:hover, .rm-card:focus-visible { transform: translateY(-2px); box-shadow: var(--shadow-md); }
   .rm-card__top { display: flex; justify-content: space-between; align-items: center; gap: 0.4rem; margin-bottom: 0.35rem; }
   .rm-code { font-family: var(--font-mono); font-size: 0.74rem; color: var(--purple-600); }
-  .rm-chip { font-size: 0.6rem; letter-spacing: 0.05em; text-transform: uppercase; font-weight: 600; padding: 0.12rem 0.42rem; border-radius: 20px; white-space: nowrap; }
-  .rm-chip--ready { background: var(--purple-50); color: var(--purple-700); }
-  .rm-chip--building { background: var(--gray-100); color: var(--muted); }
   .rm-title { font-family: var(--font-display); font-weight: 700; font-size: 0.92rem; line-height: 1.28; margin-bottom: 0.4rem; }
-  .rm-meta { font-size: 0.76rem; color: var(--muted); }
-  .rm-meta strong { color: var(--ink); font-weight: 600; }
-  .rm-opens { font-size: 0.72rem; color: #8a93a8; margin-top: 0.1rem; }
   .rm-note { font-size: 0.82rem; color: var(--muted); margin: 1.4rem 0 2.4rem; max-width: 72ch; }
   .rm-early { background: var(--gray-50); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.6rem; }
   .rm-early h2 { font-size: 1.35rem; margin-bottom: 0.5rem; }

@@ -54,7 +54,6 @@ const introAr = chapters.filter((c) => c.intro?.ar).length;
         <summary>
           {chapter.code && <span class="chapter__code">{chapter.code}</span>}
           <span class="chapter__title">{chapter.title}</span>
-          <span class="chapter__count">{n === 0 ? '' : `${n} items`}</span>
           <span class="chapter__chev" aria-hidden="true"></span>
         </summary>
         <div class="chapter__body">

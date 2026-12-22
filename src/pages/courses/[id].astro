@@ -89,8 +89,6 @@ const jsonLd = {
       <p class="hero__sub" style="margin-bottom:0.8rem">{course.subtitle}</p>
       <p>{course.summary}</p>
       <div class="page-head__badges">
-        {stats.chapters > 0 && <span class="badge">{stats.chapters} chapters</span>}
-        {stats.nodes > 0 && <span class="badge">{stats.nodes} topics &amp; sub-topics</span>}
         {(course.modules?.length ?? 0) > 0 && <span class="badge">{course.modules!.length} modules</span>}
         <span class="badge">Available on request</span>
       </div>

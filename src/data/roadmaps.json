@@ -2115,7 +2115,7 @@
    "id": "core-360",
    "title": "Core 360°",
    "hasChapters": true,
-   "note": "The written packages for Core 360 exist; no topic has been recorded yet, so every chapter is in production.",
+   "note": null,
    "measuredAt": "16 December 2026",
    "stages": [
     {
@@ -2757,7 +2757,7 @@
    "title": "QGIS",
    "hasChapters": true,
    "measuredAt": "16 December 2026",
-   "note": "A chapter is ready when its full written pack exists in English and Arabic. This course is written, not recorded, so there is no video to count.",
+   "note": null,
    "stages": [
     {
      "kicker": "00 · Start here",
@@ -3300,7 +3300,7 @@
    "title": "AutoCAD 360",
    "hasChapters": true,
    "measuredAt": "16 December 2026",
-   "note": "Chapter 01 is built, with its English narration and its Arabic script. The rest of the course is still being written.",
+   "note": null,
    "stages": [
     {
      "kicker": "00 · Start here",
@@ -3433,7 +3433,7 @@
    "title": "Excel for Network Engineers",
    "hasChapters": true,
    "measuredAt": "16 December 2026",
-   "note": "A chapter is ready when its teaching pack exists in English and Arabic with its workbooks. This course is written, not recorded, so there is no video to count.",
+   "note": null,
    "stages": [
     {
      "kicker": "Start here",
@@ -3742,7 +3742,7 @@
     "Project Controls",
     "Project Management Information Systems (PMIS)"
    ],
-   "note": "The chapter list for this track is not set yet. What exists today is the module outline below; there are no chapter pages to open."
+   "note": null
   }
  ]
 }

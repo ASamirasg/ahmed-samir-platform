@@ -18,9 +18,6 @@ const totalTopics = courses.reduce((s, c) => s + curriculumStats(c).nodes, 0);
       <h1>Learning tracks</h1>
       <p>Every track runs on one architecture. Each has a full course page: overview, audience, outcomes, prerequisites, curriculum, resources and an enquiry route.</p>
       <div class="page-head__badges">
-        <span class="badge">{courses.length} tracks</span>
-        <span class="badge">{totalChapters} chapters across the tracks</span>
-        <span class="badge">{totalTopics} topics and sub-topics</span>
         <span class="badge">{site.availability}</span>
       </div>
     </div>

@@ -78,7 +78,6 @@ const jsonLd = {
           <ul class="rm-legend">
             <li><span class="rm-dot rm-dot--free"></span>Free chapter — every topic open</li>
             <li><span class="rm-dot rm-dot--paid"></span>Paid chapter — a free preview opens, the rest is locked</li>
-            <li><span class="rm-dot rm-dot--building"></span>In production — the page carries the chapter outline, the topics follow</li>
           </ul>
 
           <div class="rm-flow">
@@ -94,7 +93,6 @@ const jsonLd = {
                     <a class={`rm-card rm-card--${c.access}`} href={url(chapterPath(track.id, c.code))}>
                       <div class="rm-card__top">
                         <span class="rm-code">{c.code}</span>
-                        <span class={`rm-chip rm-chip--${c.state === 'ready' ? 'ready' : 'building'}`}>{stateLabel(c)}</span>
                       </div>
                       <div class="rm-title">{c.title}</div>
                       <div class="rm-meta"><strong>{accessLabel(c)}</strong></div>

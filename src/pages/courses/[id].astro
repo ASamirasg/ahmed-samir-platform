@@ -8,7 +8,6 @@ import ArticleCard from '../../components/ArticleCard.astro';
 import CourseInfo from '../../components/CourseInfo.astro';
 import OutcomesMap from '../../components/OutcomesMap.astro';
 import CertificationNote from '../../components/CertificationNote.astro';
-import SampleLessons from '../../components/SampleLessons.astro';
 import Labs from '../../components/Labs.astro';
 import Projects from '../../components/Projects.astro';
 import Assessments from '../../components/Assessments.astro';
@@ -39,7 +38,6 @@ const sections = [
   { id: 'audience', label: 'Who is this track for?' },
   { id: 'outcomes', label: 'Learning outcomes' },
   { id: 'certifications', label: 'Certification path' },
-  { id: 'sample', label: 'Sample lesson' },
   { id: 'labs', label: 'Practical labs' },
   { id: 'projects', label: 'Engineering projects' },
   { id: 'assessments', label: 'Assessments' },
@@ -163,12 +161,6 @@ const jsonLd = {
           <p class="eyebrow">05 — Certification</p>
           <h2>Certification path</h2>
           <CertificationNote course={course} />
-        </div>
-
-        <div id="sample" style="margin-top:2.6rem">
-          <p class="eyebrow">06 — Sample lesson</p>
-          <h2>See the level before you decide</h2>
-          <SampleLessons course={course} />
         </div>
 
         <div id="labs" style="margin-top:2.6rem">

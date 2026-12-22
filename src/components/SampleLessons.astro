@@ -1,5 +1,4 @@
 ---
-import WhatsAppButton from './WhatsAppButton.astro';
 import type { Course } from '../lib/content';
 interface Props { course: Course }
 const { course } = Astro.props;
@@ -21,13 +20,7 @@ const kindLabel: Record<string, string> = {
           {s.description && <p>{s.description}</p>}
           {s.note && <p class="small muted">{s.note}</p>}
           <span class="card__foot">
-            {s.url
-              ? <a href={s.url} rel="noopener noreferrer" target="_blank">Open the sample <span class="card__arrow" aria-hidden="true">→</span></a>
-              : <WhatsAppButton
-                  message={`Hello Ahmed, I would like to see the sample lesson for ${course.title}${s.code ? ` — ${s.code} ${s.title}` : ''}.`}
-                  label="Request this sample"
-                  class="btn btn--sm btn--ghost"
-                />}
+            {s.url && <a href={s.url} rel="noopener noreferrer" target="_blank">Open the sample <span class="card__arrow" aria-hidden="true">→</span></a>}
           </span>
         </div>
       ))}
@@ -38,6 +31,6 @@ const kindLabel: Record<string, string> = {
   </>
 ) : (
   <div class="empty">
-    Sample lessons for {course.title} are not published on this site yet. Ask for the current sample and I will send what is available.
+    Sample lessons for {course.title} are not published on this site yet.
   </div>
 )}

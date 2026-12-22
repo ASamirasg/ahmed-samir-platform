@@ -65,7 +65,7 @@ const jsonLd = {
       <div class="btn-row" style="margin-top:1.3rem">
         <a class="btn btn--light" href={url(`/downloads/${track.id}-roadmap.pdf`)} download>Download the roadmap (PDF)</a>
         {firstReady && (
-          <a class="btn btn--light" href={url(chapterHref(firstReady))}>Start with chapter {firstReady.code}</a>
+          <a class="btn btn--light" href={url(chapterHref(firstReady))}>{/^\d/.test(firstReady.code) ? `Start with chapter ${firstReady.code}` : 'Start at the first chapter'}</a>
         )}
         <WhatsAppButton message={message} label="Ask about this track" class="btn btn--outline-light" />
       </div>

@@ -1,7 +1,3 @@
-// Regenerate every track's roadmap PDF from src/data/roadmaps.json.
-//   node scripts/roadmap-pdf.mjs            (all tracks)
-//   node scripts/roadmap-pdf.mjs access-360 (one track)
-// Needs Chrome/Chromium on the machine; writes public/downloads/<track-id>-roadmap.pdf.
 // Builds one printable PDF per track from the same data the site's roadmap pages use
 // (src/data/roadmaps.json). Content mirrors the live page: stages, chapters, topic
 // counts, free/paid marker and what opens today.
@@ -42,13 +38,19 @@ function chapterCard(t, c) {
 function stageBlock(t, s) {
   const items = s.codes.map((code) => t.chapters.find((c) => c.code === code)).filter(Boolean);
   if (!items.length) return '';
+  // The header always travels with its first row: a page never ends on a header alone.
+  const lead = items.slice(0, 2);
+  const rest = items.slice(2);
   return `<section class="stage">
-    <div class="stage__head">
-      <p class="stage__kicker">${esc(s.kicker)}</p>
-      <h2 class="stage__label">${esc(s.label)}</h2>
-      <p class="stage__desc">${esc(s.desc)}</p>
+    <div class="stage__lead">
+      <div class="stage__head">
+        <p class="stage__kicker">${esc(s.kicker)}</p>
+        <h2 class="stage__label">${esc(s.label)}</h2>
+        <p class="stage__desc">${esc(s.desc)}</p>
+      </div>
+      <div class="stage__cards">${lead.map((c) => chapterCard(t, c)).join('')}</div>
     </div>
-    <div class="stage__cards">${items.map((c) => chapterCard(t, c)).join('')}</div>
+    ${rest.length ? `<div class="stage__cards">${rest.map((c) => chapterCard(t, c)).join('')}</div>` : ''}
   </section>`;
 }
 
@@ -89,31 +91,33 @@ function html(t) {
   .brand { font-family:'Montserrat',sans-serif; font-weight:800; font-size:10.5pt; letter-spacing:0.16em; color:var(--navy); }
   .brand span { color:var(--purple); }
   .brandbar__right { font-family:'IBM Plex Mono',monospace; font-size:7.6pt; color:var(--muted); letter-spacing:0.04em; }
-  .head { background:var(--navy); color:#fff; border-radius:12px; padding:12px 16px 12px; margin-bottom:10px; }
+  .head { background:var(--navy); color:#fff; border-radius:12px; padding:10px 15px 10px; margin-bottom:8px; }
   .head__eyebrow { font-family:'IBM Plex Mono',monospace; font-size:7.4pt; letter-spacing:0.16em; text-transform:uppercase; color:#c9b8ff; margin:0 0 5px; }
-  .head h1 { font-size:19.5pt; font-weight:800; color:#fff; line-height:1.1; }
+  .head h1 { font-size:18pt; font-weight:800; color:#fff; line-height:1.1; }
   .head__sub { margin:6px 0 0; font-size:9.6pt; color:#dfe4f2; max-width:60ch; }
   .head__stats { margin:11px 0 0; display:flex; flex-wrap:wrap; gap:6px; }
   .chip { font-size:7.6pt; font-weight:600; letter-spacing:0.04em; border:1px solid rgba(255,255,255,0.28); border-radius:20px; padding:2.5px 8px; color:#fff; }
-  .src { font-size:7.6pt; color:var(--muted); margin:-6px 0 12px; }
+  .src { font-size:7.6pt; color:var(--muted); margin:-5px 0 9px; }
   .src a { color:var(--purple-700); text-decoration:none; }
-  .legend { list-style:none; display:flex; flex-wrap:wrap; gap:4px 16px; margin:0 0 12px; padding:0; font-size:8pt; color:var(--muted); }
+  .legend { list-style:none; display:flex; flex-wrap:wrap; gap:3px 16px; margin:0 0 9px; padding:0; font-size:8pt; color:var(--muted); }
   .legend li { display:flex; align-items:center; gap:5px; }
   .dot { width:8px; height:8px; border-radius:2px; display:inline-block; }
   .dot--free { background:var(--purple); } .dot--paid { background:var(--navy); } .dot--build { background:#dde2ec; }
-  .stage { margin:0 0 10px; break-inside:auto; }
-  .stage__head { border-left:3px solid var(--purple); padding:1px 0 1px 9px; margin-bottom:6px; break-after:avoid; }
+  .stage { margin:0 0 5px; }
+  .stage__lead { break-inside:avoid; page-break-inside:avoid; }
+  .stage__cards { break-inside:avoid; page-break-inside:avoid; }
+  .stage__head { border-left:3px solid var(--purple); padding:0 0 0 9px; margin-bottom:3px; break-after:avoid; }
   .stage__kicker { font-family:'IBM Plex Mono',monospace; font-size:7.2pt; letter-spacing:0.14em; text-transform:uppercase; color:var(--purple); margin:0; }
   .stage__label { font-size:11.4pt; font-weight:700; margin:1px 0 0; }
   .stage__desc { font-size:8.2pt; color:var(--muted); margin:1px 0 0; }
-  .stage__cards { display:grid; grid-template-columns:1fr 1fr; gap:5px; }
+  .stage__cards { display:grid; grid-template-columns:1fr 1fr; gap:4px; }
   .stage__cards > :only-child { grid-column: span 2; }
-  .ch { border:1px solid var(--line); border-left:3px solid var(--navy); border-radius:8px; padding:5px 8px 6px; break-inside:avoid; background:#fff; }
+  .ch { border:1px solid var(--line); border-left:3px solid var(--navy); border-radius:8px; padding:3px 7px 4px; break-inside:avoid; background:#fff; }
   .ch--free { border-left-color:var(--purple); }
   .ch__top { display:flex; justify-content:space-between; align-items:center; gap:6px; }
   .ch__code { font-family:'IBM Plex Mono',monospace; font-size:7.4pt; color:var(--purple); }
   .ch__state { font-size:6.4pt; font-weight:600; letter-spacing:0.06em; text-transform:uppercase; color:var(--purple-700); background:var(--purple-50); border-radius:20px; padding:1px 5px; }
-  .ch__title { font-size:9pt; font-weight:700; line-height:1.22; margin:2px 0 2px; }
+  .ch__title { font-size:8.7pt; font-weight:700; line-height:1.2; margin:1px 0 1px; }
   .ch__meta { font-size:7.8pt; color:var(--muted); margin:0; }
   .ch__meta strong { color:var(--ink); }
   .ch__opens { font-size:7.4pt; color:#8a93a8; margin:1px 0 0; }
@@ -134,7 +138,7 @@ function html(t) {
     <p class="head__stats"><span class="chip">${stats}</span><span class="chip">Arabic and English</span></p>
   </header>
   ${legend}
-  <p class="src">${t.note ? esc(t.note) + ' ' : ''}${t.measuredAt ? `Status read from the course folders ${esc(t.measuredAt)}. ` : ''}The live, clickable version of this roadmap is at <a href="${pageUrl}">${pageUrl.replace('https://', '')}</a></p>
+  <p class="src">${t.note ? esc(t.note) + ' ' : ''}The live, clickable version of this roadmap is at <a href="${pageUrl}">${pageUrl.replace('https://', '')}</a></p>
   ${chaptersBlock}
   <div class="foot"><span>Ahmed Samir — ${esc(t.title)} roadmap</span><span>${pageUrl.replace('https://', '')}</span></div>
 </body></html>`;

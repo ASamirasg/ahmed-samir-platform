@@ -2,15 +2,21 @@ import data from '../data/roadmaps.json';
 
 export type TopicStatus = 'open' | 'locked' | 'building';
 
-export type TopicFile = { id: string; name: string; label: string; kind?: 'file' | 'folder' };
+/**
+ * `public` is set only after an anonymous check of the file's Drive link: true
+ * when the link opens for a signed-out visitor, false or absent when it does
+ * not. The chapter page never embeds or links a file that is not public, so a
+ * visitor never meets a broken player or a dead link.
+ */
+export type TopicFile = { id: string; name: string; label: string; kind?: 'file' | 'folder'; public?: boolean };
 
 export type Topic = {
   code: string;
   title: string;
   status: TopicStatus;
-  videos: { id: string; name: string; mb: number }[];
+  videos: { id: string; name: string; mb: number; public?: boolean }[];
   files?: TopicFile[];
-  deck: { id: string; name: string } | null;
+  deck: { id: string; name: string; public?: boolean } | null;
   quiz: boolean;
 };
 

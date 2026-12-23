@@ -130,44 +130,44 @@ const jsonLd = {
                 )}
               </div>
 
-              {t.status === 'open' && (
+              {t.status === 'open' && (t.videos.some((v) => v.public) || (t.files ?? []).some((f) => f.public) || t.deck?.public) && (
                 <div class="ch-topic__body">
-                  {t.videos.map((v, i) => (
+                  {t.videos.filter((v) => v.public).map((v, i) => (
                     <div class="ch-video">
                       <iframe
                         src={drivePreview(v.id)}
-                        title={`${t.code} ${t.title}${t.videos.length > 1 ? ` — part ${i + 1}` : ''}`}
+                        title={`${t.code} ${t.title}${t.videos.filter((v) => v.public).length > 1 ? `, part ${i + 1}` : ''}`}
                         allow="autoplay; fullscreen"
                         loading="lazy"
                         referrerpolicy="no-referrer"
                       ></iframe>
                     </div>
                   ))}
-                  {t.videos.length === 0 && t.files && t.files.length > 0 && t.files[0].kind !== 'folder' && (
+                  {t.videos.filter((v) => v.public).length === 0 && (t.files ?? []).some((f) => f.public && f.kind !== 'folder') && (
                     <div class="ch-video">
                       <iframe
-                        src={drivePreview(t.files[0].id)}
+                        src={drivePreview((t.files ?? []).find((f) => f.public && f.kind !== 'folder')!.id)}
                         title={`${t.code} ${t.title}`}
                         loading="lazy"
                         referrerpolicy="no-referrer"
                       ></iframe>
                     </div>
                   )}
-                  {t.videos.length === 0 && t.deck && (
+                  {t.videos.filter((v) => v.public).length === 0 && t.deck?.public && (
                     <p class="ch-fallback">The recording for this topic is not published yet. The slides are open below.</p>
                   )}
                   <div class="ch-topic__links">
-                    {t.videos.map((v, i) => (
+                    {t.videos.filter((v) => v.public).map((v, i) => (
                       <a href={driveView(v.id)} target="_blank" rel="noopener noreferrer">
-                        {t.videos.length > 1 ? `Watch part ${i + 1} on Drive` : 'Watch on Drive'} <span aria-hidden="true">→</span>
+                        {t.videos.filter((v) => v.public).length > 1 ? `Watch part ${i + 1} on Drive` : 'Watch on Drive'} <span aria-hidden="true">→</span>
                       </a>
                     ))}
-                    {t.files && t.files.map((f) => (
+                    {(t.files ?? []).filter((f) => f.public).map((f) => (
                       <a href={f.kind === 'folder' ? driveFolder(f.id) : driveView(f.id)} target="_blank" rel="noopener noreferrer">
                         {f.label} <span aria-hidden="true">→</span>
                       </a>
                     ))}
-                    {t.deck && (
+                    {t.deck?.public && (
                       <a href={driveView(t.deck.id)} target="_blank" rel="noopener noreferrer">
                         Open the slides <span aria-hidden="true">→</span>
                       </a>

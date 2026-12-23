@@ -108,13 +108,7 @@
        "code": "00.1",
        "title": "Course Introduction",
        "status": "open",
-       "videos": [
-        {
-         "id": "18tasLpXQxIEdusgWVjKv8E-IrkjFYyN8",
-         "name": "Access-360-00.1-Course-Introduction-EN.mp4",
-         "mb": 8.6
-        }
-       ],
+       "videos": [],
        "deck": {
         "id": "1SIx3TZzPaomjwTL6kxXDU7eY2YJGa1OI",
         "name": "Access-360-Chapter-00-Topic-00.1-Course-Introduction-EN.pdf"
@@ -125,13 +119,7 @@
        "code": "00.10",
        "title": "Career Opportunities and Certification",
        "status": "open",
-       "videos": [
-        {
-         "id": "1j1Qr7_5YC8dZT3j9_TNtBwm7CipOyutb",
-         "name": "Access-360-00.10-Career-Opportunities-and-Certification-EN.mp4",
-         "mb": 12.7
-        }
-       ],
+       "videos": [],
        "deck": {
         "id": "1ZCENgWlx4Fn3g37ucMGndqcOYHb8s3A2",
         "name": "Access-360-Chapter-00-Topic-00.10-Career-Opportunities-and-Certification-EN.pdf"
@@ -142,13 +130,7 @@
        "code": "00.2",
        "title": "Engineer Requirements",
        "status": "open",
-       "videos": [
-        {
-         "id": "1ySFXG9AjR3VWdOzzy0DQCmbTjpp30BY4",
-         "name": "Access-360-Chapter-00-Topic-00.2-Engineer-Requirements-EN.mp4",
-         "mb": 10.5
-        }
-       ],
+       "videos": [],
        "deck": {
         "id": "1xZ6AeTpscIXdEXN4w63bdDWIKZWTe4hs",
         "name": "Access-360-00.2-Engineer-Requirements-EN.pdf"
@@ -159,13 +141,7 @@
        "code": "00.3",
        "title": "Access Certification",
        "status": "open",
-       "videos": [
-        {
-         "id": "1zP6C3jEEDV71dp197qw8q0CU5QAFSg4A",
-         "name": "Access-360-00.3-Access-Certification-EN.mp4",
-         "mb": 14.8
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -173,13 +149,7 @@
        "code": "00.4",
        "title": "Course Objectives",
        "status": "open",
-       "videos": [
-        {
-         "id": "1R-xXW51FJaDfndvXT4VDjduEdk0esiO6",
-         "name": "Access-360-00.4-Course-Objectives-EN.mp4",
-         "mb": 15.6
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -187,13 +157,7 @@
        "code": "00.5",
        "title": "What You Will Learn",
        "status": "open",
-       "videos": [
-        {
-         "id": "15nB1cVC2FJyNfVpkfktCNy5sHj6gPZFU",
-         "name": "Access-360-00.5-What-You-Will-Learn-EN.mp4",
-         "mb": 10.1
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -201,13 +165,7 @@
        "code": "00.6",
        "title": "Course Logical Structure",
        "status": "open",
-       "videos": [
-        {
-         "id": "1AVzFZ5Uyu4wYNBvV0PSHlCDYjrg0QWeC",
-         "name": "Access-360-00.6-Course-Logical-Structure-EN.mp4",
-         "mb": 11.4
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -215,13 +173,7 @@
        "code": "00.7",
        "title": "Learning Approaches",
        "status": "open",
-       "videos": [
-        {
-         "id": "18yC87K64WWER3bP8kVAuya8h0BX2UASP",
-         "name": "Access-360-00.7-Learning-Approaches-EN.mp4",
-         "mb": 10.5
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -229,13 +181,7 @@
        "code": "00.8",
        "title": "The Design Toolset",
        "status": "open",
-       "videos": [
-        {
-         "id": "1xP9i4mQt78mklDDALwqTIaIfi0cHNzI2",
-         "name": "Access-360-00.8-The-Design-Toolset-EN.mp4",
-         "mb": 19.2
-        }
-       ],
+       "videos": [],
        "deck": {
         "id": "1b0DrW5vRJK2VIj5SWunwm3VAkd9xVcjh",
         "name": "Access-360-Chapter-00-Topic-00.8-The-Design-Toolset-EN.pdf"
@@ -246,13 +192,7 @@
        "code": "00.9",
        "title": "OSP Practical Work",
        "status": "open",
-       "videos": [
-        {
-         "id": "16SypHprY50WnY-oYFHbzPgpsipjafp9D",
-         "name": "Access-360-00.9-OSP-Practical-Work-EN.mp4",
-         "mb": 20.4
-        }
-       ],
+       "videos": [],
        "deck": {
         "id": "1BzfkXiBm6tR6a735TFmmtXDZ9Nn4y6y8",
         "name": "Access-360-Chapter-00-Topic-00.9-OSP-Practical-Work-EN.pdf"
@@ -263,7 +203,7 @@
      "openCount": 10,
      "lockedCount": 0,
      "buildingCount": 0,
-     "videosCount": 10
+     "videosCount": 0
     },
     {
      "code": "01",
@@ -286,13 +226,7 @@
        "code": "01.0",
        "title": "Introduction to this Chapter",
        "status": "open",
-       "videos": [
-        {
-         "id": "11O8Vb9qXPYbJ6L2t2wIzG9nQRKU_xenG",
-         "name": "Access-360-01.0-Introduction-to-this-Chapter-EN.mp4",
-         "mb": 18.8
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -300,13 +234,7 @@
        "code": "01.1",
        "title": "Overview and Evolution of Access Network",
        "status": "open",
-       "videos": [
-        {
-         "id": "1JNOmfgoqnd3k15SghCqECk6tu19qPPJl",
-         "name": "Course-01.1-Final-Output-EN-12m28.mp4",
-         "mb": 8
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -338,7 +266,7 @@
      "openCount": 2,
      "lockedCount": 3,
      "buildingCount": 0,
-     "videosCount": 5
+     "videosCount": 0
     },
     {
      "code": "02",
@@ -361,18 +289,7 @@
        "code": "02.0",
        "title": "Introduction to this Chapter",
        "status": "open",
-       "videos": [
-        {
-         "id": "1-uhv65-GN5rMWM1OAB8Dkm1A25Nb-i6I",
-         "name": "Access-360-02.0-Introduction-to-this-Chapter-EN-Part1-of-2.mp4",
-         "mb": 22.5
-        },
-        {
-         "id": "1dWnuGmb5PhCfHv3rZhNs-urtyiup0zR1",
-         "name": "Access-360-02.0-Introduction-to-this-Chapter-EN-Part2-of-2.mp4",
-         "mb": 21.4
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -380,13 +297,7 @@
        "code": "02.1",
        "title": "Overview of Data Communication",
        "status": "open",
-       "videos": [
-        {
-         "id": "1JSpDBYi-Z2FndBc6lHko-wXzFW5jUx7h",
-         "name": "Access-360-02.1-Overview-of-Data-Communication-EN.mp4",
-         "mb": 7.4
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -418,7 +329,7 @@
      "openCount": 2,
      "lockedCount": 3,
      "buildingCount": 0,
-     "videosCount": 6
+     "videosCount": 0
     },
     {
      "code": "03",
@@ -441,18 +352,7 @@
        "code": "03.0",
        "title": "Introduction to this Chapter",
        "status": "open",
-       "videos": [
-        {
-         "id": "1u-tS43jPzaek8jtq2-1Ia5ODiXRs6icH",
-         "name": "Access-Network-Engineer-Chapter-03-Topic-03.0-Introduction-to-this-Chapter-Full-Part1-of-2.mp4",
-         "mb": 18.6
-        },
-        {
-         "id": "1MftJiGwyEtPJQTYgOxYePUbO_jdjU9Ng",
-         "name": "Access-Network-Engineer-Chapter-03-Topic-03.0-Introduction-to-this-Chapter-Full-Part2-of-2.mp4",
-         "mb": 17.2
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -460,13 +360,7 @@
        "code": "03.1",
        "title": "VLAN Overview",
        "status": "open",
-       "videos": [
-        {
-         "id": "1pHH-9CKL7m45kK2euZw7eN7ZzctoopM_",
-         "name": "Access-360-03.1-VLAN-Overview-EN.mp4",
-         "mb": 1.9
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -506,7 +400,7 @@
      "openCount": 2,
      "lockedCount": 4,
      "buildingCount": 0,
-     "videosCount": 7
+     "videosCount": 0
     },
     {
      "code": "04",
@@ -529,18 +423,7 @@
        "code": "04.0",
        "title": "Introduction to this Chapter",
        "status": "open",
-       "videos": [
-        {
-         "id": "1XFDyh9w3_TeKxdHK5np-xJAx0Gsbg7au",
-         "name": "Access-Network-Engineer-Chapter-04-Full-Part1-of-2.mp4",
-         "mb": 16.9
-        },
-        {
-         "id": "1H3IsVdj-VFSe_u093Dd0GCITj6uV8L96",
-         "name": "Access-Network-Engineer-Chapter-04-Full-Part2-of-2.mp4",
-         "mb": 15.9
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -548,13 +431,7 @@
        "code": "04.1",
        "title": "Routing Protocols Basics",
        "status": "open",
-       "videos": [
-        {
-         "id": "1gc0OMB2fgbp0iWgcU6ANuaGtjmf2jbQI",
-         "name": "Access-360-04.1-Routing-Protocols-Basics-EN.mp4",
-         "mb": 13.4
-        }
-       ],
+       "videos": [],
        "deck": {
         "id": "1dtRLrCoZEONm2xAqxG54Kq3zNGrtBow9",
         "name": "Access-360-04.1-Routing-Protocols-Basics-EN.pdf"
@@ -598,7 +475,7 @@
      "openCount": 2,
      "lockedCount": 3,
      "buildingCount": 0,
-     "videosCount": 6
+     "videosCount": 0
     },
     {
      "code": "05",
@@ -621,18 +498,7 @@
        "code": "05.0",
        "title": "Introduction to this Chapter",
        "status": "open",
-       "videos": [
-        {
-         "id": "1TmAq417nqLjbXxrvnD2lsB-EUyahXVEc",
-         "name": "Access-360-Chapter-05-Part1-of-2.mp4",
-         "mb": 20.2
-        },
-        {
-         "id": "1z516p0jIoEGjmEhzmwGbob8fag_BcZiY",
-         "name": "Access-360-Chapter-05-Part2-of-2.mp4",
-         "mb": 18.2
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -640,13 +506,7 @@
        "code": "05.1",
        "title": "PON Network Overview",
        "status": "open",
-       "videos": [
-        {
-         "id": "10j4X_YOIvbwxDxGDqun9rXsj0ZoTxCoG",
-         "name": "Access-360-05.1-EN.mp4",
-         "mb": 9.3
-        }
-       ],
+       "videos": [],
        "deck": {
         "id": "14PWgssj4FitDZP-8eeF0dv1LrLE-VHE5",
         "name": "Access-360-05.1-PON-Network-Overview-EN.pdf"
@@ -679,7 +539,7 @@
      "openCount": 2,
      "lockedCount": 2,
      "buildingCount": 0,
-     "videosCount": 5
+     "videosCount": 0
     },
     {
      "code": "06",
@@ -702,18 +562,7 @@
        "code": "06.0",
        "title": "Introduction to this Chapter",
        "status": "open",
-       "videos": [
-        {
-         "id": "1vGDaAd88YI-GReiDnO1U7CTS1D7dB8Yr",
-         "name": "Access-360-Chapter-06-Part1-of-2.mp4",
-         "mb": 21.7
-        },
-        {
-         "id": "1xzSiQv0mYVl2A9jyTTlxLXPrXUJxz48r",
-         "name": "Access-360-Chapter-06-Part2-of-2.mp4",
-         "mb": 22.4
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -721,13 +570,7 @@
        "code": "06.1",
        "title": "GPON Network Architecture",
        "status": "open",
-       "videos": [
-        {
-         "id": "1Ld0xMNQw-GwGqH4lAmkVkaKC0AEn-6Nn",
-         "name": "Access-360-06.1-GPON-Network-Architecture-EN.mp4",
-         "mb": 11.4
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -775,7 +618,7 @@
      "openCount": 2,
      "lockedCount": 5,
      "buildingCount": 0,
-     "videosCount": 8
+     "videosCount": 0
     },
     {
      "code": "07",
@@ -798,18 +641,7 @@
        "code": "07.0",
        "title": "Introduction to this Chapter",
        "status": "open",
-       "videos": [
-        {
-         "id": "113Ftf_E3C4Wc-dLD83m3x64bcL3fiuDA",
-         "name": "Access-360-Chapter-07-Part1-of-2.mp4",
-         "mb": 24.5
-        },
-        {
-         "id": "1mfmn-CXUILZ4xTR34UDg6d8MEy22tDOR",
-         "name": "Access-360-Chapter-07-Part2-of-2.mp4",
-         "mb": 24.7
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -817,13 +649,7 @@
        "code": "07.1",
        "title": "System Overview",
        "status": "open",
-       "videos": [
-        {
-         "id": "1Y8344BdQWzGdqF82x3l4i5bcxXMu7Y9i",
-         "name": "Access-360-07.1-System-Overview-EN.mp4",
-         "mb": 8.9
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -863,7 +689,7 @@
      "openCount": 2,
      "lockedCount": 4,
      "buildingCount": 0,
-     "videosCount": 7
+     "videosCount": 0
     },
     {
      "code": "08",
@@ -886,23 +712,7 @@
        "code": "08.0",
        "title": "Introduction to this Chapter",
        "status": "open",
-       "videos": [
-        {
-         "id": "1KeSErGCYoshN2a8ubIPgW1yGOkCVeICv",
-         "name": "Access-360-Chapter-08-Part1-of-3.mp4",
-         "mb": 17.3
-        },
-        {
-         "id": "1dNvr42TUoNp66PXpUGQLTPaOO_dYAl3r",
-         "name": "Access-360-Chapter-08-Part2-of-3.mp4",
-         "mb": 16.6
-        },
-        {
-         "id": "1LMLoStON5pSPepaXsUP6qTDkRVP9zhOE",
-         "name": "Access-360-Chapter-08-Part3-of-3.mp4",
-         "mb": 15.8
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -910,13 +720,7 @@
        "code": "08.1",
        "title": "xDSL Technology Overview",
        "status": "open",
-       "videos": [
-        {
-         "id": "16tZUnUcwJupJ3t3f-US_ApRgD5xysbDB",
-         "name": "Access-360-08.1-xDSL-Technology-Overview-EN.mp4",
-         "mb": 11.4
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -956,7 +760,7 @@
      "openCount": 2,
      "lockedCount": 4,
      "buildingCount": 0,
-     "videosCount": 8
+     "videosCount": 0
     },
     {
      "code": "09",
@@ -979,13 +783,7 @@
        "code": "09.0",
        "title": "Introduction to This Chapter",
        "status": "open",
-       "videos": [
-        {
-         "id": "1H-dzsXnPyPVxkP9sUaUWmQsqTN1G8P85",
-         "name": "Access-360-09.0-Introduction-to-this-Chapter-EN.mp4",
-         "mb": 4.3
-        }
-       ],
+       "videos": [],
        "deck": {
         "id": "1BD6I3yF7wEnenxzFIGH9Gg7rAmX08d8j",
         "name": "Access-360-09.0-Introduction-to-this-Chapter-EN.pdf"
@@ -996,13 +794,7 @@
        "code": "09.1",
        "title": "xDSL Development",
        "status": "open",
-       "videos": [
-        {
-         "id": "1X4d_A8kgdyN8vM2ZAi1QpWe6BiPyj_qc",
-         "name": "Access-360-09.1-xDSL-Development-EN.mp4",
-         "mb": 6.4
-        }
-       ],
+       "videos": [],
        "deck": {
         "id": "1gXXfnEbWCMHsbH4ZKzg4ww_SMWL-qKFz",
         "name": "Access-360-09.1-xDSL-Development-EN.pdf"
@@ -1057,7 +849,7 @@
      "openCount": 2,
      "lockedCount": 4,
      "buildingCount": 0,
-     "videosCount": 6
+     "videosCount": 0
     },
     {
      "code": "10",
@@ -1080,13 +872,7 @@
        "code": "10.0",
        "title": "Introduction to this Chapter",
        "status": "open",
-       "videos": [
-        {
-         "id": "1AQ3vC1zOjG7lAeCHoPthv4E9bvg5Ng2F",
-         "name": "Access-360-10.0-Introduction-to-this-Chapter-EN.mp4",
-         "mb": 5.5
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -1094,13 +880,7 @@
        "code": "10.1",
        "title": "PPP Protocol",
        "status": "open",
-       "videos": [
-        {
-         "id": "1LnCAYyaZLYwo-8LD_sd417sds6ukMq99",
-         "name": "Access-360-10.1-PPP-Protocol-EN.mp4",
-         "mb": 15.2
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -1124,7 +904,7 @@
      "openCount": 2,
      "lockedCount": 2,
      "buildingCount": 0,
-     "videosCount": 4
+     "videosCount": 0
     },
     {
      "code": "11",
@@ -1147,13 +927,7 @@
        "code": "11.0",
        "title": "Introduction to this Chapter",
        "status": "open",
-       "videos": [
-        {
-         "id": "1NpDJ4ksa1y7qCmL86iOdQ51MJYWI681I",
-         "name": "Access-360-11.0-Introduction-to-this-Chapter-EN.mp4",
-         "mb": 11.4
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -1161,13 +935,7 @@
        "code": "11.1",
        "title": "Basic DHCP Principles",
        "status": "open",
-       "videos": [
-        {
-         "id": "174_HC1cO4ZaF4-62VDl3VLBfUu62ZeNM",
-         "name": "Access-360-11.1-Basic-DHCP-Principles-EN.mp4",
-         "mb": 8.4
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -1199,7 +967,7 @@
      "openCount": 2,
      "lockedCount": 3,
      "buildingCount": 0,
-     "videosCount": 5
+     "videosCount": 0
     },
     {
      "code": "12",
@@ -1222,13 +990,7 @@
        "code": "12.0",
        "title": "Introduction to this Chapter",
        "status": "open",
-       "videos": [
-        {
-         "id": "1W8NWRtdKhclmkomRev3dZl-EcvYpUeFp",
-         "name": "Access-360-12.0-Introduction-to-this-Chapter-EN.mp4",
-         "mb": 9.9
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -1236,13 +998,7 @@
        "code": "12.1",
        "title": "Overview of ONU Deployment Scenarios and Interface Types",
        "status": "open",
-       "videos": [
-        {
-         "id": "1iHsAFiCVMwiQbLnE21B1EL4ATMJdqqrc",
-         "name": "Access-360-12.1-Overview-of-ONU-Deployment-Scenarios-and-Interface-Types-EN.mp4",
-         "mb": 13
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -1266,7 +1022,7 @@
      "openCount": 2,
      "lockedCount": 2,
      "buildingCount": 0,
-     "videosCount": 4
+     "videosCount": 0
     },
     {
      "code": "13",
@@ -1289,13 +1045,7 @@
        "code": "13.0",
        "title": "Introduction to this Chapter",
        "status": "open",
-       "videos": [
-        {
-         "id": "106msnol2quvaUcd1KtAhNnEflapYqsXp",
-         "name": "Access-360-13.0-Introduction-to-this-Chapter-EN.mp4",
-         "mb": 2.8
-        }
-       ],
+       "videos": [],
        "deck": {
         "id": "1f8F3eOkE_3D8l6iaBMRsSTnS1J35xfXp",
         "name": "Access-360-13.0-Introduction-to-this-Chapter-EN.pdf"
@@ -1306,13 +1056,7 @@
        "code": "13.1",
        "title": "Access Network VLAN",
        "status": "open",
-       "videos": [
-        {
-         "id": "1gMSC3cLLpRP3M9fXkjyJfk7Vkoq7UtD8",
-         "name": "Access-360-13.1-Access-Network-VLAN-EN.mp4",
-         "mb": 7.6
-        }
-       ],
+       "videos": [],
        "deck": {
         "id": "198IkW7xLXjV5tIQbf-HAnYtWZsjR1nRb",
         "name": "Access-360-13.1-Access-Network-VLAN-EN.pdf"
@@ -1356,7 +1100,7 @@
      "openCount": 2,
      "lockedCount": 3,
      "buildingCount": 0,
-     "videosCount": 5
+     "videosCount": 0
     },
     {
      "code": "14",
@@ -1379,13 +1123,7 @@
        "code": "14.0",
        "title": "Introduction to this Chapter",
        "status": "open",
-       "videos": [
-        {
-         "id": "1EQOpm4_4JxAfdO3i5qjz5i7B70soIYgh",
-         "name": "Access-360-14.0-Introduction-to-this-Chapter-EN.mp4",
-         "mb": 8.9
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -1393,13 +1131,7 @@
        "code": "14.1",
        "title": "Device Connection",
        "status": "open",
-       "videos": [
-        {
-         "id": "1RvVmFS0lgO8jktpkv73xAUMHwdySB8Qm",
-         "name": "Access-360-14.1-Device-Connection-EN.mp4",
-         "mb": 8.8
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -1439,7 +1171,7 @@
      "openCount": 2,
      "lockedCount": 4,
      "buildingCount": 0,
-     "videosCount": 6
+     "videosCount": 0
     },
     {
      "code": "15",
@@ -1462,13 +1194,7 @@
        "code": "15.0",
        "title": "Introduction to this Chapter",
        "status": "open",
-       "videos": [
-        {
-         "id": "10WzmnW9eLiF1K2uuf2RbyChdM6SZPhyh",
-         "name": "Access-360-15.0-Introduction-to-this-Chapter-EN.mp4",
-         "mb": 4.2
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -1476,13 +1202,7 @@
        "code": "15.1",
        "title": "ONU Profile Types",
        "status": "open",
-       "videos": [
-        {
-         "id": "1hYOWiqW1BfdzIyDgdZUse-4318SNf7Oz",
-         "name": "Access-360-15.1-ONU-Profile-Types-EN.mp4",
-         "mb": 8.5
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -1522,7 +1242,7 @@
      "openCount": 2,
      "lockedCount": 4,
      "buildingCount": 0,
-     "videosCount": 6
+     "videosCount": 0
     },
     {
      "code": "16",
@@ -1545,13 +1265,7 @@
        "code": "16.0",
        "title": "Introduction to this Chapter",
        "status": "open",
-       "videos": [
-        {
-         "id": "17w11iaFTNm57XOJPt6GWmVd8pynRRwvn",
-         "name": "Access-360-16.0-Introduction-to-this-Chapter-EN.mp4",
-         "mb": 3.5
-        }
-       ],
+       "videos": [],
        "deck": {
         "id": "10s4qwswpqXsoGMyWNEbTjWpI1pdbnJor",
         "name": "Access-360-16.0-Introduction-to-this-Chapter-EN.pdf"
@@ -1562,13 +1276,7 @@
        "code": "16.1",
        "title": "Introduction to Data Services",
        "status": "open",
-       "videos": [
-        {
-         "id": "1JBBHpUMKCZqSQH0iQ62pNBGLAjIG70vw",
-         "name": "Access-360-16.1-Introduction-to-Data-Services-EN.mp4",
-         "mb": 9
-        }
-       ],
+       "videos": [],
        "deck": {
         "id": "1dXEQUo7JLlfea3LPEfOhIEsBbGWqBdW5",
         "name": "Access-360-16.1-Introduction-to-Data-Services-EN.pdf"
@@ -1612,7 +1320,7 @@
      "openCount": 2,
      "lockedCount": 3,
      "buildingCount": 0,
-     "videosCount": 5
+     "videosCount": 0
     },
     {
      "code": "17",
@@ -1635,13 +1343,7 @@
        "code": "17.0",
        "title": "Introduction to this Chapter",
        "status": "open",
-       "videos": [
-        {
-         "id": "1XTi-YcT4S2ETnr0RGXBLxxzuWAWOfq3R",
-         "name": "Access-360-17.0-Introduction-to-this-Chapter-EN.mp4",
-         "mb": 9.9
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -1649,13 +1351,7 @@
        "code": "17.1",
        "title": "ODN Components",
        "status": "open",
-       "videos": [
-        {
-         "id": "13u0Qhq1PGWOpYAa9lL-mv3U05u5EWjBP",
-         "name": "Access-360-17.1-ODN-Components-EN.mp4",
-         "mb": 10.5
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -1695,7 +1391,7 @@
      "openCount": 2,
      "lockedCount": 4,
      "buildingCount": 0,
-     "videosCount": 6
+     "videosCount": 0
     },
     {
      "code": "18",
@@ -1718,13 +1414,7 @@
        "code": "18.0",
        "title": "Introduction to this Chapter",
        "status": "open",
-       "videos": [
-        {
-         "id": "1h45sdlbQh4z4YqkDpo9N-kZAV-zrbhtY",
-         "name": "Access-360-18.0-Introduction-to-this-Chapter-EN.mp4",
-         "mb": 5.9
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -1732,13 +1422,7 @@
        "code": "18.1",
        "title": "NMS Architecture",
        "status": "open",
-       "videos": [
-        {
-         "id": "1fnHPkQ-h4zF-4aR_plsq5AFl_jIsSgXS",
-         "name": "Access-360-18.1-NMS-Architecture-EN.mp4",
-         "mb": 7.7
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -1794,7 +1478,7 @@
      "openCount": 2,
      "lockedCount": 6,
      "buildingCount": 0,
-     "videosCount": 8
+     "videosCount": 0
     },
     {
      "code": "19",
@@ -1817,13 +1501,7 @@
        "code": "19.0",
        "title": "Introduction to this Chapter",
        "status": "open",
-       "videos": [
-        {
-         "id": "153iJFm_4mmbiCHy-_MTpw3pRIMM7K4Tu",
-         "name": "Access-360-19.0-Introduction-to-this-Chapter-EN.mp4",
-         "mb": 5.6
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -1831,13 +1509,7 @@
        "code": "19.1",
        "title": "What a Design Must Deliver",
        "status": "open",
-       "videos": [
-        {
-         "id": "1kNKftah7kn9fvFO4muSJKrvgcHv-jwj-",
-         "name": "Access-360-19.1-What-a-Design-Must-Deliver-EN.mp4",
-         "mb": 5.1
-        }
-       ],
+       "videos": [],
        "deck": {
         "id": "1c2tn87zbJV3MX86j7SL4YGJzvMBgTuXb",
         "name": "Access-360-Practical-Design-19.1-The-Design-Engineer-EN.pdf"
@@ -1907,7 +1579,7 @@
      "openCount": 2,
      "lockedCount": 7,
      "buildingCount": 0,
-     "videosCount": 9
+     "videosCount": 0
     },
     {
      "code": "20",
@@ -1930,13 +1602,7 @@
        "code": "20.0",
        "title": "Introduction to this Chapter",
        "status": "open",
-       "videos": [
-        {
-         "id": "1od6WT4BERYCr5JsxOiufEPVk9cY2D8Xd",
-         "name": "Access-360-20.0-EN.mp4",
-         "mb": 9.7
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -1944,13 +1610,7 @@
        "code": "20.1",
        "title": "From Drawing to Quantities",
        "status": "open",
-       "videos": [
-        {
-         "id": "1NRjinZ4mjBKoI8hi7Egwof_laP8A41Q0",
-         "name": "Access-360-20.1-EN.mp4",
-         "mb": 8.6
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -2006,7 +1666,7 @@
      "openCount": 2,
      "lockedCount": 6,
      "buildingCount": 0,
-     "videosCount": 8
+     "videosCount": 0
     },
     {
      "code": "21",
@@ -2029,13 +1689,7 @@
        "code": "21.0",
        "title": "Introduction to this Chapter",
        "status": "open",
-       "videos": [
-        {
-         "id": "1-2Fr_uSdmmuM_RhsrajN2YJLEGNcfzyE",
-         "name": "Access-360-21.0-Introduction-to-this-Chapter-EN.mp4",
-         "mb": 3.7
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -2043,13 +1697,7 @@
        "code": "21.1",
        "title": "Route Survey",
        "status": "open",
-       "videos": [
-        {
-         "id": "1jqwxMF-GFXtEqeJ7nyYBUVUpoWrVBNr7",
-         "name": "Access-360-21.1-Route-Survey-EN.mp4",
-         "mb": 2.3
-        }
-       ],
+       "videos": [],
        "deck": null,
        "quiz": false
       },
@@ -2113,7 +1761,7 @@
      "openCount": 2,
      "lockedCount": 7,
      "buildingCount": 0,
-     "videosCount": 9
+     "videosCount": 0
     }
    ],
    "modules": []

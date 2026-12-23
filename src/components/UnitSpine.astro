@@ -1,0 +1,34 @@
+---
+import type { Course } from '../lib/content';
+interface Props { course: Course }
+const { course } = Astro.props;
+const p6 = course.p6Structure!;
+const units = p6.units ?? [];
+const totalHours = units.reduce((n, u) => n + (u.hours ?? 0), 0);
+const totalTopics = units.reduce((n, u) => n + (u.topics?.length ?? 0), 0);
+---
+<div class="p6">
+  <ol class="p6__list">
+    {units.map((u) => (
+      <li class="p6__unit" id={`unit-${u.code}`}>
+        <div class="p6__rail"><span class="p6__code">{u.code}</span></div>
+        <div class="p6__body">
+          <div class="p6__head">
+            <h3>{u.title}</h3>
+            <span class="p6__hours">{u.hours} h</span>
+          </div>
+          {u.goal && <p class="p6__goal">{u.goal}</p>}
+          <ul class="spine__topics">
+            {u.topics.map((t) => (
+              <li><span class="spine__tcode">{t.code}</span><span>{t.title}</span></li>
+            ))}
+          </ul>
+          {u.output && <p class="p6__output"><b>Produces</b>{u.output}</p>}
+        </div>
+      </li>
+    ))}
+  </ol>
+  <p class="small muted" style="margin-top:0.4rem">
+    {units.length} units, {totalTopics} topics, {totalHours} hours. Each unit is finished and reviewed before the next one starts.
+  </p>
+</div>

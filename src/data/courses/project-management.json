@@ -8,7 +8,7 @@
  "order": 4,
  "icon": "pm",
  "curriculumStatus": "modules",
- "curriculumNote": "Each module below is a self-contained track. The detailed topic list for each module is sent on request.",
+ "curriculumNote": "The PMP exam is mapped to its three domains below; Primavera P6 is listed unit by unit, with the output each unit produces.",
  "overview": [
   "A telecom rollout fails on the schedule long before it fails in the field. This track covers the planning and control side of that: scope, schedule, cost, risk and the reporting that tells you early enough to act.",
   "The modules move from the vocabulary of project management to the tool that holds a real schedule, then to the control system that keeps the schedule honest."
@@ -47,11 +47,11 @@
  "modules": [
   {
    "title": "PMP",
-   "summary": "The PMP body of knowledge and exam structure, worked through delivery scenarios."
+   "summary": "The exam, rebuilt around its three domains: People, Process and Business Environment, with the predictive, agile and hybrid topics that run through all three."
   },
   {
    "title": "Primavera P6",
-   "summary": "Activities, logic, calendars, resources and baselines in a schedule people can trust."
+   "summary": "Thirteen units on his own FTTH and CO-to-CO project: structure, activities, logic, the critical path, resources, the baseline and the weekly update."
   },
   {
    "title": "Project Management Information Systems (PMIS)",
@@ -71,5 +71,850 @@
   "audienceNote": "",
   "notes": "Teaching language, delivery method and prerequisites are listed above. Course duration and student support are available on request.",
   "channel": "Google Drive package"
+ },
+ "examStructure": {
+  "intro": "The PMP exam is not organised by module. It is organised by three domains, and every question is asked inside one of them. The shares and question counts below are the ones taught in topic 01.1; the topics under each domain are the ones that exist in modules 04, 05 and 06 on Drive, in the order they are studied.",
+  "approach": {
+   "title": "Predictive, Agile and Hybrid",
+   "body": "Forty per cent of the questions are asked in a predictive setting and sixty per cent in an agile or hybrid one. It is not a fourth domain: it is the same three domains, asked through a way of running the work. These are the topics that teach it.",
+   "mix": [
+    {
+     "label": "Predictive",
+     "share": "40%"
+    },
+    {
+     "label": "Agile or hybrid",
+     "share": "60%"
+    }
+   ],
+   "streams": [
+    {
+     "code": "01.6",
+     "module": "01",
+     "title": "Life cycles: predictive, adaptive and hybrid",
+     "note": "The topic that defines the three ways to run the same project.",
+     "topics": [
+      {
+       "code": "01.6",
+       "title": "Life Cycles, Predictive, Adaptive and Hybrid"
+      }
+     ]
+    },
+    {
+     "code": "02",
+     "module": "02",
+     "title": "Agile",
+     "note": "The manifesto, the principles, the five life-cycle types and the four approaches in one table.",
+     "topics": [
+      {
+       "code": "02.0",
+       "title": "Agile, the half of the exam most people leave to the end"
+      },
+      {
+       "code": "02.1",
+       "title": "Agile history, and the problem it was answering"
+      },
+      {
+       "code": "02.2",
+       "title": "The four values of the manifesto and what over actually means"
+      },
+      {
+       "code": "02.3",
+       "title": "The twelve principles, in the order he lists them"
+      },
+      {
+       "code": "02.4",
+       "title": "What agile actually is in one sentence"
+      },
+      {
+       "code": "02.5",
+       "title": "Being agile, not just doing agile"
+      },
+      {
+       "code": "02.6",
+       "title": "The six benefits he lists and who each one belongs to"
+      },
+      {
+       "code": "02.7",
+       "title": "Five types of development life cycle"
+      },
+      {
+       "code": "02.8",
+       "title": "Iterative and incremental, drawn side by side"
+      },
+      {
+       "code": "02.9",
+       "title": "The six factors that choose a life cycle"
+      },
+      {
+       "code": "02.10",
+       "title": "Four approaches in one table, and the two axes behind it"
+      },
+      {
+       "code": "02.11",
+       "title": "Agile is an umbrella, and the frameworks sit under it"
+      }
+     ]
+    },
+    {
+     "code": "03",
+     "module": "03",
+     "title": "Scrum",
+     "note": "Roles, ceremonies, artifacts, estimating and the Kanban pull system.",
+     "topics": [
+      {
+       "code": "03.1",
+       "title": "What Scrum is, and where the name comes from"
+      },
+      {
+       "code": "03.2",
+       "title": "Three roles, four ceremonies, three artifacts"
+      },
+      {
+       "code": "03.3",
+       "title": "How Scrum works, end to end"
+      },
+      {
+       "code": "03.4",
+       "title": "The three roles, and what each one owns"
+      },
+      {
+       "code": "03.5",
+       "title": "The four ceremonies, and their timeboxes"
+      },
+      {
+       "code": "03.6",
+       "title": "The three artifacts, and the Definition of Done"
+      },
+      {
+       "code": "03.7",
+       "title": "Scrum of Scrums, when one team is not enough"
+      },
+      {
+       "code": "03.8",
+       "title": "MVP and the Kanban pull system"
+      },
+      {
+       "code": "03.9",
+       "title": "User stories, and the format they are written in"
+      },
+      {
+       "code": "03.10",
+       "title": "Estimating a story, points and planning poker"
+      },
+      {
+       "code": "03.11",
+       "title": "Grooming, MoSCoW, and the release plan"
+      },
+      {
+       "code": "03.12",
+       "title": "Information radiators, and the four on his slide"
+      },
+      {
+       "code": "03.13",
+       "title": "Servant leadership, and where agile is used"
+      }
+     ]
+    }
+   ]
+  },
+  "domains": [
+   {
+    "id": "domain-people",
+    "name": "People",
+    "module": "04",
+    "share": "33%",
+    "questions": "60",
+    "line": "Domain 1 is the team that does the work and the stakeholders the work is done for. Every task in it is about a person, not a document: ground rules, training, empowerment, a vision, knowledge transfer, engagement, communication, conflict. When a question asks what the project manager does first, the answer here is almost always a conversation, not a form.",
+    "topics": [
+     {
+      "code": "04.0",
+      "title": "People, the domain that is about the team"
+     },
+     {
+      "code": "04.1",
+      "title": "Building the team, and the ladder it climbs"
+     },
+     {
+      "code": "04.2",
+      "title": "Ground rules, and training the team until it can"
+     },
+     {
+      "code": "04.3",
+      "title": "Leading the team, and supporting its performance"
+     },
+     {
+      "code": "04.4",
+      "title": "Empowerment, and the teams that never meet in person"
+     },
+     {
+      "code": "04.5",
+      "title": "Removing impediments, and the two logs that track them"
+     },
+     {
+      "code": "04.6",
+      "title": "A common vision, and the five questions it answers"
+     },
+     {
+      "code": "04.7",
+      "title": "Knowledge transfer, and the knowledge that lives in heads"
+     },
+     {
+      "code": "04.8",
+      "title": "Engaging stakeholders, four processes in four groups"
+     },
+     {
+      "code": "04.9",
+      "title": "Aligning expectations, and negotiating the agreement"
+     },
+     {
+      "code": "04.10",
+      "title": "Mentoring, and leading with emotional intelligence"
+     },
+     {
+      "code": "04.11",
+      "title": "Planning and managing communication"
+     },
+     {
+      "code": "04.12",
+      "title": "Managing conflict, five ways to handle it"
+     }
+    ]
+   },
+   {
+    "id": "domain-process",
+    "name": "Process",
+    "module": "05",
+    "share": "41%",
+    "questions": "73",
+    "line": "Domain 2 is the work itself. His first slide lists it as ten responsibilities, each one a set of processes with inputs, tools and outputs. The exam asks for the process, not the definition: a situation is described and the answer is the process that handles it, or the document it produces.",
+    "topics": [
+     {
+      "code": "05.0",
+      "title": "Process, the domain that is about the work"
+     },
+     {
+      "code": "05.1",
+      "title": "Initiation, and the two documents it leaves behind"
+     },
+     {
+      "code": "05.2",
+      "title": "Scope, part one, the plan and the requirements"
+     },
+     {
+      "code": "05.3",
+      "title": "Scope, part two, define it and write it down"
+     },
+     {
+      "code": "05.4",
+      "title": "Scope, part three, the structure and the control"
+     },
+     {
+      "code": "05.5",
+      "title": "Scope, part four, validating it and the six on one page"
+     },
+     {
+      "code": "05.6",
+      "title": "Schedule, part one, the four steps that build it"
+     },
+     {
+      "code": "05.7",
+      "title": "Schedule, part two, controlling it with earned value"
+     },
+     {
+      "code": "05.8",
+      "title": "Resources, five processes and three questions"
+     },
+     {
+      "code": "05.9",
+      "title": "Finance, four processes and the formulas that read them"
+     },
+     {
+      "code": "05.10",
+      "title": "Procurement, three processes and one line of risk"
+     },
+     {
+      "code": "05.11",
+      "title": "Integration, the nine processes that hold the rest together"
+     }
+    ]
+   },
+   {
+    "id": "domain-business-environment",
+    "name": "Business Environment",
+    "module": "06",
+    "share": "26%",
+    "questions": "47",
+    "line": "Domain 3 is the business the project lives in. Its competence is business acumen: reading the organisation, the strategy and the market, and adjusting the project to what you find instead of only executing the plan.",
+    "topics": [
+     {
+      "code": "06.0",
+      "title": "Business environment, the third domain and its eight tasks"
+     },
+     {
+      "code": "06.1",
+      "title": "Risk, part one, what it is and the six processes"
+     },
+     {
+      "code": "06.2",
+      "title": "Risk, part two, the five answers to a threat"
+     },
+     {
+      "code": "06.3",
+      "title": "Impediments, changes and getting better"
+     },
+     {
+      "code": "06.4",
+      "title": "Governance and compliance"
+     },
+     {
+      "code": "06.5",
+      "title": "The external environment and organizational change"
+     }
+    ]
+   }
+  ],
+  "foundation": {
+   "module": "01",
+   "title": "The framework, before the domains",
+   "body": "Module 01 is the ground the three domains stand on: PMI and the certification, the PMBOK vocabulary, the project against the programme and the portfolio, value delivery, how success is measured, organisational structures, the PMO, the talent triangle, the six principles, sustainability, and the module quiz. His own deck tags these topics PMBOK rather than a domain, so they are listed here instead of being forced into one.",
+   "note": "Topic 01.6 is not in this list. It is the topic that defines predictive, adaptive and hybrid, so it sits in the approach band above.",
+   "topics": [
+    {
+     "code": "01.0",
+     "title": "Project Management Framework"
+    },
+    {
+     "code": "01.1",
+     "title": "PMI, the PMP Certification and the PMBOK Guide"
+    },
+    {
+     "code": "01.2",
+     "title": "The Project, the Program, the Portfolio and the Operation"
+    },
+    {
+     "code": "01.3",
+     "title": "What Managing a Project Actually Means"
+    },
+    {
+     "code": "01.4",
+     "title": "The System for Value Delivery"
+    },
+    {
+     "code": "01.5",
+     "title": "How Project Success Is Measured"
+    },
+    {
+     "code": "01.7",
+     "title": "Focus Areas, Knowledge Areas and Performance Domains"
+    },
+    {
+     "code": "01.8",
+     "title": "Business Documents and the Flow from Data to Reports"
+    },
+    {
+     "code": "01.9",
+     "title": "Tailoring the approach to fit this project"
+    },
+    {
+     "code": "01.10",
+     "title": "The environment a project lives inside"
+    },
+    {
+     "code": "01.11",
+     "title": "Organisational systems governance and structure"
+    },
+    {
+     "code": "01.12",
+     "title": "The project management office and its three types"
+    },
+    {
+     "code": "01.13",
+     "title": "The project manager and the talent triangle"
+    },
+    {
+     "code": "01.14",
+     "title": "The six principles that set the mindset"
+    },
+    {
+     "code": "01.15",
+     "title": "Sustainability and the stakeholders"
+    },
+    {
+     "code": "01.16",
+     "title": "Module 01 Quiz"
+    }
+   ]
+  }
+ },
+ "p6Structure": {
+  "intro": "Thirteen units, 83 hours, built on his own project: the 1,200-unit FTTH area and the CO-to-CO link. Every unit produces four outputs and is finished before the next one starts.",
+  "units": [
+   {
+    "code": "00",
+    "title": "Course guide: where P6 fits",
+    "hours": 3,
+    "goal": "Understand the language before touching the tool, and know which edition is needed.",
+    "output": "P6 installed, an EPS with one empty project, and one page explaining EPS against WBS without opening the tool.",
+    "topics": [
+     {
+      "code": "00.1",
+      "title": "Project, Program, Portfolio and the Life Cycle"
+     },
+     {
+      "code": "00.2",
+      "title": "EPS and WBS: The Difference"
+     },
+     {
+      "code": "00.3",
+      "title": "P6 Professional versus EPPM"
+     },
+     {
+      "code": "00.4",
+      "title": "Installation and the Database"
+     },
+     {
+      "code": "00.5",
+      "title": "The Two Projects of This Course"
+     },
+     {
+      "code": "00.6",
+      "title": "Reading the Screen"
+     },
+     {
+      "code": "00.9",
+      "title": "Chapter Quiz"
+     }
+    ]
+   },
+   {
+    "code": "01",
+    "title": "Enterprise structure and WBS",
+    "hours": 5,
+    "goal": "The right structure before a single activity. If it is wrong here, every report after it is wrong.",
+    "output": "An EPS for FTTH, a project, and a 3-level WBS for the area with a written WBS dictionary.",
+    "topics": [
+     {
+      "code": "01.1",
+      "title": "EPS Levels, OBS and the Responsible Manager"
+     },
+     {
+      "code": "01.2",
+      "title": "Creating the Project"
+     },
+     {
+      "code": "01.3",
+      "title": "WBS Levels, Codes and the WBS Dictionary"
+     },
+     {
+      "code": "01.4",
+      "title": "WBS Granularity for a Rollout"
+     },
+     {
+      "code": "01.5",
+      "title": "Project Dates and Must-Finish"
+     },
+     {
+      "code": "01.9",
+      "title": "Chapter Quiz"
+     }
+    ]
+   },
+   {
+    "code": "02",
+    "title": "Activities",
+    "hours": 7,
+    "goal": "Turn the structure into activities with a duration and an owner, without mixing types.",
+    "output": "A complete activity list for the area, with correct types and durations, ready to import into P6.",
+    "topics": [
+     {
+      "code": "02.1",
+      "title": "Activity Types"
+     },
+     {
+      "code": "02.2",
+      "title": "Duration Types"
+     },
+     {
+      "code": "02.3",
+      "title": "Percent Complete Types"
+     },
+     {
+      "code": "02.4",
+      "title": "Naming, IDs and Milestones"
+     },
+     {
+      "code": "02.5",
+      "title": "Steps and Activity Templates"
+     },
+     {
+      "code": "02.6",
+      "title": "Forty Activities for One Area"
+     },
+     {
+      "code": "02.9",
+      "title": "Chapter Quiz"
+     }
+    ]
+   },
+   {
+    "code": "03",
+    "title": "Relationships and logic",
+    "hours": 6,
+    "goal": "The logic that makes a schedule a schedule rather than a list of dates.",
+    "output": "A complete logical schedule with no open ends except project start and finish, and every lag explained in one line.",
+    "topics": [
+     {
+      "code": "03.1",
+      "title": "FS, SS, FF and SF"
+     },
+     {
+      "code": "03.2",
+      "title": "Lags: Real and Hidden"
+     },
+     {
+      "code": "03.3",
+      "title": "Driving Relationships and Trace Logic"
+     },
+     {
+      "code": "03.4",
+      "title": "Open Ends and the Schedule Log"
+     },
+     {
+      "code": "03.5",
+      "title": "Calendars and the Same Relationship"
+     },
+     {
+      "code": "03.6",
+      "title": "Loops and How to Get Out"
+     },
+     {
+      "code": "03.9",
+      "title": "Chapter Quiz"
+     }
+    ]
+   },
+   {
+    "code": "04",
+    "title": "Scheduling and the critical path",
+    "hours": 7,
+    "goal": "Understand what the tool calculates instead of pressing F9 and hoping.",
+    "output": "A scheduled project, the critical path pulled and written down, and a documented calendar-change experiment.",
+    "topics": [
+     {
+      "code": "04.1",
+      "title": "F9 and What It Recalculates"
+     },
+     {
+      "code": "04.2",
+      "title": "The Data Date"
+     },
+     {
+      "code": "04.3",
+      "title": "Total Float and Free Float"
+     },
+     {
+      "code": "04.4",
+      "title": "The Critical Path"
+     },
+     {
+      "code": "04.5",
+      "title": "Constraints and Their Risk"
+     },
+     {
+      "code": "04.6",
+      "title": "The Calendar-Change Experiment"
+     },
+     {
+      "code": "04.9",
+      "title": "Chapter Quiz"
+     }
+    ]
+   },
+   {
+    "code": "05",
+    "title": "Layouts, formatting and filters",
+    "hours": 5,
+    "goal": "The screen he talks with, to himself and to a manager.",
+    "output": "Three saved layouts, one of them printed to PDF.",
+    "topics": [
+     {
+      "code": "05.1",
+      "title": "The Layout: Columns, Bars and Timescale"
+     },
+     {
+      "code": "05.2",
+      "title": "Saving and Reusing Layouts"
+     },
+     {
+      "code": "05.3",
+      "title": "The Filters That Matter"
+     },
+     {
+      "code": "05.4",
+      "title": "Printing and PDF"
+     },
+     {
+      "code": "05.5",
+      "title": "The Three Layouts a Planner Lives In"
+     },
+     {
+      "code": "05.9",
+      "title": "Chapter Quiz"
+     }
+    ]
+   },
+   {
+    "code": "06",
+    "title": "Activity codes, grouping and UDFs",
+    "hours": 6,
+    "goal": "Management reports are built from codes, not from the WBS.",
+    "output": "Codes set up on his project, and a report grouped by subcontractor and area.",
+    "topics": [
+     {
+      "code": "06.1",
+      "title": "Project Codes versus Global Activity Codes"
+     },
+     {
+      "code": "06.2",
+      "title": "Code Dictionaries"
+     },
+     {
+      "code": "06.3",
+      "title": "Grouping and Summarising by Code"
+     },
+     {
+      "code": "06.4",
+      "title": "Why the WBS Is Not a Reporting Dimension"
+     },
+     {
+      "code": "06.5",
+      "title": "UDFs"
+     },
+     {
+      "code": "06.9",
+      "title": "Chapter Quiz"
+     }
+    ]
+   },
+   {
+    "code": "07",
+    "title": "Calendars",
+    "hours": 5,
+    "goal": "The calendar sets the real duration, and it is not always five days.",
+    "output": "Three calendars assigned correctly, with the effect of each documented.",
+    "topics": [
+     {
+      "code": "07.1",
+      "title": "Global versus Project Calendars"
+     },
+     {
+      "code": "07.2",
+      "title": "A 5-Day, a 6-Day and a 24-Hour Calendar"
+     },
+     {
+      "code": "07.3",
+      "title": "The Workweek, Exceptions and Holidays"
+     },
+     {
+      "code": "07.4",
+      "title": "Calendars at Every Level"
+     },
+     {
+      "code": "07.5",
+      "title": "Calendar Effect on Duration and Float"
+     },
+     {
+      "code": "07.9",
+      "title": "Chapter Quiz"
+     }
+    ]
+   },
+   {
+    "code": "08",
+    "title": "Resources, roles and costs",
+    "hours": 9,
+    "goal": "A schedule that carries money and people, not only dates.",
+    "output": "Crews loaded, cost tied to BOQ items, with a histogram and a read of the levelling.",
+    "topics": [
+     {
+      "code": "08.1",
+      "title": "Roles and Resources"
+     },
+     {
+      "code": "08.2",
+      "title": "Units/Time, Max Units/Time and Price/Unit"
+     },
+     {
+      "code": "08.3",
+      "title": "Cost Accounts and Expenses"
+     },
+     {
+      "code": "08.4",
+      "title": "Loading BOQ Items onto Activities"
+     },
+     {
+      "code": "08.5",
+      "title": "Assignment, Levelling and Dates"
+     },
+     {
+      "code": "08.6",
+      "title": "Resource Histograms and Profiles"
+     },
+     {
+      "code": "08.7",
+      "title": "Resource and Cost Reports"
+     },
+     {
+      "code": "08.9",
+      "title": "Chapter Quiz"
+     }
+    ]
+   },
+   {
+    "code": "09",
+    "title": "Reports and management output",
+    "hours": 5,
+    "goal": "The page management actually reads, not the Gantt he likes.",
+    "output": "A one-page report pack: status, variance, look-ahead, curve.",
+    "topics": [
+     {
+      "code": "09.1",
+      "title": "The Reports Wizard versus Layouts"
+     },
+     {
+      "code": "09.2",
+      "title": "Tabular and Cross-Tab Reports"
+     },
+     {
+      "code": "09.3",
+      "title": "Three-Week and Six-Week Look-Ahead"
+     },
+     {
+      "code": "09.4",
+      "title": "S-Curve and Cash Flow"
+     },
+     {
+      "code": "09.5",
+      "title": "The Variance Report"
+     },
+     {
+      "code": "09.6",
+      "title": "Batching Reports to PDF"
+     },
+     {
+      "code": "09.9",
+      "title": "Chapter Quiz"
+     }
+    ]
+   },
+   {
+    "code": "10",
+    "title": "Baseline, update and earned value",
+    "hours": 8,
+    "goal": "The heart of the job, and the weakest section of the source video at seventeen minutes.",
+    "output": "A baseline, two weeks of updates, a variance report, and SPI/CPI calculated.",
+    "topics": [
+     {
+      "code": "10.1",
+      "title": "Saving and Assigning the Baseline"
+     },
+     {
+      "code": "10.2",
+      "title": "The Data Date, Actuals and Remaining Duration"
+     },
+     {
+      "code": "10.3",
+      "title": "Percent Complete Types and Out-of-Sequence Progress"
+     },
+     {
+      "code": "10.4",
+      "title": "Progress Spotlight and Comparing Two Schedules"
+     },
+     {
+      "code": "10.5",
+      "title": "PV, EV, AC, SPI and CPI"
+     },
+     {
+      "code": "10.6",
+      "title": "An Update Without a Baseline"
+     },
+     {
+      "code": "10.9",
+      "title": "Chapter Quiz"
+     }
+    ]
+   },
+   {
+    "code": "11",
+    "title": "Excel, XER and data exchange",
+    "hours": 5,
+    "goal": "Project data arrives from Excel and goes back to it without breaking the file.",
+    "output": "A working import and export, and an Excel tracking file tied to the schedule.",
+    "topics": [
+     {
+      "code": "11.1",
+      "title": "Exporting and Importing Activities Through Excel"
+     },
+     {
+      "code": "11.2",
+      "title": "XER and XML"
+     },
+     {
+      "code": "11.3",
+      "title": "What Belongs in Excel and What in P6"
+     },
+     {
+      "code": "11.4",
+      "title": "A Safe Round Trip and Its Check"
+     },
+     {
+      "code": "11.5",
+      "title": "Version Control for XER Files"
+     },
+     {
+      "code": "11.9",
+      "title": "Chapter Quiz"
+     }
+    ]
+   },
+   {
+    "code": "12",
+    "title": "Capstone and the weekly cycle",
+    "hours": 12,
+    "goal": "The file he shows in an interview, and the routine he runs every week.",
+    "output": "A complete rollout schedule, the routine page, and a handover file.",
+    "topics": [
+     {
+      "code": "12.1",
+      "title": "A 100+ Site Rollout"
+     },
+     {
+      "code": "12.2",
+      "title": "Codes, Crews and Cost Accounts"
+     },
+     {
+      "code": "12.3",
+      "title": "Baseline, Updates and the EV Report"
+     },
+     {
+      "code": "12.4",
+      "title": "The Schedule Health Check"
+     },
+     {
+      "code": "12.5",
+      "title": "The Weekly Routine on One Page"
+     },
+     {
+      "code": "12.6",
+      "title": "The Handover File"
+     },
+     {
+      "code": "12.9",
+      "title": "Chapter Quiz"
+     }
+    ]
+   }
+  ]
  }
 }

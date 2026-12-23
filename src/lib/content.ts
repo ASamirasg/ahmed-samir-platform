@@ -49,6 +49,10 @@ export type Course = {
   labs?: Lab[];
   projects?: Project[];
   assessments?: Assessment[];
+  /** PMP exam structure, rendered as the domain spine. */
+  examStructure?: ExamStructure;
+  /** Primavera P6 course structure, rendered unit by unit. */
+  p6Structure?: P6Structure;
 };
 
 /**
@@ -132,6 +136,39 @@ export type ResourceLink = {
   public?: boolean;
   note?: string;
 };
+
+export type TopicRef = { code: string; title: string };
+
+/** One of the three PMP exam domains, with the topics that sit under it. */
+export type ExamDomain = {
+  id: string;
+  name: string;
+  module: string;
+  share: string;
+  questions: string;
+  line: string;
+  topics: TopicRef[];
+};
+
+/** A block of topics that runs through all three domains (predictive, agile, scrum). */
+export type ExamStream = { code: string; module?: string; title: string; note?: string; topics: TopicRef[] };
+
+/** The PMP exam structure: three domains as the spine, the approach band across them, the framework below. */
+export type ExamStructure = {
+  intro: string;
+  approach?: {
+    title: string;
+    body: string;
+    mix: { label: string; share: string }[];
+    streams: ExamStream[];
+  };
+  domains: ExamDomain[];
+  foundation?: { module: string; title: string; body: string; note?: string; topics: TopicRef[] };
+};
+
+/** One unit of the Primavera P6 course, with its topics and the output it produces. */
+export type P6Unit = { code: string; title: string; hours: number; goal?: string; output?: string; topics: TopicRef[] };
+export type P6Structure = { intro: string; units: P6Unit[] };
 
 export type CurriculumNode = {
   code?: string;

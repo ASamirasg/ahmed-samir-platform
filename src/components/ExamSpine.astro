@@ -1,0 +1,84 @@
+---
+import type { Course } from '../lib/content';
+interface Props { course: Course }
+const { course } = Astro.props;
+const exam = course.examStructure!;
+const domains = exam.domains ?? [];
+const approach = exam.approach;
+const foundation = exam.foundation;
+const streams = approach?.streams ?? [];
+const inDomains = domains.reduce((n, d) => n + (d.topics?.length ?? 0), 0);
+const inStreams = streams.reduce((n, s) => n + (s.topics?.length ?? 0), 0);
+const inFoundation = foundation?.topics?.length ?? 0;
+---
+<div class="spine">
+  {domains.map((d, i) => (
+    <article class="domain" id={d.id}>
+      <div class="domain__side">
+        <div class="domain__head">
+          <span class="domain__num">{String(i + 1).padStart(2, '0')}</span>
+          <h3>{d.name}</h3>
+        </div>
+        <p class="domain__meta"><b>{d.share}</b> of the exam · <b>{d.questions}</b> questions · module {d.module}</p>
+        <p class="domain__line">{d.line}</p>
+      </div>
+      <div class="domain__list">
+        <p class="domain__count">{d.topics.length} topics, in study order</p>
+        <ul class="spine__topics">
+        {d.topics.map((t) => (
+            <li><span class="spine__tcode">{t.code}</span><span>{t.title}</span></li>
+          ))}
+        </ul>
+      </div>
+    </article>
+  ))}
+
+  {approach && (
+    <div class="spine__band">
+      <p class="spine__band-kicker">Runs through all three domains</p>
+      <h3>{approach.title}</h3>
+      <p>{approach.body}</p>
+      <div class="spine__mix">
+        {approach.mix.map((m) => (
+          <span class="spine__mix-item"><b>{m.share}</b> {m.label}</span>
+        ))}
+      </div>
+      <div class="spine__streams">
+        {streams.map((s) => (
+          <details class="spine__stream">
+            <summary>
+              <span class="spine__stream-code">{s.code}</span>
+              <span class="spine__stream-count">{s.topics.length} {s.topics.length === 1 ? 'topic' : 'topics'}</span>
+              <span class="spine__stream-title">{s.title}</span>
+            </summary>
+            {s.note && <p class="spine__stream-note">{s.note}</p>}
+            <ul class="spine__topics">
+              {s.topics.map((t) => (
+                <li><span class="spine__tcode">{t.code}</span><span>{t.title}</span></li>
+              ))}
+            </ul>
+          </details>
+        ))}
+      </div>
+    </div>
+  )}
+
+  {foundation && (
+    <div class="spine__foundation">
+      <p class="spine__band-kicker spine__band-kicker--ink">Module {foundation.module} · not one domain</p>
+      <h3>{foundation.title}</h3>
+      <p>{foundation.body}</p>
+      <ul class="spine__topics spine__topics--pair">
+        {foundation.topics.map((t) => (
+          <li><span class="spine__tcode">{t.code}</span><span>{t.title}</span></li>
+        ))}
+      </ul>
+      {foundation.note && <p class="spine__foot">{foundation.note}</p>}
+    </div>
+  )}
+
+  <p class="small muted" style="margin-top:1rem">
+    {inDomains + inStreams + inFoundation} topics in the PMP course, all of them placed: {inDomains} under the three domains,
+    {' '}{inStreams} in the approach band, and {inFoundation} in the framework. Numbering is his own, unchanged.
+  </p>
+</div>

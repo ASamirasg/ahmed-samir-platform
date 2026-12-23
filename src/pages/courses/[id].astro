@@ -12,6 +12,8 @@ import Labs from '../../components/Labs.astro';
 import Projects from '../../components/Projects.astro';
 import Assessments from '../../components/Assessments.astro';
 import ChapterIntro from '../../components/ChapterIntro.astro';
+import ExamSpine from '../../components/ExamSpine.astro';
+import UnitSpine from '../../components/UnitSpine.astro';
 import { courses, curriculumStats, publishedArticles, type Course } from '../../lib/content';
 import { url, absoluteUrl } from '../../lib/url';
 import { allTracks } from '../../lib/roadmap';
@@ -23,17 +25,21 @@ export async function getStaticPaths() {
 interface Props { course: Course }
 const { course } = Astro.props;
 const stats = curriculumStats(course);
-const hasRoadmap = allTracks.some((t) => t.id === course.id);
+const hasRoadmap = allTracks.some((t) => t.id === course.id && t.chapters.length > 0);
 const articles = (await publishedArticles())
   .filter((a) => (course.relatedArticles ?? []).includes(a.id) || a.data.category === course.id)
   .slice(0, 3);
 
 const hasModules = (course.modules?.length ?? 0) > 0;
 const hasCurriculum = (course.curriculum?.children?.length ?? 0) > 0;
+const hasExam = Boolean(course.examStructure?.domains?.length);
+const hasUnits = Boolean(course.p6Structure?.units?.length);
 const enrolMessage = `Hello Ahmed, I would like information about the ${course.title} track.`;
 
 const sections = [
   { id: 'overview', label: 'Course overview' },
+  ...(hasExam ? [{ id: 'exam-domains', label: 'The three exam domains' }] : []),
+  ...(hasUnits ? [{ id: 'p6-units', label: 'Primavera P6, unit by unit' }] : []),
   { id: 'course-information', label: 'Course information' },
   { id: 'audience', label: 'Who is this track for?' },
   { id: 'outcomes', label: 'Learning outcomes' },
@@ -47,6 +53,8 @@ const sections = [
   ...(articles.length > 0 ? [{ id: 'articles', label: 'Related articles' }] : []),
   { id: 'enrol', label: 'Ask about this track' },
 ];
+sections.forEach((s, i) => { (s as any).num = String(i + 1).padStart(2, '0'); });
+const numOf = (id: string) => (sections.find((s) => s.id === id) as any)?.num ?? '';
 
 const pageUrl = absoluteUrl(`/courses/${course.id}/`, Astro.site);
 const jsonLd = {
@@ -67,8 +75,8 @@ const jsonLd = {
     {
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: absoluteUrl('/', Astro.site) },
-        { '@type': 'ListItem', position: 2, name: 'Courses', item: absoluteUrl('/courses/', Astro.site) },
+        { '@type': 'ListItem', position: 1, name: 'Home', url: absoluteUrl('/', Astro.site) },
+        { '@type': 'ListItem', position: 2, name: 'Courses', url: absoluteUrl('/courses/', Astro.site) },
         { '@type': 'ListItem', position: 3, name: course.title, item: pageUrl },
       ],
     },
@@ -90,12 +98,13 @@ const jsonLd = {
       <p>{course.summary}</p>
       <div class="page-head__badges">
         <span class="badge">Available on request</span>
+        {hasExam && <span class="badge">PMP: 3 domains</span>}
+        {hasUnits && <span class="badge">P6: 13 units</span>}
       </div>
       <div class="btn-row" style="margin-top:1.3rem">
         <WhatsAppButton message={enrolMessage} label="Ask about this track" class="btn btn--light" />
-        {hasCurriculum && (
-          <a class="btn btn--outline-light" href="#curriculum">See the curriculum</a>
-        )}
+        {hasExam && <a class="btn btn--outline-light" href="#exam-domains">See the three domains</a>}
+        {hasCurriculum && <a class="btn btn--outline-light" href="#curriculum">See the curriculum</a>}
         {hasRoadmap && (
           <a class="btn btn--outline-light" href={url(`/courses/${course.id}/roadmap/`)}>See the whole path as a roadmap</a>
         )}
@@ -107,19 +116,37 @@ const jsonLd = {
     <div class="container course-layout">
       <div>
         <div id="overview" class="stack">
-          <p class="eyebrow">01 — Course overview</p>
+          <p class="eyebrow">{numOf('overview')} — Course overview</p>
           <h2>{course.title} overview</h2>
           {(course.overview ?? [course.summary]).map((p) => <p>{p}</p>)}
         </div>
 
+        {hasExam && (
+          <div id="exam-domains" style="margin-top:2.6rem">
+            <p class="eyebrow">{numOf('exam-domains')} — PMP exam structure</p>
+            <h2>The exam is three domains</h2>
+            <p class="muted">{course.examStructure!.intro}</p>
+            <ExamSpine course={course} />
+          </div>
+        )}
+
+        {hasUnits && (
+          <div id="p6-units" style="margin-top:2.6rem">
+            <p class="eyebrow">{numOf('p6-units')} — Primavera P6 structure</p>
+            <h2>Thirteen units, on a real project</h2>
+            <p class="muted">{course.p6Structure!.intro}</p>
+            <UnitSpine course={course} />
+          </div>
+        )}
+
         <div id="course-information" style="margin-top:2.6rem">
-          <p class="eyebrow">02 — Course information</p>
+          <p class="eyebrow">{numOf('course-information')} — Course information</p>
           <h2>How the course runs</h2>
           <CourseInfo course={course} />
         </div>
 
         <div id="audience" style="margin-top:2.6rem">
-          <p class="eyebrow">03 — Audience</p>
+          <p class="eyebrow">{numOf('audience')} — Audience</p>
           <h2>Who is this track for?</h2>
           <div class="info-grid">
             <div class="panel">
@@ -146,7 +173,7 @@ const jsonLd = {
         </div>
 
         <div id="outcomes" style="margin-top:2.6rem">
-          <p class="eyebrow">04 — Outcomes</p>
+          <p class="eyebrow">{numOf('outcomes')} — Outcomes</p>
           <h2>What you will be able to do</h2>
           {course.curriculumStatus === 'published'
             ? <p class="muted small">Each outcome below is delivered by named chapters of the curriculum, so you can check the claim against the outline.</p>
@@ -155,33 +182,33 @@ const jsonLd = {
         </div>
 
         <div id="certifications" style="margin-top:2.6rem">
-          <p class="eyebrow">05 — Certification</p>
+          <p class="eyebrow">{numOf('certifications')} — Certification</p>
           <h2>Certification path</h2>
           <CertificationNote course={course} />
         </div>
 
         <div id="labs" style="margin-top:2.6rem">
-          <p class="eyebrow">07 — Practical labs</p>
+          <p class="eyebrow">{numOf('labs')} — Practical labs</p>
           <h2>What the practical work looks like</h2>
           <Labs course={course} />
         </div>
 
         <div id="projects" style="margin-top:2.6rem">
-          <p class="eyebrow">08 — Engineering projects</p>
+          <p class="eyebrow">{numOf('projects')} — Engineering projects</p>
           <h2>Project work inside the track</h2>
           <Projects course={course} />
         </div>
 
         <div id="assessments" style="margin-top:2.6rem">
-          <p class="eyebrow">09 — Assessments</p>
+          <p class="eyebrow">{numOf('assessments')} — Assessments</p>
           <h2>How progress is checked</h2>
           <Assessments course={course} />
         </div>
 
         {hasModules && (
           <div id="modules" style="margin-top:2.6rem">
-            <p class="eyebrow">10 — Modules</p>
-            <h2>What the track covers</h2>
+            <p class="eyebrow">{numOf('modules')} — Modules</p>
+            <h2>{hasExam || hasUnits ? 'The track in three parts' : 'What the track covers'}</h2>
             <div class="grid grid--2">
               {course.modules!.map((m, i) => (
                 <div class="panel">
@@ -198,7 +225,7 @@ const jsonLd = {
 
         {hasCurriculum && (
         <div style="margin-top:2.8rem">
-          <p class="eyebrow">{hasModules ? '11' : '10'} — Curriculum</p>
+          <p class="eyebrow">{numOf('curriculum')} — Curriculum</p>
           <h2>Complete curriculum</h2>
           {course.curriculumNote && <p class="muted small">{course.curriculumNote}</p>}
           {hasRoadmap && (
@@ -212,7 +239,7 @@ const jsonLd = {
         )}
 
         <div id="resources" style="margin-top:2.8rem">
-          <p class="eyebrow">{hasCurriculum ? (hasModules ? '12' : '11') : (hasModules ? '11' : '10')} — Resources</p>
+          <p class="eyebrow">{numOf('resources')} — Resources</p>
           <h2>Learning resources</h2>
           {(course.resources?.filter((r) => r.public && r.url).length ?? 0) > 0 ? (
             <div class="grid grid--2">
@@ -235,7 +262,7 @@ const jsonLd = {
 
         {articles.length > 0 && (
           <div id="articles" style="margin-top:2.8rem">
-            <p class="eyebrow">{hasCurriculum ? (hasModules ? '13' : '12') : (hasModules ? '12' : '11')} — Reading</p>
+            <p class="eyebrow">{numOf('articles')} — Reading</p>
             <h2>Related articles</h2>
             <div class="grid grid--3">
               {articles.map((a) => <ArticleCard article={a} />)}
@@ -245,7 +272,7 @@ const jsonLd = {
 
         <div id="enrol" style="margin-top:2.8rem">
           <div class="cta-band">
-            <p class="eyebrow">{hasCurriculum ? (hasModules ? '14' : '13') : (hasModules ? '13' : '12')} — Contact</p>
+            <p class="eyebrow">{numOf('enrol')} — Contact</p>
             <h2>Ask about {course.title}</h2>
             <p>Send the track name and I will reply with the current outline, the schedule and what enrolment involves. There is no checkout on this site.</p>
             <div class="btn-row" style="margin-top:1.3rem">

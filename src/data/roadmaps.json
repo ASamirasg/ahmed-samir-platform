@@ -96,6 +96,13 @@
       "buildsOn": "Nothing. This is where the track starts.",
       "leadsTo": "Chapter 01, where the technical work begins with how access networks evolved."
      },
+     "preface": {
+      "video": {
+       "provider": "youtube",
+       "id": "",
+       "title": "Chapter 00, Course Guide: introduction"
+      }
+     },
      "topics": [
       {
        "code": "00.1",

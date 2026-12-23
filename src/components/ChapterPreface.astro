@@ -1,0 +1,213 @@
+---
+/**
+ * The preface that opens a chapter page.
+ *
+ * It carries the introduction the chapter never had in one place: why the
+ * chapter matters, what the reader can do once it is done, where it sits in the
+ * track, and the chapter's own introduction video.
+ *
+ * The video is a YouTube Unlisted embed. Its id lives on the chapter in
+ * src/data/roadmaps.json under `preface.video.id`; while that is empty the frame
+ * holds a quiet slot instead of a player, so the page never shows a broken
+ * player or a video that does not exist.
+ *
+ * A chapter without `preface` in its data renders exactly as it did before.
+ */
+import type { Chapter, Track } from '../lib/roadmap';
+
+interface Props {
+  track: Track;
+  chapter: Chapter;
+}
+
+const { chapter } = Astro.props;
+const preface = chapter.preface ?? {};
+const video = preface.video;
+const videoId = (video?.id ?? '').trim();
+const intro = chapter.intro;
+const can = (intro?.can ?? []).filter((item) => item && item.trim().length > 0);
+---
+
+<section class="preface" aria-labelledby="preface-title">
+  <div class="container">
+    <div class="preface__grid">
+      <div class="preface__text">
+        <h2 id="preface-title" class="preface__heading">Introduction</h2>
+
+        {intro?.why && <p class="preface__why">{intro.why}</p>}
+
+        {can.length > 0 && (
+          <>
+            <p class="preface__term">After this chapter you can</p>
+            <ul class="check-list preface__can">
+              {can.map((item) => <li>{item}</li>)}
+            </ul>
+          </>
+        )}
+
+        {(intro?.buildsOn || intro?.leadsTo) && (
+          <p class="preface__nav">
+            {intro?.buildsOn && <span><span class="preface__term-inline">Builds on:</span> {intro.buildsOn}</span>}
+            {intro?.leadsTo && <span><span class="preface__term-inline">Leads to:</span> {intro.leadsTo}</span>}
+          </p>
+        )}
+      </div>
+
+      <figure class="preface__media">
+        {videoId ? (
+          <div class="preface__frame">
+            <iframe
+              src={`https://www.youtube-nocookie.com/embed/${videoId}?rel=0`}
+              title={video?.title || `Chapter ${chapter.code} introduction`}
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+              loading="lazy"></iframe>
+          </div>
+        ) : (
+          <div class="preface__frame preface__frame--slot">
+            <div class="preface__slot">
+              <svg class="preface__motif" viewBox="0 0 340 40" fill="none" aria-hidden="true">
+                <path d="M14 20h94" stroke="currentColor" stroke-width="1.2" />
+                <path d="M148 20h94" stroke="currentColor" stroke-width="1.2" />
+                <path d="M108 20l20-9M108 20l20 9M248 11l20 9M248 29l20-9" stroke="currentColor" stroke-width="1.2" />
+                <circle cx="14" cy="20" r="4" stroke="currentColor" stroke-width="1.2" />
+                <circle cx="128" cy="20" r="4" stroke="currentColor" stroke-width="1.2" />
+                <circle cx="262" cy="20" r="4" stroke="currentColor" stroke-width="1.2" />
+                <circle cx="326" cy="20" r="2.5" fill="currentColor" />
+              </svg>
+              <p class="preface__slot-label">Chapter {chapter.code} · Introduction</p>
+              <p class="preface__slot-note">The chapter introduction will play here.</p>
+            </div>
+          </div>
+        )}
+      </figure>
+    </div>
+  </div>
+</section>
+
+<style>
+  .preface {
+    padding-block: clamp(2.4rem, 1.8rem + 2.6vw, 3.8rem);
+    border-bottom: 1px solid var(--line);
+  }
+  .preface__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+    gap: clamp(1.8rem, 3.4vw, 3.4rem);
+    align-items: start;
+  }
+  .preface__heading {
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    font-weight: 500;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--purple-600);
+    margin: 0 0 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    line-height: 1.2;
+  }
+  .preface__heading::before {
+    content: "";
+    width: 26px;
+    height: 2px;
+    background: var(--purple-500);
+    display: inline-block;
+    flex: none;
+  }
+  .preface__why {
+    font-size: 1.06rem;
+    line-height: 1.62;
+    color: #26314d;
+    margin: 0 0 1.3rem;
+  }
+  .preface__term {
+    font-weight: 600;
+    color: var(--ink);
+    font-size: 0.96rem;
+    margin: 0 0 0.7rem;
+  }
+  .preface__can li {
+    font-size: 0.95rem;
+  }
+  .preface__nav {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    margin: 1.3rem 0 0;
+    padding-top: 0.9rem;
+    border-top: 1px dashed var(--line);
+    font-size: 0.9rem;
+    color: #3a4460;
+  }
+  .preface__term-inline {
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .preface__media { margin: 0; }
+  .preface__frame {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    border-radius: 14px;
+    overflow: hidden;
+    background:
+      radial-gradient(680px 260px at 76% -18%, rgba(124, 58, 237, 0.3), transparent 62%),
+      linear-gradient(160deg, var(--navy-900), var(--navy-950));
+    border: 1px solid rgba(124, 58, 237, 0.3);
+    box-shadow: var(--shadow-md);
+  }
+  .preface__frame iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+  .preface__frame--slot { display: grid; place-items: center; }
+  .preface__frame--slot::after {
+    content: "";
+    position: absolute;
+    inset: 10px;
+    border: 1px dashed rgba(217, 203, 255, 0.2);
+    border-radius: 9px;
+    pointer-events: none;
+  }
+  .preface__slot {
+    position: relative;
+    z-index: 1;
+    padding: 1rem 1.4rem;
+    text-align: center;
+  }
+  .preface__motif {
+    width: min(300px, 70%);
+    margin: 0 auto 0.95rem;
+    color: rgba(217, 203, 255, 0.5);
+    height: auto;
+  }
+  .preface__slot-label {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--purple-200);
+    margin: 0 0 0.35rem;
+  }
+  .preface__slot-note {
+    font-size: 0.92rem;
+    color: #97a2c1;
+    margin: 0;
+  }
+
+  @media (max-width: 900px) {
+    .preface__grid { grid-template-columns: 1fr; }
+    .preface__media { order: -1; }
+  }
+  @media (max-width: 520px) {
+    .preface__motif { margin-bottom: 0.7rem; }
+    .preface__slot-note { font-size: 0.86rem; }
+  }
+</style>

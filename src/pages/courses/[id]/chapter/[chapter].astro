@@ -2,6 +2,7 @@
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../../../components/Breadcrumbs.astro';
 import ChapterIntro from '../../../../components/ChapterIntro.astro';
+import ChapterPreface from '../../../../components/ChapterPreface.astro';
 import WhatsAppButton from '../../../../components/WhatsAppButton.astro';
 import {
   allTracks,
@@ -29,9 +30,14 @@ export function getStaticPaths() {
 const { track, chapter } = Astro.props;
 const totals = trackTotals(track);
 const { prev, next } = prevNext(track, chapter.code);
-const openTopics = chapter.topics.filter((t) => t.status === 'open');
-const lockedTopics = chapter.topics.filter((t) => t.status === 'locked');
-const buildingTopics = chapter.topics.filter((t) => t.status === 'building');
+const hasPreface = Boolean(chapter.preface);
+// Chapter codes run 00.1 … 00.10, so the list is ordered by number, not by string.
+const topics = hasPreface
+  ? [...chapter.topics].sort((a, b) => a.code.localeCompare(b.code, 'en', { numeric: true }))
+  : chapter.topics;
+const openTopics = topics.filter((t) => t.status === 'open');
+const lockedTopics = topics.filter((t) => t.status === 'locked');
+const buildingTopics = topics.filter((t) => t.status === 'building');
 const message =
   chapter.access === 'free'
     ? `Hello Ahmed, I am working through the free Course Guide of Access 360 and I have a question.`
@@ -70,22 +76,29 @@ const jsonLd = {
       ]} />
       <p class="eyebrow">Chapter {chapter.code} · {track.title}</p>
       <h1>{chapter.title}</h1>
-      <div class="page-head__badges">
-        <span class="badge">{accessLabel(chapter)}</span>
-        <span class="badge">{stateLabel(chapter)}</span>
-      </div>
+      {hasPreface && chapter.intro?.covers && (
+        <p class="page-head__lead">{chapter.intro.covers}</p>
+      )}
+      {!hasPreface && (
+        <div class="page-head__badges">
+          <span class="badge">{accessLabel(chapter)}</span>
+          <span class="badge">{stateLabel(chapter)}</span>
+        </div>
+      )}
       <div class="btn-row" style="margin-top:1.3rem">
         <a class="btn btn--outline-light" href={url(roadmapPath(track.id))}>Back to the roadmap</a>
         {openTopics.length > 0 && (
-          <a class="btn btn--light" href="#topics">Jump to the open topics</a>
+          <a class="btn btn--light" href="#topics">{hasPreface ? 'Jump to the topics' : 'Jump to the open topics'}</a>
         )}
       </div>
     </div>
   </section>
 
+  {hasPreface && <ChapterPreface track={track} chapter={chapter} />}
+
   <section class="section">
     <div class="container ch-wrap">
-      {chapter.intro && (
+      {chapter.intro && !hasPreface && (
         <div class="ch-intro">
           <p class="eyebrow">What this chapter is</p>
           <ChapterIntro text={chapter.intro as any} />
@@ -94,23 +107,27 @@ const jsonLd = {
 
       <div id="topics" class="ch-topics">
         <p class="eyebrow">Topics</p>
-        <h2>What chapter {chapter.code} contains</h2>
-        <p class="ch-lead">
-          {openTopics.length > 0
-            ? 'The topics marked Open are on this page in full.'
-            : 'The topics of this chapter are being produced.'}
-          {lockedTopics.length > 0 ? ' The rest sit inside the course.' : ''}
-        </p>
+        <h2>{hasPreface ? 'In this chapter' : `What chapter ${chapter.code} contains`}</h2>
+        {!hasPreface && (
+          <p class="ch-lead">
+            {openTopics.length > 0
+              ? 'The topics marked Open are on this page in full.'
+              : 'The topics of this chapter are being produced.'}
+            {lockedTopics.length > 0 ? ' The rest sit inside the course.' : ''}
+          </p>
+        )}
 
         <ol class="ch-list">
-          {chapter.topics.map((t) => (
-            <li class={`ch-topic ch-topic--${t.status}`}>
+          {topics.map((t) => (
+            <li class={`ch-topic ch-topic--${t.status}`} id={`topic-${t.code}`}>
               <div class="ch-topic__head">
                 <span class="ch-topic__code">{t.code}</span>
                 <h3 class="ch-topic__title">{t.title}</h3>
-                <span class={`ch-tag ch-tag--${t.status}`}>
-                  {t.status === 'open' ? 'Open' : t.status === 'locked' ? 'In the course' : 'In production'}
-                </span>
+                {!hasPreface && (
+                  <span class={`ch-tag ch-tag--${t.status}`}>
+                    {t.status === 'open' ? 'Open' : t.status === 'locked' ? 'In the course' : 'In production'}
+                  </span>
+                )}
               </div>
 
               {t.status === 'open' && (
@@ -205,6 +222,7 @@ const jsonLd = {
 
 <style>
   .ch-wrap { max-width: 900px; }
+  .page-head__lead { margin-top: 0.9rem; font-size: 1.02rem; }
   .ch-intro {
     margin-bottom: 2.6rem;
     padding-bottom: 2rem;
@@ -223,6 +241,7 @@ const jsonLd = {
     gap: 1rem;
   }
   .ch-topic {
+    scroll-margin-top: 92px;
     border: 1px solid var(--line);
     border-left: 3px solid var(--gray-200);
     border-radius: 12px;

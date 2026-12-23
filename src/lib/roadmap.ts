@@ -28,6 +28,14 @@ export type Chapter = {
     buildsOn?: string;
     leadsTo?: string;
   } | null;
+  /**
+   * The preface a chapter page opens with. Only chapters that carry it get the
+   * preface and its video; every other chapter page renders as before.
+   */
+  preface?: {
+    /** A YouTube Unlisted video. While `id` is empty the frame shows a quiet slot. */
+    video?: { provider?: 'youtube'; id?: string; title?: string };
+  } | null;
   topics: Topic[];
   openCount: number;
   lockedCount: number;

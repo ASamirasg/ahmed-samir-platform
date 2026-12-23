@@ -1,6 +1,6 @@
 {
  "id": "excel-network-engineers",
- "title": "Excel for Network Engineers",
+ "title": "Excel for Telecom Engineers",
  "tagline": "Professional Learning Track",
  "subtitle": "The workbook that carries the quantities",
  "status": "published",
@@ -38,7 +38,7 @@
  "relatedArticles": [],
  "curriculum": {
   "code": "",
-  "title": "Excel for Network Engineers",
+  "title": "Excel for Telecom Engineers",
   "children": [
    {
     "code": "00",

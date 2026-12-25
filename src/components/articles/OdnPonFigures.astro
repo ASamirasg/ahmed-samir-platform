@@ -1,0 +1,330 @@
+---
+/**
+ * The drawings for the ODN / PON article. One component, rendered once per
+ * language, so the geometry exists in one place and only the captions change.
+ * Labels inside the drawings stay English in both languages, as asked.
+ * Every figure is inline SVG: no external image, no font dependency beyond the
+ * site's own sans stack, and it prints and scales with the page.
+ */
+interface Props {
+  lang: 'en' | 'ar';
+}
+const { lang } = Astro.props;
+
+const captions: Record<string, { en: string; ar: string }> = {
+  f1: {
+    en: 'The ODN chain: OLT PON port, feeder, FDT with the splitter, distribution, FAT, drop, ONT. Everything between the two active ends is passive.',
+    ar: 'سلسلة الـ ODN: بورت الـ PON في الـ OLT، الـ feeder، الـ FDT والسبليتر جوّاه، الـ distribution، الـ FAT، الـ drop، وأخيراً الـ ONT. كل اللي بين الطرفين النشطين passive.',
+  },
+  f2: {
+    en: 'Splitter insertion loss against split ratio. The 10·log₁₀(N) law sets the floor; the difference is excess loss, and it is why 1:64 is expensive inside a class B+ budget.',
+    ar: 'الفقد في السبليتر مقابل نسبة التقسيم. قانون 10·log₁₀(N) هو الأرضية، والفرق فوقه excess loss، وهو السبب إن 1:64 غالي جوّه ميزانية class B+.',
+  },
+  f3: {
+    en: 'Downstream is one continuous 1490 nm stream that every ONT receives and filters. Upstream is 1310 nm, one burst at a time, with the laser off between bursts.',
+    ar: 'النزول بث مستمر على 1490 نانومتر كل ONT بيستقبله ويفلتره. الصعود على 1310 نانومتر، burst واحد في المرة، والليزر مقفول بين الـ bursts.',
+  },
+  f4: {
+    en: 'One 125 µs frame in both directions. Downstream: PCBd, then GEM payload. Upstream: bursts, each opening with its own physical-layer overhead. The BWmap in the downstream frame books the upstream windows.',
+    ar: 'فريم واحد 125 ميكروثانية في الاتجاهين. نزول: PCBd وبعده GEM payload. صعود: bursts، كل واحد بيبدأ بـ physical-layer overhead بتاعه. الـ BWmap في فريم النزول هو اللي بيحجز نوافذ الصعود.',
+  },
+  f5: {
+    en: 'Ranging: the OLT measures each round trip and gives every ONT an equalization delay, so bursts from 300 m and from 15 km land in their own slots at the same reference point.',
+    ar: 'الـ Ranging: الـ OLT بيقيس زمن الرحلة لكل ONT ويديله equalization delay، فالـ bursts الجاية من 300 متر ومن 15 كم توصل في نفس النقطة المرجعية وكل واحد في slot بتاعه.',
+  },
+  f6: {
+    en: 'The two layers. PON owns optics, framing and timing; the ODN owns glass, splitters, closures and chambers. The loss in the plant is what the PON has to live with.',
+    ar: 'الطبقتين. الـ PON ماسك الأوبتيكس والفريمات والتوقيت، والـ ODN ماسك الألياف والسبليترات والـ closures والغرف. والفقد اللي في البنية هو اللي الـ PON مضطر يعيش بيه.',
+  },
+};
+const c = (k: string) => captions[k][lang];
+const figLabel = lang === 'ar' ? 'شكل' : 'Fig';
+---
+
+<figure class="diagram" dir="ltr">
+  <svg viewBox="0 0 760 336" role="img" aria-label="The ODN chain from the OLT PON port to the ONT">
+    <text class="da" x="0" y="14">THE ODN · ONE TREE, BUILT FROM GLASS</text>
+
+    <rect x="8" y="60" width="104" height="94" rx="9" fill="#17264f" stroke="#7c3aed" />
+    <text class="dm" x="60" y="80" text-anchor="middle">CENTRAL OFFICE</text>
+    <text class="dt" x="60" y="102" text-anchor="middle">OLT</text>
+    <text class="dl" x="60" y="122" text-anchor="middle">PON port</text>
+    <text class="dm" x="60" y="140" text-anchor="middle">active</text>
+
+    <line x1="112" y1="107" x2="248" y2="107" stroke="#9b6bff" stroke-width="2.4" />
+    <text class="dt" x="118" y="72">Feeder cable</text>
+    <text class="dm" x="118" y="88">1–10 km · 144F</text>
+
+    <rect x="248" y="74" width="126" height="66" rx="8" fill="#101a3a" stroke="#7c3aed" />
+    <text class="dt" x="311" y="94" text-anchor="middle">FDT</text>
+    <text class="da" x="311" y="114" text-anchor="middle">splitter 1:32</text>
+    <text class="dm" x="311" y="131" text-anchor="middle">closure in a chamber</text>
+
+    <line x1="374" y1="107" x2="546" y2="107" stroke="#9b6bff" stroke-width="2.4" />
+    <text class="dt" x="384" y="72">Distribution cable</text>
+    <text class="dm" x="384" y="88">0.2–1.5 km · 12–48F</text>
+
+    <rect x="546" y="83" width="94" height="48" rx="6" fill="#101a3a" stroke="#3b4a78" />
+    <text class="dt" x="593" y="103" text-anchor="middle">FAT / DP</text>
+    <text class="dm" x="593" y="120" text-anchor="middle">distribution box</text>
+
+    <path d="M640 107 C 664 107, 668 138, 692 148" fill="none" stroke="#9b6bff" stroke-width="1.8" />
+    <text class="dt" x="646" y="46">Drop cable</text>
+    <text class="dm" x="646" y="62">30–150 m · 1–2F</text>
+
+    <polygon points="686,140 720,118 754,140" fill="#22335f" stroke="#7c3aed" />
+    <rect x="692" y="140" width="56" height="58" rx="4" fill="#17264f" stroke="#7c3aed" />
+    <text class="dt" x="720" y="166" text-anchor="middle">ONT</text>
+    <text class="dm" x="720" y="184" text-anchor="middle">customer</text>
+
+    <line x1="311" y1="140" x2="311" y2="208" stroke="#3b4a78" stroke-width="1" stroke-dasharray="3 4" />
+    <line x1="593" y1="131" x2="593" y2="208" stroke="#3b4a78" stroke-width="1" stroke-dasharray="3 4" />
+    <rect x="0" y="208" width="760" height="26" fill="#0d1533" stroke="#22335f" />
+    <text class="dm" x="10" y="225">DUCT / SUBDUCT — the cable is pulled or blown through it</text>
+    <rect x="301" y="202" width="20" height="10" fill="#17264f" stroke="#7c3aed" />
+    <rect x="583" y="202" width="20" height="10" fill="#17264f" stroke="#7c3aed" />
+
+    <text class="dl" x="0" y="262">Passive means no power and no electronics between the OLT port and the ONT: no amplifier,</text>
+    <text class="dl" x="0" y="280">no repeater, nothing to configure in the field.</text>
+    <text class="dl" x="0" y="304">Every chamber and every box on this line is a splice point, a test point, and a place where</text>
+    <text class="dl" x="0" y="322">water gets in. The distances above are typical planning values, not standard limits.</text>
+  </svg>
+  <figcaption><span class="dnum">{figLabel} 1</span> — {c('f1')}</figcaption>
+</figure>
+
+<figure class="diagram" dir="ltr">
+  <svg viewBox="0 0 760 326" role="img" aria-label="Splitter insertion loss by split ratio, against the class B+ and class C+ limits">
+    <text class="da" x="0" y="14">SPLITTER LOSS IN dB · WHAT EACH RATIO COSTS</text>
+
+    <line x1="60" y1="250" x2="720" y2="250" stroke="#3b4a78" stroke-width="1.2" />
+    {[0, 5, 10, 15, 20, 25, 30].map((db) => (
+      <>
+        <line x1="60" y1={250 - db * 6} x2="720" y2={250 - db * 6} stroke="#22335f" stroke-width="0.7" stroke-dasharray="2 6" />
+        <text class="dm" x="52" y={254 - db * 6} text-anchor="end">{db}</text>
+      </>
+    ))}
+    <text class="dm" x="18" y="150" transform="rotate(-90 18 150)" text-anchor="middle">dB</text>
+
+    <line x1="60" y1={250 - 28 * 6} x2="720" y2={250 - 28 * 6} stroke="#9b6bff" stroke-width="1.2" stroke-dasharray="7 4" />
+    <text class="da" x="716" y={250 - 28 * 6 - 6} text-anchor="end">class B+ max 28 dB</text>
+    <line x1="60" y1={250 - 32 * 6} x2="720" y2={250 - 32 * 6} stroke="#5b21b6" stroke-width="1.2" stroke-dasharray="7 4" />
+    <text class="da" x="716" y={250 - 32 * 6 - 6} text-anchor="end">class C+ max 32 dB</text>
+
+    {[
+      { r: '1:2', db: 3.6, x: 96 },
+      { r: '1:4', db: 7.3, x: 196 },
+      { r: '1:8', db: 10.5, x: 296 },
+      { r: '1:16', db: 13.8, x: 396 },
+      { r: '1:32', db: 17.0, x: 496 },
+      { r: '1:64', db: 20.5, x: 596 },
+    ].map((b) => (
+      <>
+        <rect x={b.x} y={250 - b.db * 6} width="58" height={b.db * 6} fill="#5b21b6" stroke="#9b6bff" />
+        <text class="dt" x={b.x + 29} y={250 - b.db * 6 - 8} text-anchor="middle">{b.db.toFixed(1)}</text>
+        <text class="dl" x={b.x + 29} y="270" text-anchor="middle">{b.r}</text>
+      </>
+    ))}
+
+    <text class="dl" x="0" y="298">The floor is 10·log₁₀(N): every doubling costs 3.01 dB. A real PLC splitter adds excess loss on top,</text>
+    <text class="dl" x="0" y="314">so a 1:64 takes about 20.5 dB of a 28 dB budget before a single metre of fibre is counted.</text>
+  </svg>
+  <figcaption><span class="dnum">{figLabel} 2</span> — {c('f2')}</figcaption>
+</figure>
+
+<figure class="diagram" dir="ltr">
+  <svg viewBox="0 0 760 350" role="img" aria-label="Downstream broadcast and upstream bursts in a PON">
+    <text class="da" x="0" y="14">DOWNSTREAM · 1490 nm · ONE STREAM, EVERYONE RECEIVES IT</text>
+
+    <rect x="8" y="30" width="88" height="52" rx="7" fill="#17264f" stroke="#7c3aed" />
+    <text class="dt" x="52" y="60" text-anchor="middle">OLT</text>
+
+    <line x1="96" y1="56" x2="222" y2="56" stroke="#9b6bff" stroke-width="2.2" />
+    <rect x="112" y="44" width="26" height="24" fill="#5b21b6" stroke="#9b6bff" stroke-width="0.8" />
+    <rect x="142" y="44" width="26" height="24" fill="#5b21b6" stroke="#9b6bff" stroke-width="0.8" />
+    <rect x="172" y="44" width="26" height="24" fill="#5b21b6" stroke="#9b6bff" stroke-width="0.8" />
+    <text class="dm" x="112" y="38">frame n</text>
+
+    <polygon points="222,36 222,76 258,56" fill="#5b21b6" stroke="#9b6bff" />
+    <text class="dm" x="240" y="92" text-anchor="middle">splitter</text>
+
+    <line x1="258" y1="56" x2="392" y2="26" stroke="#9b6bff" stroke-width="1.5" />
+    <line x1="258" y1="56" x2="392" y2="56" stroke="#9b6bff" stroke-width="1.5" />
+    <line x1="258" y1="56" x2="392" y2="86" stroke="#9b6bff" stroke-width="1.5" />
+    <rect x="392" y="14" width="96" height="24" rx="4" fill="#101a3a" stroke="#3b4a78" />
+    <text class="dm" x="440" y="30" text-anchor="middle">ONT 1</text>
+    <rect x="392" y="44" width="96" height="24" rx="4" fill="#101a3a" stroke="#3b4a78" />
+    <text class="dm" x="440" y="60" text-anchor="middle">ONT 2</text>
+    <rect x="392" y="74" width="96" height="24" rx="4" fill="#101a3a" stroke="#3b4a78" />
+    <text class="dm" x="440" y="90" text-anchor="middle">ONT 3</text>
+
+    <text class="dl" x="500" y="34">Each ONT gets every frame and</text>
+    <text class="dl" x="500" y="52">keeps only its own GEM ports.</text>
+    <text class="dl" x="500" y="70">AES-128 stops a neighbour</text>
+    <text class="dl" x="500" y="88">reading what was dropped.</text>
+
+    <text class="da" x="0" y="146">UPSTREAM · 1310 nm · ONE BURST AT A TIME</text>
+
+    <rect x="8" y="176" width="88" height="52" rx="7" fill="#17264f" stroke="#7c3aed" />
+    <text class="dt" x="52" y="206" text-anchor="middle">OLT</text>
+    <polygon points="118,186 118,218 96,202" fill="#5b21b6" stroke="#9b6bff" />
+    <line x1="118" y1="202" x2="700" y2="202" stroke="#9b6bff" stroke-width="2.2" />
+    <text class="dm" x="130" y="194">one fibre, one direction, shared by every ONT</text>
+
+    <text class="dm" x="118" y="238">upstream frame · 125 µs</text>
+    <rect x="118" y="246" width="150" height="34" fill="#5b21b6" stroke="#9b6bff" />
+    <text class="dl" x="193" y="268" text-anchor="middle">ONT 1 burst</text>
+    <rect x="268" y="246" width="18" height="34" fill="#101a3a" stroke="#22335f" />
+    <rect x="286" y="246" width="150" height="34" fill="#5b21b6" stroke="#9b6bff" />
+    <text class="dl" x="361" y="268" text-anchor="middle">ONT 2 burst</text>
+    <rect x="436" y="246" width="18" height="34" fill="#101a3a" stroke="#22335f" />
+    <rect x="454" y="246" width="150" height="34" fill="#5b21b6" stroke="#9b6bff" />
+    <text class="dl" x="529" y="268" text-anchor="middle">ONT 3 burst</text>
+    <rect x="604" y="246" width="18" height="34" fill="#101a3a" stroke="#22335f" />
+    <rect x="622" y="246" width="78" height="34" fill="#0d1533" stroke="#22335f" />
+    <text class="dm" x="661" y="268" text-anchor="middle">idle</text>
+    <text class="dm" x="268" y="298">guard: laser off</text>
+
+    <text class="dl" x="0" y="322">The splitter is one device doing both jobs: a power divider downstream, a power combiner upstream.</text>
+    <text class="dl" x="0" y="338">Two ONTs transmitting at once is not slow traffic, it is a collision the OLT has to recover from.</text>
+  </svg>
+  <figcaption><span class="dnum">{figLabel} 3</span> — {c('f3')}</figcaption>
+</figure>
+
+<figure class="diagram" dir="ltr">
+  <svg viewBox="0 0 760 366" role="img" aria-label="GPON downstream and upstream frame structure">
+    <text class="da" x="0" y="14">ONE FRAME · 125 µs · BOTH DIRECTIONS</text>
+
+    <text class="dt" x="0" y="42">DOWNSTREAM · 2.48832 Gbit/s · 38 880 bytes</text>
+    <rect x="30" y="52" width="40" height="34" fill="#17264f" stroke="#3b4a78" />
+    <text class="dm" x="50" y="73" text-anchor="middle">Psync</text>
+    <rect x="70" y="52" width="40" height="34" fill="#17264f" stroke="#3b4a78" />
+    <text class="dm" x="90" y="73" text-anchor="middle">Ident</text>
+    <rect x="110" y="52" width="60" height="34" fill="#17264f" stroke="#3b4a78" />
+    <text class="dm" x="140" y="73" text-anchor="middle">PLOAMd</text>
+    <rect x="170" y="52" width="34" height="34" fill="#17264f" stroke="#3b4a78" />
+    <text class="dm" x="187" y="73" text-anchor="middle">BIP</text>
+    <rect x="204" y="52" width="52" height="34" fill="#17264f" stroke="#3b4a78" />
+    <text class="dm" x="230" y="73" text-anchor="middle">Plend</text>
+    <rect x="256" y="52" width="52" height="34" fill="#17264f" stroke="#3b4a78" />
+    <text class="dm" x="282" y="73" text-anchor="middle">Plend</text>
+    <rect x="308" y="52" width="112" height="34" fill="#5b21b6" stroke="#9b6bff" />
+    <text class="dm" x="364" y="73" text-anchor="middle">US BWmap</text>
+    <rect x="420" y="52" width="100" height="34" fill="#101a3a" stroke="#3b4a78" />
+    <text class="dm" x="470" y="73" text-anchor="middle">GEM</text>
+    <rect x="520" y="52" width="100" height="34" fill="#101a3a" stroke="#3b4a78" />
+    <text class="dm" x="570" y="73" text-anchor="middle">GEM</text>
+    <rect x="620" y="52" width="100" height="34" fill="#101a3a" stroke="#3b4a78" />
+    <text class="dm" x="670" y="73" text-anchor="middle">GEM</text>
+    <text class="dm" x="420" y="100">GTC payload</text>
+    <text class="dm" x="30" y="100">PCBd</text>
+
+    <text class="dl" x="0" y="126">Psync 4 B · Ident 4 B · PLOAMd 13 B · BIP 1 B · Plend 4 B sent twice · BWmap n × 8 B, one entry per allocation.</text>
+    <text class="dl" x="0" y="144">GEM frame: 5 B header (PLI, Port-ID, PTI, HEC) then up to 4095 B of payload. An Ethernet frame is stripped of its</text>
+    <text class="dl" x="0" y="162">preamble and carried in one or more GEM frames.</text>
+
+    <line x1="364" y1="86" x2="364" y2="208" stroke="#9b6bff" stroke-width="1" stroke-dasharray="4 4" />
+    <text class="da" x="372" y="196">the BWmap books the upstream windows below</text>
+
+    <text class="dt" x="0" y="222">UPSTREAM · 1.24416 Gbit/s · 19 440 bytes · bursts from different ONTs</text>
+    <rect x="30" y="232" width="40" height="34" fill="#0d1533" stroke="#22335f" />
+    <text class="dm" x="50" y="253" text-anchor="middle">guard</text>
+    <rect x="70" y="232" width="56" height="34" fill="#17264f" stroke="#3b4a78" />
+    <text class="dm" x="98" y="253" text-anchor="middle">preamble</text>
+    <rect x="126" y="232" width="52" height="34" fill="#17264f" stroke="#3b4a78" />
+    <text class="dm" x="152" y="253" text-anchor="middle">delim.</text>
+    <rect x="178" y="232" width="34" height="34" fill="#17264f" stroke="#3b4a78" />
+    <text class="dm" x="195" y="253" text-anchor="middle">BIP</text>
+    <rect x="212" y="232" width="56" height="34" fill="#17264f" stroke="#3b4a78" />
+    <text class="dm" x="240" y="253" text-anchor="middle">ONU-ID</text>
+    <rect x="268" y="232" width="34" height="34" fill="#17264f" stroke="#3b4a78" />
+    <text class="dm" x="285" y="253" text-anchor="middle">Ind</text>
+    <rect x="302" y="232" width="60" height="34" fill="#17264f" stroke="#3b4a78" />
+    <text class="dm" x="332" y="253" text-anchor="middle">PLOAMu</text>
+    <rect x="362" y="232" width="46" height="34" fill="#17264f" stroke="#3b4a78" />
+    <text class="dm" x="385" y="253" text-anchor="middle">DBRu</text>
+    <rect x="408" y="232" width="312" height="34" fill="#101a3a" stroke="#3b4a78" />
+    <text class="dm" x="564" y="253" text-anchor="middle">payload of this Alloc-ID</text>
+
+    <text class="dl" x="0" y="292">The first fields are the physical-layer overhead (PLOu): they let the OLT find the start of the burst,</text>
+    <text class="dl" x="0" y="310">check its bit parity and know which ONT is talking. DBRu is the ONT telling the OLT what is queued.</text>
+    <text class="dl" x="0" y="334">Sizes are the G.984.3 fields. The drawing is not to scale: the header is a few tens of bytes inside a</text>
+    <text class="dl" x="0" y="352">38 880-byte frame, which is exactly why the overhead is small and the scheduling is not.</text>
+  </svg>
+  <figcaption><span class="dnum">{figLabel} 4</span> — {c('f4')}</figcaption>
+</figure>
+
+<figure class="diagram" dir="ltr">
+  <svg viewBox="0 0 760 344" role="img" aria-label="Ranging: three ONTs at different distances given equalization delays so their bursts align at the OLT">
+    <text class="da" x="0" y="14">RANGING · MAKING THREE DIFFERENT DISTANCES LOOK THE SAME</text>
+
+    <rect x="8" y="40" width="96" height="60" rx="8" fill="#17264f" stroke="#7c3aed" />
+    <text class="dt" x="56" y="66" text-anchor="middle">OLT</text>
+    <text class="dm" x="56" y="86" text-anchor="middle">measures RTD</text>
+
+    <polygon points="196,50 196,90 232,70" fill="#5b21b6" stroke="#9b6bff" />
+    <line x1="104" y1="70" x2="196" y2="70" stroke="#9b6bff" stroke-width="2.2" />
+
+    <line x1="232" y1="70" x2="420" y2="34" stroke="#9b6bff" stroke-width="1.5" />
+    <line x1="232" y1="70" x2="420" y2="70" stroke="#9b6bff" stroke-width="1.5" />
+    <line x1="232" y1="70" x2="420" y2="106" stroke="#9b6bff" stroke-width="1.5" />
+    <rect x="420" y="22" width="104" height="24" rx="4" fill="#101a3a" stroke="#3b4a78" />
+    <text class="dm" x="472" y="38" text-anchor="middle">ONT · 300 m</text>
+    <rect x="420" y="58" width="104" height="24" rx="4" fill="#101a3a" stroke="#3b4a78" />
+    <text class="dm" x="472" y="74" text-anchor="middle">ONT · 6 km</text>
+    <rect x="420" y="94" width="104" height="24" rx="4" fill="#101a3a" stroke="#3b4a78" />
+    <text class="dm" x="472" y="110" text-anchor="middle">ONT · 15 km</text>
+
+    <text class="dl" x="540" y="36">Light in glass runs at about</text>
+    <text class="dl" x="540" y="54">2 × 10⁸ m/s: 5 µs per km each</text>
+    <text class="dl" x="540" y="72">way, 10 µs per km round trip.</text>
+    <text class="dl" x="540" y="98">That is the whole problem: a</text>
+    <text class="dl" x="540" y="116">frame is only 125 µs long.</text>
+
+    <text class="da" x="0" y="156">WHAT ARRIVES AT THE OLT WITHOUT RANGING</text>
+    <rect x="104" y="170" width="196" height="26" fill="#5b21b6" stroke="#9b6bff" />
+    <text class="dm" x="202" y="187" text-anchor="middle">ONT 300 m · early</text>
+    <rect x="196" y="202" width="196" height="26" fill="#5b21b6" stroke="#9b6bff" opacity="0.6" />
+    <text class="dm" x="294" y="219" text-anchor="middle">ONT 6 km · overlapping</text>
+    <rect x="288" y="234" width="196" height="26" fill="#5b21b6" stroke="#9b6bff" opacity="0.35" />
+    <text class="dm" x="386" y="251" text-anchor="middle">ONT 15 km · later again</text>
+
+    <text class="da" x="0" y="288">WHAT ARRIVES AFTER EQUALIZATION DELAY</text>
+    <rect x="420" y="272" width="120" height="26" fill="#5b21b6" stroke="#9b6bff" />
+    <rect x="548" y="272" width="120" height="26" fill="#5b21b6" stroke="#9b6bff" />
+    <rect x="676" y="272" width="80" height="26" fill="#5b21b6" stroke="#9b6bff" />
+    <text class="dm" x="480" y="290" text-anchor="middle">ONT 1</text>
+    <text class="dm" x="608" y="290" text-anchor="middle">ONT 2</text>
+    <text class="dm" x="716" y="290" text-anchor="middle">ONT 3</text>
+    <text class="dm" x="0" y="316">Each ONT is told to hold its burst by its own equalization delay, so every burst lands inside its</text>
+    <text class="dm" x="0" y="330">own window. Guard time only has to cover the error, not the distance.</text>
+  </svg>
+  <figcaption><span class="dnum">{figLabel} 5</span> — {c('f5')}</figcaption>
+</figure>
+
+<figure class="diagram" dir="ltr">
+  <svg viewBox="0 0 760 300" role="img" aria-label="Two layers: PON as the transmission system and ODN as the passive plant">
+    <text class="da" x="0" y="14">TWO LAYERS · ONE NETWORK</text>
+
+    <rect x="20" y="34" width="720" height="88" rx="10" fill="#17264f" stroke="#7c3aed" />
+    <text class="dt" x="40" y="60">PON — the transmission system</text>
+    <text class="dl" x="40" y="82">optics · 125 µs frames · BWmap and DBA · ranging and equalization delay</text>
+    <text class="dl" x="40" y="102">GEM encapsulation · AES-128 · activation through PLOAM and OMCI</text>
+    <text class="dm" x="600" y="60" text-anchor="end">active at both ends</text>
+
+    <line x1="380" y1="128" x2="380" y2="150" stroke="#9b6bff" stroke-width="1.6" />
+    <polygon points="374,144 386,144 380,152" fill="#9b6bff" />
+    <polygon points="374,134 386,134 380,126" fill="#9b6bff" />
+    <text class="da" x="396" y="138">loss, distance, split ratio</text>
+    <text class="da" x="364" y="138" text-anchor="end">what it must survive</text>
+
+    <rect x="20" y="156" width="720" height="88" rx="10" fill="#101a3a" stroke="#3b4a78" />
+    <text class="dt" x="40" y="182">ODN — the passive plant</text>
+    <text class="dl" x="40" y="204">feeder, distribution and drop cable · splitters · closures · chambers and duct</text>
+    <text class="dl" x="40" y="224">splices and connectors · every dB you cannot configure from a desk</text>
+    <text class="dm" x="600" y="182" text-anchor="end">no power anywhere</text>
+
+    <text class="dl" x="0" y="272">A PON cannot repair a bad ODN. It can only be designed to survive one: the class of the optics,</text>
+    <text class="dl" x="0" y="290">the split ratio and the guard time are all answers to numbers that came out of the plant.</text>
+  </svg>
+  <figcaption><span class="dnum">{figLabel} 6</span> — {c('f6')}</figcaption>
+</figure>

@@ -30,7 +30,7 @@ const jsonLd = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: absoluteUrl('/', Astro.site) },
         { '@type': 'ListItem', position: 2, name: 'Courses', item: absoluteUrl('/courses/', Astro.site) },
-        { '@type': 'ListItem', position: 3, name: track.title, item: absoluteUrl(`/courses/${track.id}/`, Astro.site) },
+        { '@type': 'ListItem', position: 3, name: track.title, item: absoluteUrl(track.courseHref === null ? '/courses/' : (track.courseHref ?? `/courses/${track.id}/`), Astro.site) },
         { '@type': 'ListItem', position: 4, name: 'Roadmap', item: pageUrl },
       ],
     },
@@ -106,7 +106,7 @@ const jsonLd = {
             This page will carry the same map as the other tracks once the chapters are written: every box a chapter, every box opening its own page.
           </p>
           <div class="btn-row">
-            <a class="btn btn--primary" href={url(`/courses/${track.id}/`)}>See the track page</a>
+            <a class="btn btn--primary" href={url(track.courseHref ?? `/courses/${track.id}/`)}>See the track page</a>
             <WhatsAppButton message={message} label="Ask about this track" class="btn btn--ghost" />
           </div>
         </div>

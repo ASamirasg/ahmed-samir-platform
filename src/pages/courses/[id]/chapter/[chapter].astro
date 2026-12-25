@@ -28,6 +28,8 @@ export function getStaticPaths() {
 }
 
 const { track, chapter } = Astro.props;
+// A track without a course page (courseHref === null) must not link to one.
+const trackHref = track.courseHref === null ? '/courses/' : (track.courseHref ?? `/courses/${track.id}/`);
 const totals = trackTotals(track);
 const { prev, next } = prevNext(track, chapter.code);
 const hasPreface = Boolean(chapter.preface);
@@ -52,7 +54,7 @@ const jsonLd = {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: absoluteUrl('/', Astro.site) },
         { '@type': 'ListItem', position: 2, name: 'Courses', item: absoluteUrl('/courses/', Astro.site) },
-        { '@type': 'ListItem', position: 3, name: track.title, item: absoluteUrl(`/courses/${track.id}/`, Astro.site) },
+        { '@type': 'ListItem', position: 3, name: track.title, item: absoluteUrl(trackHref, Astro.site) },
         { '@type': 'ListItem', position: 4, name: 'Roadmap', item: absoluteUrl(roadmapPath(track.id), Astro.site) },
         { '@type': 'ListItem', position: 5, name: `Chapter ${chapter.code}`, item: pageUrl },
       ],
@@ -70,7 +72,7 @@ const jsonLd = {
     <div class="container">
       <Breadcrumbs items={[
         { label: 'Courses', href: '/courses/' },
-        { label: track.title, href: `/courses/${track.id}/` },
+        { label: track.title, href: trackHref },
         { label: 'Roadmap', href: roadmapPath(track.id) },
         { label: `Chapter ${chapter.code}` },
       ]} />

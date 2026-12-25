@@ -43,6 +43,13 @@ export const GET: APIRoute = async () => {
   }
 
   items.push({
+    title: 'ODN and PON: the plant, and the system that runs on it',
+    url: url('/articles/odn-and-pon/'),
+    kind: 'Article · Access 360°',
+    text: 'optical distribution network, feeder cable, splitter, distribution cable, drop cable, FAT, chambers, closures, PON, GPON, split ratio, ranging, equalization delay, 125 microsecond frame, BWmap, DBA, loss budget, class B+, class C+, ODN و PON, شبكة التوزيع الضوئية',
+  });
+
+  items.push({
     title: 'Roadmaps — every track on one page',
     url: url('/roadmaps/'),
     kind: 'Roadmaps',

@@ -37,6 +37,24 @@ const counts = Object.fromEntries(
       </div>
 
       <div class="grid grid--3" data-article-grid>
+        <div data-category="access-360">
+          <a class="card article-card" href={url('/articles/odn-and-pon/')}>
+            <span class="article-card__top">
+              <span class="badge badge--purple">Access 360°</span>
+              <span class="badge badge--outline">English &amp; العربية</span>
+            </span>
+            <h3>ODN and PON: the plant, and the system that runs on it</h3>
+            <p class="article-card__excerpt">
+              The optical distribution network from the OLT port to the ONT, and how PON shares that glass: splitter
+              placement, split ratio, ranging, the 125 µs frame, and the loss budget that ties the two together.
+            </p>
+            <span class="article-card__foot">
+              <time datetime="2026-12-25">25 Dec 2026</time>
+              <span aria-hidden="true">·</span>
+              <span>18 min read</span>
+            </span>
+          </a>
+        </div>
         {articles.map((a) => (
           <div data-category={a.data.category}>
             <ArticleCard article={a} />

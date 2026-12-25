@@ -5,9 +5,12 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import { ARTICLE_CATEGORIES, publishedArticles } from '../../lib/content';
 import { url } from '../../lib/url';
 const articles = await publishedArticles();
+// The ODN/PON page is a bespoke bilingual page, not a collection entry, so the
+// counters add it by hand to stay honest with what the grid shows.
 const counts = Object.fromEntries(
-  ARTICLE_CATEGORIES.map((c) => [c.id, articles.filter((a) => a.data.category === c.id).length])
+  ARTICLE_CATEGORIES.map((c) => [c.id, articles.filter((a) => a.data.category === c.id).length + (c.id === 'access-360' ? 1 : 0)])
 );
+const total = articles.length + 1;
 ---
 <BaseLayout
   title="Articles — Knowledge Hub"
@@ -20,7 +23,7 @@ const counts = Object.fromEntries(
       <h1>Knowledge Hub</h1>
       <p>Articles kept separate from the course curricula: one idea per piece, written from the work. Categories follow the tracks, plus telecommunications and engineering.</p>
       <div class="page-head__badges">
-        <span class="badge">{articles.length} articles</span>
+        <span class="badge">{total} articles</span>
         <span class="badge">{ARTICLE_CATEGORIES.length} categories</span>
         <span class="badge">English &amp; العربية</span>
       </div>
@@ -30,7 +33,7 @@ const counts = Object.fromEntries(
   <section class="section">
     <div class="container">
       <div class="filters" data-filters role="group" aria-label="Filter by category">
-        <button class="chip" type="button" data-filter="all" aria-pressed="true">All <span class="chip__count">{articles.length}</span></button>
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">All <span class="chip__count">{total}</span></button>
         {ARTICLE_CATEGORIES.map((c) => (
           <button class="chip" type="button" data-filter={c.id} aria-pressed="false">{c.label} <span class="chip__count">{counts[c.id]}</span></button>
         ))}
